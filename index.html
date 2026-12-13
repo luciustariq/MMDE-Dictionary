@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<title>WortTrek Myanmar German Dictionary</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#f0f5fc" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#09101a" media="(prefers-color-scheme: dark)"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="WortTrek"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png"/>
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HOME -->
+<div class="page active" id="page-home">
+
+  <div class="bg-circle bg-c1"></div>
+  <div class="bg-circle bg-c2"></div>
+  <div class="bg-pattern"></div>
+
+  <!-- Focus top bar -->
+  <div class="focus-label" id="focus-label">WortTrek Dictionary</div>
+
+  <div class="home-inner" id="home-inner">
+
+    <div class="home-brand" id="home-brand">
+      <span class="home-wordtrek">WortTrek</span>
+      <span class="home-tagline">Deutsch — Myanmar Dictionary</span>
+      <span class="home-myanmar">မြန်မာ-ဂျာမန် အဘိဓာန်</span>
+    </div>
+
+    <!-- Search box with clear button -->
+    <div class="search-box" id="search-box">
+      <input id="search-input" placeholder="Search German / Burmese / English" autocomplete="off"/>
+      <button class="clear-btn" id="clear-btn" aria-label="Clear search">✕</button>
+    </div>
+
+    <!-- Result count bar — shown when search has text -->
+    <div class="result-count-bar" id="result-count-bar">
+      <span id="result-count"></span>
+    </div>
+
+    <!-- Word of the Day -->
+    <div class="wotd-card" id="wotd-card"></div>
+
+    <!-- History / Favourites box -->
+    <div class="hf-box" id="hf-box">
+      <div class="hf-tabs" id="hf-tabs-bar">
+        <button class="hf-tab active" data-tab="history">🕐 Recent</button>
+        <button class="hf-tab" data-tab="favourites">♡ Saved</button>
+      </div>
+      <div class="hf-body" id="hf-body">
+        <div class="hf-content" id="hf-content"></div>
+      </div>
+    </div>
+
+    <!-- Random word button -->
+    <button class="random-btn" id="random-btn">🎲 Random Word</button>
+
+    <div id="search-results" class="home-results"></div>
+
+  </div>
+</div>
+
+<!-- DETAIL -->
+<div class="page" id="page-detail">
+  <div class="topbar">
+    <button id="back-btn" class="back-btn">←</button>
+    <span class="topbar-title" id="topbar-title"></span>
+    <button id="speak-btn" class="speak-btn" aria-label="Pronounce word">🔊</button>
+    <button id="share-btn" class="share-btn" aria-label="Share word">⎙</button>
+    <button id="fav-btn" class="fav-btn" aria-label="Save to favourites">♡</button>
+  </div>
+  <div class="detail-card" id="detail-card"></div>
+</div>
+
+<!-- SETTINGS BUTTON -->
+<button id="settings-btn" class="settings-btn">⚙️</button>
+
+<!-- SETTINGS PANEL -->
+<div id="settings-panel" class="settings-panel">
+  <div class="settings-header">Settings</div>
+
+  <div class="settings-section">
+    <div class="settings-title">Theme</div>
+    <div class="theme-option" data-theme="system">🖥 System Auto</div>
+    <div class="theme-option" data-theme="light">☀️ Light</div>
+    <div class="theme-option" data-theme="dark">🌙 Dark</div>
+    <div class="theme-option" data-theme="warm">📖 Warm Reading</div>
+  </div>
+
+  <div class="settings-section">
+    <div class="settings-title">Font Size</div>
+    <div class="font-size-options">
+      <button class="font-size-btn" data-size="small">A</button>
+      <button class="font-size-btn active" data-size="medium">A</button>
+      <button class="font-size-btn" data-size="large">A</button>
+    </div>
+  </div>
+
+  <div class="settings-section">
+    <div class="settings-title">Your Stats</div>
+    <div id="stats-display" class="stats-display"></div>
+  </div>
+
+  <div class="settings-section">
+    <div class="settings-title">About</div>
+    <div class="about-text">
+      Created By Aung Myo Thant<br>
+      Word Data by Aung Myo Thant<br>
+      2026<br>
+      Version 0.3 · 594 words
+    </div>
+  </div>
+</div>
+
+<div id="overlay" class="overlay"></div>
+
+<script>
+// ===== LOAD DICTIONARY FROM JSON FILES =====
+// wortdaten.js is NOT used here — data comes from /data/*.json
+// To add new words: edit the JSON files in /data/
+// verben.json = verbs | nomen.json = nouns | adjektive.json = adjectives | andere.json = phrases/adverbs
+
+window.dictionary = []
+
+Promise.all([
+  fetch("data/verben.json").then(r => r.json()),
+  fetch("data/nomen.json").then(r => r.json()),
+  fetch("data/adjektive.json").then(r => r.json()),
+  fetch("data/andere.json").then(r => r.json())
+]).then(([verben, nomen, adjektive, andere]) => {
+  window.dictionary = [...verben, ...nomen, ...adjektive, ...andere]
+  window.dictionaryReady = true
+  // Dispatch event so app.js knows data is ready
+  document.dispatchEvent(new Event("dictionary-ready"))
+}).catch(err => {
+  console.error("Failed to load dictionary:", err)
+  document.getElementById("search-input").placeholder = "⚠️ Failed to load data"
+})
+</script>
+<script src="app.js"></script>
+<script>
+// Offline support (PWA) — updates itself silently in the background
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("sw.js").catch(err => console.warn("Service worker failed:", err))
+  })
+}
+</script>
+</body>
+</html>
