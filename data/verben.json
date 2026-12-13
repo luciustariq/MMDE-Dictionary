@@ -1,0 +1,9095 @@
+[
+ {
+  "id": "gehen",
+  "german": "gehen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "သွားသည်",
+   "လမ်းလျှောက်သည်",
+   "ထွက်ခွါသည်",
+   "ရွေ့လျားသည်"
+  ],
+  "english": [
+   "go",
+   "walk",
+   "leave",
+   "move"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gehe",
+    "du": "gehst",
+    "er": "geht",
+    "wir": "gehen",
+    "ihr": "geht",
+    "sie": "gehen"
+   },
+   "preterite": "ging",
+   "perfect": "ist gegangen",
+   "imperative": {
+    "du": "geh!",
+    "ihr": "geht!",
+    "sie": "gehen Sie!"
+   },
+   "konjunktiv1": "gehe",
+   "konjunktiv2": "ginge / würde gehen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "geht",
+   "ging",
+   "gegangen"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe nach Hause.",
+    "mm": "ကျွန်တော် အိမ်ကို သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kommen",
+  "german": "kommen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "လာသည်",
+   "ရောက်ရှိသည်",
+   "မှ လာသည်"
+  ],
+  "english": [
+   "come",
+   "arrive",
+   "come from"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "komme",
+    "du": "kommst",
+    "er": "kommt",
+    "wir": "kommen",
+    "ihr": "kommt",
+    "sie": "kommen"
+   },
+   "preterite": "kam",
+   "perfect": "ist gekommen",
+   "imperative": {
+    "du": "komm!",
+    "ihr": "kommt!",
+    "sie": "kommen Sie!"
+   },
+   "konjunktiv1": "komme",
+   "konjunktiv2": "käme / würde kommen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "kommt",
+   "kam",
+   "gekommen"
+  ],
+  "examples": [
+   {
+    "de": "Kommst du heute?",
+    "mm": "မင်း ဒီနေ့ လာမလား။"
+   }
+  ]
+ },
+ {
+  "id": "sehen",
+  "german": "sehen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "မြင်သည်",
+   "တွေ့သည်",
+   "ကြည့်ရှု့သည်"
+  ],
+  "english": [
+   "see",
+   "look",
+   "view"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sehe",
+    "du": "siehst",
+    "er": "sieht",
+    "wir": "sehen",
+    "ihr": "seht",
+    "sie": "sehen"
+   },
+   "preterite": "sah",
+   "perfect": "hat gesehen",
+   "imperative": {
+    "du": "sieh!",
+    "ihr": "seht!",
+    "sie": "sehen Sie!"
+   },
+   "konjunktiv1": "sehe",
+   "konjunktiv2": "sähe / würde sehen"
+  },
+  "usage": "[+ Akk] sehen + Akkusativ",
+  "aliases": [
+   "sieht",
+   "sah",
+   "gesehen"
+  ],
+  "examples": [
+   {
+    "de": "Ich sehe dich.",
+    "mm": "ကျွန်တော် ခင်ဗျားကို မြင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hören",
+  "german": "hören",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ကြားသည်",
+   "နားထောင်သည်"
+  ],
+  "english": [
+   "hear",
+   "listen"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "höre",
+    "du": "hörst",
+    "er": "hört",
+    "wir": "hören",
+    "ihr": "hört",
+    "sie": "hören"
+   },
+   "preterite": "hörte",
+   "perfect": "hat gehört",
+   "imperative": {
+    "du": "hör!",
+    "ihr": "hört!",
+    "sie": "hören Sie!"
+   },
+   "konjunktiv1": "höre",
+   "konjunktiv2": "würde hören"
+  },
+  "usage": "[+ Akk] hören + Akkusativ",
+  "aliases": [
+   "hört",
+   "hörte",
+   "gehört"
+  ],
+  "examples": [
+   {
+    "de": "Ich höre Musik.",
+    "mm": "ကျွန်တော် သီချင်း နားထောင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sagen",
+  "german": "sagen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပြောဆိုသည်"
+  ],
+  "english": [
+   "say",
+   "tell"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sage",
+    "du": "sagst",
+    "er": "sagt",
+    "wir": "sagen",
+    "ihr": "sagt",
+    "sie": "sagen"
+   },
+   "preterite": "sagte",
+   "perfect": "hat gesagt",
+   "imperative": {
+    "du": "sag!",
+    "ihr": "sagt!",
+    "sie": "sagen Sie!"
+   },
+   "konjunktiv1": "sage",
+   "konjunktiv2": "würde sagen"
+  },
+  "usage": "[+ Dat+Akk] sagen + Dativ + Akkusativ (jemandem etwas sagen)",
+  "aliases": [
+   "sagt",
+   "sagte",
+   "gesagt"
+  ],
+  "examples": [
+   {
+    "de": "Was sagst du?",
+    "mm": "မင်း ဘာပြောတာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "reden",
+  "german": "reden",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြောသည်",
+   "စကားပြောသည်"
+  ],
+  "english": [
+   "talk",
+   "speak"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "rede",
+    "du": "redest",
+    "er": "redet",
+    "wir": "reden",
+    "ihr": "redet",
+    "sie": "reden"
+   },
+   "preterite": "redete",
+   "perfect": "hat geredet",
+   "imperative": {
+    "du": "rede!",
+    "ihr": "redet!",
+    "sie": "reden Sie!"
+   },
+   "konjunktiv1": "rede",
+   "konjunktiv2": "würde reden"
+  },
+  "usage": "reden über + Akkusativ / reden mit + Dativ",
+  "aliases": [
+   "redet",
+   "redete",
+   "geredet"
+  ],
+  "examples": [
+   {
+    "de": "Wir reden viel.",
+    "mm": "ကျ နော်တို့ စကားအများကြီး ပြောတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fragen",
+  "german": "fragen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "မေးမြန်းသည်",
+   "စုံစမ်းသည်"
+  ],
+  "english": [
+   "ask",
+   "inquire"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "frage",
+    "du": "fragst",
+    "er": "fragt",
+    "wir": "fragen",
+    "ihr": "fragt",
+    "sie": "fragen"
+   },
+   "preterite": "fragte",
+   "perfect": "hat gefragt",
+   "imperative": {
+    "du": "frag!",
+    "ihr": "fragt!",
+    "sie": "fragen Sie!"
+   },
+   "konjunktiv1": "frage",
+   "konjunktiv2": "würde fragen"
+  },
+  "usage": "[+ Akk] fragen + Akkusativ / fragen nach + Dativ",
+  "aliases": [
+   "fragt",
+   "fragte",
+   "gefragt"
+  ],
+  "examples": [
+   {
+    "de": "Darf ich fragen?",
+    "mm": "မေးခွန်းလေး မေးလို့ ရမလား။"
+   }
+  ]
+ },
+ {
+  "id": "antworten",
+  "german": "antworten",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဖြေသည်",
+   "တုံ့ပြန်သည်"
+  ],
+  "english": [
+   "answer",
+   "respond"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "antworte",
+    "du": "antwortest",
+    "er": "antwortet",
+    "wir": "antworten",
+    "ihr": "antwortet",
+    "sie": "antworten"
+   },
+   "preterite": "antwortete",
+   "perfect": "hat geantwortet",
+   "imperative": {
+    "du": "antworte!",
+    "ihr": "antwortet!",
+    "sie": "antworten Sie!"
+   },
+   "konjunktiv1": "antworte",
+   "konjunktiv2": "würde antworten"
+  },
+  "usage": "[+ Dat] antworten + Dativ (jemandem antworten)",
+  "aliases": [
+   "antwortet",
+   "antwortete",
+   "geantwortet"
+  ],
+  "examples": [
+   {
+    "de": "Bitte antworte mir.",
+    "mm": "ကျွန်တော်ကို ပြန်ဖြေပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "wissen",
+  "german": "wissen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "သိသည်"
+  ],
+  "english": [
+   "know"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "weiß",
+    "du": "weißt",
+    "er": "weiß",
+    "wir": "wissen",
+    "ihr": "wisst",
+    "sie": "wissen"
+   },
+   "preterite": "wusste",
+   "perfect": "hat gewusst",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "wisse",
+   "konjunktiv2": "wüsste / würde wissen"
+  },
+  "usage": "wissen + dass-Satz / wissen + Akkusativ (kein Imperativ)",
+  "aliases": [
+   "weiß",
+   "wusste",
+   "gewusst"
+  ],
+  "examples": [
+   {
+    "de": "Ich weiß es nicht.",
+    "mm": "ကျွန်တော် မသိဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "kennen",
+  "german": "kennen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "သိကျွမ်းသည်",
+   "သိသည်/ရင်းနှီးသည်"
+  ],
+  "english": [
+   "know (a person)",
+   "be familiar with"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "kenne",
+    "du": "kennst",
+    "er": "kennt",
+    "wir": "kennen",
+    "ihr": "kennt",
+    "sie": "kennen"
+   },
+   "preterite": "kannte",
+   "perfect": "hat gekannt",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "kenne",
+   "konjunktiv2": "kennte / würde kennen"
+  },
+  "usage": "[+ Akk] kennen + Akkusativ (Personen/Orte, kein Imperativ)",
+  "aliases": [
+   "kennt",
+   "kannte",
+   "gekannt"
+  ],
+  "examples": [
+   {
+    "de": "Ich kenne ihn.",
+    "mm": "ကျွန်တော် သူ့ကို သိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lernen",
+  "german": "lernen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "သင်ယူသည်",
+   "လေ့လာသည်"
+  ],
+  "english": [
+   "learn",
+   "study"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lerne",
+    "du": "lernst",
+    "er": "lernt",
+    "wir": "lernen",
+    "ihr": "lernt",
+    "sie": "lernen"
+   },
+   "preterite": "lernte",
+   "perfect": "hat gelernt",
+   "imperative": {
+    "du": "lern!",
+    "ihr": "lernt!",
+    "sie": "lernen Sie!"
+   },
+   "konjunktiv1": "lerne",
+   "konjunktiv2": "würde lernen"
+  },
+  "aliases": [
+   "lernt",
+   "lernte",
+   "gelernt"
+  ],
+  "examples": [
+   {
+    "de": "Ich lerne Deutsch.",
+    "mm": "ကျွန်တော် ဂျာမန်စာ သင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lesen",
+  "german": "lesen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဖတ်သည်"
+  ],
+  "english": [
+   "read"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lese",
+    "du": "liest",
+    "er": "liest",
+    "wir": "lesen",
+    "ihr": "lest",
+    "sie": "lesen"
+   },
+   "preterite": "las",
+   "perfect": "hat gelesen",
+   "imperative": {
+    "du": "lies!",
+    "ihr": "lest!",
+    "sie": "lesen Sie!"
+   },
+   "konjunktiv1": "lese",
+   "konjunktiv2": "läse / würde lesen"
+  },
+  "usage": "[+ Akk] lesen + Akkusativ",
+  "aliases": [
+   "liest",
+   "las",
+   "gelesen"
+  ],
+  "examples": [
+   {
+    "de": "Er liest ein Buch.",
+    "mm": "သူက စာအုပ်တစ်အုပ်ကို ဖတ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schreiben",
+  "german": "schreiben",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ရေးသည်",
+   "စာရိုက်သည်၊စာပို့သည်"
+  ],
+  "english": [
+   "write"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schreibe",
+    "du": "schreibst",
+    "er": "schreibt",
+    "wir": "schreiben",
+    "ihr": "schreibt",
+    "sie": "schreiben"
+   },
+   "preterite": "schrieb",
+   "perfect": "hat geschrieben",
+   "imperative": {
+    "du": "schreib!",
+    "ihr": "schreibt!",
+    "sie": "schreiben Sie!"
+   },
+   "konjunktiv1": "schreibe",
+   "konjunktiv2": "schriebe / würde schreiben"
+  },
+  "usage": "[+ Akk] schreiben + Akkusativ / schreiben an + Akkusativ",
+  "aliases": [
+   "schreibt",
+   "schrieb",
+   "geschrieben"
+  ],
+  "examples": [
+   {
+    "de": "Ich schreibe einen Brief.",
+    "mm": "ကျွန်တော် စာတစ်စောင် ရေးနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "spielen",
+  "german": "spielen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ကစားသည်",
+   "တီးခတ်သည်"
+  ],
+  "english": [
+   "play"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "spiele",
+    "du": "spielst",
+    "er": "spielt",
+    "wir": "spielen",
+    "ihr": "spielt",
+    "sie": "spielen"
+   },
+   "preterite": "spielte",
+   "perfect": "hat gespielt",
+   "imperative": {
+    "du": "spiel!",
+    "ihr": "spielt!",
+    "sie": "spielen Sie!"
+   },
+   "konjunktiv1": "spiele",
+   "konjunktiv2": "würde spielen"
+  },
+  "aliases": [
+   "spielt",
+   "spielte",
+   "gespielt"
+  ],
+  "examples": [
+   {
+    "de": "Die Kinder spielen.",
+    "mm": "ကလေးတွေ ကစားနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "arbeiten",
+  "german": "arbeiten",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "အလုပ်လုပ်သည်"
+  ],
+  "english": [
+   "work"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "arbeite",
+    "du": "arbeitest",
+    "er": "arbeitet",
+    "wir": "arbeiten",
+    "ihr": "arbeitet",
+    "sie": "arbeiten"
+   },
+   "preterite": "arbeitete",
+   "perfect": "hat gearbeitet",
+   "imperative": {
+    "du": "arbeite!",
+    "ihr": "arbeitet!",
+    "sie": "arbeiten Sie!"
+   },
+   "konjunktiv1": "arbeite",
+   "konjunktiv2": "würde arbeiten"
+  },
+  "usage": "arbeiten als + Nomen / arbeiten bei + Dativ",
+  "aliases": [
+   "arbeitet",
+   "arbeitete",
+   "gearbeitet"
+  ],
+  "examples": [
+   {
+    "de": "Sie arbeitet viel.",
+    "mm": "သူမ အများကြီး အလုပ်လုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "laufen",
+  "german": "laufen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပြေးသည်",
+   "လမ်းလျှောက်သည်"
+  ],
+  "english": [
+   "run",
+   "walk"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "laufe",
+    "du": "läufst",
+    "er": "läuft",
+    "wir": "laufen",
+    "ihr": "lauft",
+    "sie": "laufen"
+   },
+   "preterite": "lief",
+   "perfect": "ist gelaufen",
+   "imperative": {
+    "du": "lauf!",
+    "ihr": "lauft!",
+    "sie": "laufen Sie!"
+   },
+   "konjunktiv1": "laufe",
+   "konjunktiv2": "liefe / würde laufen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "läuft",
+   "lief",
+   "gelaufen"
+  ],
+  "examples": [
+   {
+    "de": "Ich laufe jeden Tag.",
+    "mm": "ကျွန်တော် နေ့တိုင်း ပြေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schlafen",
+  "german": "schlafen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "အိပ်သည်"
+  ],
+  "english": [
+   "sleep"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schlafe",
+    "du": "schläfst",
+    "er": "schläft",
+    "wir": "schlafen",
+    "ihr": "schlaft",
+    "sie": "schlafen"
+   },
+   "preterite": "schlief",
+   "perfect": "hat geschlafen",
+   "imperative": {
+    "du": "schlaf!",
+    "ihr": "schlaft!",
+    "sie": "schlafen Sie!"
+   },
+   "konjunktiv1": "schlafe",
+   "konjunktiv2": "schliefe / würde schlafen"
+  },
+  "aliases": [
+   "schläft",
+   "schlief",
+   "geschlafen"
+  ],
+  "examples": [
+   {
+    "de": "Ich schlafe früh.",
+    "mm": "ကျွန်တော် စောစောအိပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "essen",
+  "german": "essen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "စားသည်"
+  ],
+  "english": [
+   "eat"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "esse",
+    "du": "isst",
+    "er": "isst",
+    "wir": "essen",
+    "ihr": "esst",
+    "sie": "essen"
+   },
+   "preterite": "aß",
+   "perfect": "hat gegessen",
+   "imperative": {
+    "du": "iss!",
+    "ihr": "esst!",
+    "sie": "essen Sie!"
+   },
+   "konjunktiv1": "esse",
+   "konjunktiv2": "äße / würde essen"
+  },
+  "usage": "[+ Akk] essen + Akkusativ",
+  "aliases": [
+   "isst",
+   "aß",
+   "gegessen"
+  ],
+  "examples": [
+   {
+    "de": "Wir essen zusammen.",
+    "mm": "ကျွန်တော်တို့ အတူတူ စားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "trinken",
+  "german": "trinken",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "သောက်သည်"
+  ],
+  "english": [
+   "drink"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "trinke",
+    "du": "trinkst",
+    "er": "trinkt",
+    "wir": "trinken",
+    "ihr": "trinkt",
+    "sie": "trinken"
+   },
+   "preterite": "trank",
+   "perfect": "hat getrunken",
+   "imperative": {
+    "du": "trink!",
+    "ihr": "trinkt!",
+    "sie": "trinken Sie!"
+   },
+   "konjunktiv1": "trinke",
+   "konjunktiv2": "tränke / würde trinken"
+  },
+  "usage": "[+ Akk] trinken + Akkusativ",
+  "aliases": [
+   "trinkt",
+   "trank",
+   "getrunken"
+  ],
+  "examples": [
+   {
+    "de": "Er trinkt Kaffee.",
+    "mm": "သူ ကော်ဖီသောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kaufen",
+  "german": "kaufen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဝယ်သည်"
+  ],
+  "english": [
+   "buy",
+   "purchase"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "kaufe",
+    "du": "kaufst",
+    "er": "kauft",
+    "wir": "kaufen",
+    "ihr": "kauft",
+    "sie": "kaufen"
+   },
+   "preterite": "kaufte",
+   "perfect": "hat gekauft",
+   "imperative": {
+    "du": "kauf!",
+    "ihr": "kauft!",
+    "sie": "kaufen Sie!"
+   },
+   "konjunktiv1": "kaufe",
+   "konjunktiv2": "würde kaufen"
+  },
+  "usage": "[+ Akk] kaufen + Akkusativ",
+  "aliases": [
+   "kauft",
+   "kaufte",
+   "gekauft"
+  ],
+  "examples": [
+   {
+    "de": "Ich kaufe Brot.",
+    "mm": "ကျွန်တော် ပါမုန့်ဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "heiraten",
+  "german": "heiraten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "လက်ထပ်သည်"
+  ],
+  "english": [
+   "marry",
+   "get married"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "heirate",
+    "du": "heiratest",
+    "er": "heiratet",
+    "wir": "heiraten",
+    "ihr": "heiratet",
+    "sie": "heiraten"
+   },
+   "preterite": "heiratete",
+   "perfect": "hat geheiratet",
+   "imperative": {
+    "du": "heirate!",
+    "ihr": "heiratet!",
+    "sie": "heiraten Sie!"
+   },
+   "konjunktiv1": "heirate",
+   "konjunktiv2": "würde heiraten"
+  },
+  "usage": "[+ Akk] heiraten + Akkusativ (jemanden heiraten)",
+  "aliases": [
+   "heiratet",
+   "heiratete",
+   "geheiratet"
+  ],
+  "examples": [
+   {
+    "de": "Sie heiraten im Juni.",
+    "mm": "သူတို့ ဇွန်လမှာ လက်ထပ်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "weinen",
+  "german": "weinen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ငိုသည်"
+  ],
+  "english": [
+   "cry",
+   "weep"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "weine",
+    "du": "weinst",
+    "er": "weint",
+    "wir": "weinen",
+    "ihr": "weint",
+    "sie": "weinen"
+   },
+   "preterite": "weinte",
+   "perfect": "hat geweint",
+   "imperative": {
+    "du": "wein!",
+    "ihr": "weint!",
+    "sie": "weinen Sie!"
+   },
+   "konjunktiv1": "weine",
+   "konjunktiv2": "würde weinen"
+  },
+  "aliases": [
+   "weint",
+   "weinte",
+   "geweint"
+  ],
+  "examples": [
+   {
+    "de": "Das Kind weint.",
+    "mm": "ကလေးက ငိုနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lachen",
+  "german": "lachen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရယ်သည်"
+  ],
+  "english": [
+   "laugh"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lache",
+    "du": "lachst",
+    "er": "lacht",
+    "wir": "lachen",
+    "ihr": "lacht",
+    "sie": "lachen"
+   },
+   "preterite": "lachte",
+   "perfect": "hat gelacht",
+   "imperative": {
+    "du": "lach!",
+    "ihr": "lacht!",
+    "sie": "lachen Sie!"
+   },
+   "konjunktiv1": "lache",
+   "konjunktiv2": "würde lachen"
+  },
+  "usage": "lachen über + Akkusativ",
+  "aliases": [
+   "lacht",
+   "lachte",
+   "gelacht"
+  ],
+  "examples": [
+   {
+    "de": "Wir lachen zusammen.",
+    "mm": "ကျွန်တော်တို့ အတူတူ ရယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "treffen",
+  "german": "treffen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တွေ့သည်",
+   "ဆုံသည်"
+  ],
+  "english": [
+   "meet",
+   "hit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "treffe",
+    "du": "triffst",
+    "er": "trifft",
+    "wir": "treffen",
+    "ihr": "trefft",
+    "sie": "treffen"
+   },
+   "preterite": "traf",
+   "perfect": "hat getroffen",
+   "imperative": {
+    "du": "triff!",
+    "ihr": "trefft!",
+    "sie": "treffen Sie!"
+   },
+   "konjunktiv1": "treffe",
+   "konjunktiv2": "träfe / würde treffen"
+  },
+  "usage": "[+ Akk] sich treffen mit + Dativ / treffen + Akkusativ",
+  "aliases": [
+   "trifft",
+   "traf",
+   "getroffen"
+  ],
+  "examples": [
+   {
+    "de": "Wir treffen uns morgen.",
+    "mm": "ကျွန်တော်တို့ မနက်ဖြန် ဆုံမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lieben",
+  "german": "lieben",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ချစ်သည်",
+   "မြတ်နိုးသည်"
+  ],
+  "english": [
+   "love"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "liebe",
+    "du": "liebst",
+    "er": "liebt",
+    "wir": "lieben",
+    "ihr": "liebt",
+    "sie": "lieben"
+   },
+   "preterite": "liebte",
+   "perfect": "hat geliebt",
+   "imperative": {
+    "du": "lieb!",
+    "ihr": "liebt!",
+    "sie": "lieben Sie!"
+   },
+   "konjunktiv1": "liebe",
+   "konjunktiv2": "würde lieben"
+  },
+  "aliases": [
+   "liebt",
+   "liebte",
+   "geliebt"
+  ],
+  "examples": [
+   {
+    "de": "Ich liebe dich.",
+    "mm": "ကျွန်တော် မင်းကို ချစ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mögen",
+  "german": "mögen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "နှစ်သက်သည်",
+   "ကြိုက်သည်",
+   "လိုလားသည်"
+  ],
+  "english": [
+   "like",
+   "wish",
+   "desire"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mag",
+    "du": "magst",
+    "er": "mag",
+    "wir": "mögen",
+    "ihr": "mögt",
+    "sie": "mögen"
+   },
+   "preterite": "mochte",
+   "perfect": "hat gemocht",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "möge",
+   "konjunktiv2": "möchte / würde mögen"
+  },
+  "usage": "[+ Akk] mögen + Akkusativ (kein Imperativ; Modalverb)",
+  "aliases": [
+   "mag",
+   "mochte",
+   "gemocht"
+  ],
+  "examples": [
+   {
+    "de": "Ich mag deutsches Essen sehr.",
+    "mm": "ကျွန်တော် ဂျာမန်အစားစာကို အရမ်းကြိုက်တယ်။"
+   },
+   {
+    "de": "Ich möchte einen Kaffee trinken.",
+    "mm": "ကျွန်တော် ကော်ဖီတစ်ခွက် သောက်ချင်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "warten",
+  "german": "warten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စောင့်ဆိုင်းသည်"
+  ],
+  "english": [
+   "wait"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "warte",
+    "du": "wartest",
+    "er": "wartet",
+    "wir": "warten",
+    "ihr": "wartet",
+    "sie": "warten"
+   },
+   "preterite": "wartete",
+   "perfect": "hat gewartet",
+   "imperative": {
+    "du": "warte!",
+    "ihr": "wartet!",
+    "sie": "warten Sie!"
+   },
+   "konjunktiv1": "warte",
+   "konjunktiv2": "würde warten"
+  },
+  "usage": "warten auf + Akkusativ",
+  "aliases": [
+   "wartet",
+   "wartete",
+   "gewartet"
+  ],
+  "examples": [
+   {
+    "de": "Bitte warte hier.",
+    "mm": "ဒီမှာ စောင့်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "gewinnen",
+  "german": "gewinnen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အနိုင်ရသည်",
+   "အောင်နိုင်သည်။"
+  ],
+  "english": [
+   "win"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gewinne",
+    "du": "gewinnst",
+    "er": "gewinnt",
+    "wir": "gewinnen",
+    "ihr": "gewinnt",
+    "sie": "gewinnen"
+   },
+   "preterite": "gewann",
+   "perfect": "hat gewonnen",
+   "imperative": {
+    "du": "gewinn!",
+    "ihr": "gewinnt!",
+    "sie": "gewinnen Sie!"
+   },
+   "konjunktiv1": "gewinne",
+   "konjunktiv2": "gewänne / würde gewinnen"
+  },
+  "usage": "[+ Akk] gewinnen + Akkusativ",
+  "aliases": [
+   "gewinnt",
+   "gewann",
+   "gewonnen"
+  ],
+  "examples": [
+   {
+    "de": "Unsere Mannschaft hat das Spiel gewonnen.",
+    "mm": "ကျွန်တော်တို့အသင်း ပွဲမှာ အနိုင်ရခဲ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verlieren",
+  "german": "verlieren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရှုံးနိမ့်သည်",
+   "ဆုံးရှုံးသည်",
+   "ပျောက်ဆုံးသည်။"
+  ],
+  "english": [
+   "lose",
+   "defeated"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verliere",
+    "du": "verlierst",
+    "er": "verliert",
+    "wir": "verlieren",
+    "ihr": "verliert",
+    "sie": "verlieren"
+   },
+   "preterite": "verlor",
+   "perfect": "hat verloren",
+   "imperative": {
+    "du": "verlier!",
+    "ihr": "verliert!",
+    "sie": "verlieren Sie!"
+   },
+   "konjunktiv1": "verliere",
+   "konjunktiv2": "verlöre / würde verlieren"
+  },
+  "usage": "[+ Akk] verlieren + Akkusativ",
+  "aliases": [
+   "verliert",
+   "verlor",
+   "verloren"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe meinen Schlüssel verloren.",
+    "mm": "ကျွန်တော် သော့ပျောက်သွားတယ်။"
+   },
+   {
+    "de": "Wir dürfen das Spiel nicht verlieren.",
+    "mm": "ကျွန်တော်တို့ ဒီပွဲကို အရှုံးမခံနိုင်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "träumen",
+  "german": "träumen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "အိပ်မက်မက်သည်",
+   "မျှော်မှန်းသည်",
+   "စိတ်ကူးယဉ်သည်"
+  ],
+  "english": [
+   "dream",
+   "dream of"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "träume",
+    "du": "träumst",
+    "er": "träumt",
+    "wir": "träumen",
+    "ihr": "träumt",
+    "sie": "träumen"
+   },
+   "preterite": "träumte",
+   "perfect": "hat geträumt",
+   "imperative": {
+    "du": "träum!",
+    "ihr": "träumt!",
+    "sie": "träumen Sie!"
+   },
+   "konjunktiv1": "träume",
+   "konjunktiv2": "würde träumen"
+  },
+  "usage": "träumen von + Dativ",
+  "aliases": [
+   "träumt",
+   "träumte",
+   "geträumt"
+  ],
+  "examples": [
+   {
+    "de": "Ich träume von dir.",
+    "mm": "ကျွန်တော် မင်းအကြောင်း အိပ်မက်မက်တယ်။"
+   },
+   {
+    "de": "Er träumt von einem großen Haus.",
+    "mm": "သူက အိမ်ကြီးတစ်လုံးပိုင်ဖို့ စိတ်ကူးယဉ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erziehen",
+  "german": "erziehen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ပြုစုပျိုးထောင်သည်",
+   "ဆုံးမသွန်သင်သည်"
+  ],
+  "english": [
+   "raise",
+   "bring up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "erziehe",
+    "du": "erziehst",
+    "er": "erzieht",
+    "wir": "erziehen",
+    "ihr": "erzieht",
+    "sie": "erziehen"
+   },
+   "preterite": "erzog",
+   "perfect": "hat erzogen",
+   "imperative": {
+    "du": "erzieh!",
+    "ihr": "erzieht!",
+    "sie": "erziehen Sie!"
+   },
+   "konjunktiv1": "erziehe",
+   "konjunktiv2": "erzöge / würde erziehen"
+  },
+  "usage": "[+ Akk] erziehen + Akkusativ + zu + Dativ",
+  "aliases": [
+   "erzieht",
+   "erzog",
+   "erzogen"
+  ],
+  "examples": [
+   {
+    "de": "Sie erzieht ihre Kinder allein.",
+    "mm": "သူမက သားသမီးတွေကို တစ်ယောက်တည်း ပြုစုပျိုးထောင်နေတယ်။"
+   },
+   {
+    "de": "Kinder müssen mit Liebe erzogen werden.",
+    "mm": "ကလေးတွေကို မေတ္တာနဲ့ ဆုံးမသွန်သင်ရမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "aussehen",
+  "german": "aussehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပုံပန်းသဏ္ဍာန်ရှိသည်",
+   "ထင်ရသည်"
+  ],
+  "english": [
+   "look",
+   "appear"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sehe aus",
+    "du": "siehst aus",
+    "er": "sieht aus",
+    "wir": "sehen aus",
+    "ihr": "seht aus",
+    "sie": "sehen aus"
+   },
+   "preterite": "sah aus",
+   "perfect": "hat ausgesehen",
+   "imperative": {
+    "du": "sieh aus!",
+    "ihr": "seht aus!",
+    "sie": "sehen Sie aus!"
+   },
+   "konjunktiv1": "sehe aus",
+   "konjunktiv2": "sähe aus / würde aussehen"
+  },
+  "usage": "aussehen + Adjektiv (trennbar: sieht … aus)",
+  "aliases": [
+   "sieht aus",
+   "sah aus",
+   "ausgesehen"
+  ],
+  "examples": [
+   {
+    "de": "Du siehst heute sehr gut aus.",
+    "mm": "မင်း ဒီနေ့ ကြည့်လို့ အရမ်းကောင်းနေတယ်။"
+   },
+   {
+    "de": "Das sieht nach Regen aus.",
+    "mm": "ကြည့်ရတာ မိုးရွာမဲ့ပုံပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "erreichen",
+  "german": "erreichen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ရောက်ရှိသည်",
+   "ဆက်သွယ်နိုင်သည်",
+   "အောင်မြင်သည်"
+  ],
+  "english": [
+   "reach",
+   "achieve",
+   "attain"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "erreiche",
+    "du": "erreichst",
+    "er": "erreicht",
+    "wir": "erreichen",
+    "ihr": "erreicht",
+    "sie": "erreichen"
+   },
+   "preterite": "erreichte",
+   "perfect": "hat erreicht",
+   "imperative": {
+    "du": "erreiche!",
+    "ihr": "erreicht!",
+    "sie": "erreichen Sie!"
+   },
+   "konjunktiv1": "erreiche",
+   "konjunktiv2": "würde erreichen"
+  },
+  "usage": "[+ Akk] erreichen + Akkusativ",
+  "aliases": [
+   "erreicht",
+   "erreichte"
+  ],
+  "examples": [
+   {
+    "de": "Wir haben unser Ziel erreicht.",
+    "mm": "ကျွန်တော်တို့ ရည်မှန်းချက်ကို ရောက်ရှိသွားပြီ။"
+   },
+   {
+    "de": "Ich konnte ihn telefonisch nicht erreichen.",
+    "mm": "သူ့ကို ဖုန်းနဲ့ ဆက်သွယ်လို့မရခဲ့ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "vermeiden",
+  "german": "vermeiden",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ရှောင်ကြဉ်သည်",
+   "ဂရုပြုသည်",
+   "တားဆီးသည်"
+  ],
+  "english": [
+   "avoid",
+   "prevent",
+   "beware"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "vermeide",
+    "du": "vermeidest",
+    "er": "vermeidet",
+    "wir": "vermeiden",
+    "ihr": "vermeidet",
+    "sie": "vermeiden"
+   },
+   "preterite": "vermied",
+   "perfect": "hat vermieden",
+   "imperative": {
+    "du": "vermeide!",
+    "ihr": "vermeidet!",
+    "sie": "vermeiden Sie!"
+   },
+   "konjunktiv1": "vermeide",
+   "konjunktiv2": "vermiede / würde vermeiden"
+  },
+  "usage": "[+ Akk] vermeiden + Akkusativ / vermeiden + zu + Infinitiv",
+  "aliases": [
+   "vermeidet",
+   "vermied",
+   "vermieden"
+  ],
+  "examples": [
+   {
+    "de": "Vermeide Fehler.",
+    "mm": "အမှားတွေကို ရှောင်ကြဉ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "beeinflussen",
+  "german": "beeinflussen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "သြဇာသက်ရောက်သည်",
+   "လွှမ်းမိုးသည်",
+   "အကျိုးသက်ရောက်သည်"
+  ],
+  "english": [
+   "influence",
+   "affect"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "beeinflusse",
+    "du": "beeinflusst",
+    "er": "beeinflusst",
+    "wir": "beeinflussen",
+    "ihr": "beeinflusst",
+    "sie": "beeinflussen"
+   },
+   "preterite": "beeinflusste",
+   "perfect": "hat beeinflusst",
+   "imperative": {
+    "du": "beeinflusse!",
+    "ihr": "beeinflusst!",
+    "sie": "beeinflussen Sie!"
+   },
+   "konjunktiv1": "beeinflusse",
+   "konjunktiv2": "würde beeinflussen"
+  },
+  "usage": "[+ Akk] beeinflussen + Akkusativ",
+  "aliases": [
+   "beeinflusst",
+   "beeinflusste"
+  ],
+  "examples": [
+   {
+    "de": "Das Wetter beeinflusst meine Laune.",
+    "mm": "ရာသီဥတုက ကျွန်တော့်ရဲ့ စိတ်ခံစားချက်ကို လွှမ်းမိုးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "aufräumen",
+  "german": "aufräumen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "သပ်ရပ်အောင် ရှင်းလင်းသည်",
+   "နေရာတကျထားသည်"
+  ],
+  "english": [
+   "tidy up",
+   "clean up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "räume auf",
+    "du": "räumst auf",
+    "er": "räumt auf",
+    "wir": "räumen auf",
+    "ihr": "räumt auf",
+    "sie": "räumen auf"
+   },
+   "preterite": "räumte auf",
+   "perfect": "hat aufgeräumt",
+   "imperative": {
+    "du": "räum auf!",
+    "ihr": "räumt auf!",
+    "sie": "räumen Sie auf!"
+   },
+   "konjunktiv1": "räume auf",
+   "konjunktiv2": "würde aufräumen"
+  },
+  "usage": "[+ Akk] aufräumen + Akkusativ (trennbar: räumt … auf)",
+  "aliases": [
+   "räumt auf",
+   "räumte auf",
+   "aufgeräumt"
+  ],
+  "examples": [
+   {
+    "de": "Ich muss mein Zimmer aufräumen.",
+    "mm": "ကျွန်တော် အခန်းကို သပ်ရပ်အောင် ရှင်းလင်းရမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "anrufen",
+  "german": "anrufen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "ဖုန်းဆက်သည်",
+   "အကြောင်းကြားသည်"
+  ],
+  "english": [
+   "call",
+   "phone"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "rufe an",
+    "du": "rufst an",
+    "er": "ruft an",
+    "wir": "rufen an",
+    "ihr": "ruft an",
+    "sie": "rufen an"
+   },
+   "preterite": "rief an",
+   "perfect": "hat angerufen",
+   "imperative": {
+    "du": "ruf an!",
+    "ihr": "ruft an!",
+    "sie": "rufen Sie an!"
+   },
+   "konjunktiv1": "rufe an",
+   "konjunktiv2": "riefe an / würde anrufen"
+  },
+  "usage": "[+ Akk] anrufen + Akkusativ (trennbar: ruft … an)",
+  "aliases": [
+   "ruft an",
+   "rief an",
+   "angerufen"
+  ],
+  "examples": [
+   {
+    "de": "Ich rufe dich morgen an.",
+    "mm": "မင်းကို မနက်ဖြန် ဖုန်းဆက်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einschlafen",
+  "german": "einschlafen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "အိပ်ပျော်သွားသည်",
+   "အိပ်မောကျသည်"
+  ],
+  "english": [
+   "fall asleep",
+   "doze off"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schlafe ein",
+    "du": "schläfst ein",
+    "er": "schläft ein",
+    "wir": "schlafen ein",
+    "ihr": "schlaft ein",
+    "sie": "schlafen ein"
+   },
+   "preterite": "schlief ein",
+   "perfect": "ist eingeschlafen",
+   "imperative": {
+    "du": "schlaf ein!",
+    "ihr": "schlaft ein!",
+    "sie": "schlafen Sie ein!"
+   },
+   "konjunktiv1": "schlafe ein",
+   "konjunktiv2": "schliefe ein / würde einschlafen"
+  },
+  "usage": "sein-Perfekt (trennbar: schläft … ein)",
+  "aliases": [
+   "schläft ein",
+   "schlief ein",
+   "eingeschlafen"
+  ],
+  "examples": [
+   {
+    "de": "Ich bin gestern vor dem Fernseher eingeschlafen.",
+    "mm": "မနေ့က တီဗီကြည့်ရင်း အိပ်ပျော်သွားတယ်။"
+   },
+   {
+    "de": "Das Baby schläft schnell ein.",
+    "mm": "ကလေးလေးက မြန်မြန် အိပ်ပျော်သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "aufwachen",
+  "german": "aufwachen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "နိုးလာသည်",
+   "အိပ်ရာနိုးသည်"
+  ],
+  "english": [
+   "wake up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wache auf",
+    "du": "wachst auf",
+    "er": "wacht auf",
+    "wir": "wachen auf",
+    "ihr": "wacht auf",
+    "sie": "wachen auf"
+   },
+   "preterite": "wachte auf",
+   "perfect": "ist aufgewacht",
+   "imperative": {
+    "du": "wach auf!",
+    "ihr": "wacht auf!",
+    "sie": "wachen Sie auf!"
+   },
+   "konjunktiv1": "wache auf",
+   "konjunktiv2": "würde aufwachen"
+  },
+  "usage": "sein-Perfekt (trennbar: wacht … auf)",
+  "aliases": [
+   "wacht auf",
+   "wachte auf",
+   "aufgewacht"
+  ],
+  "examples": [
+   {
+    "de": "Ich wache früh auf.",
+    "mm": "ကျွန်တော် စောစော နိုးတယ်။"
+   },
+   {
+    "de": "Er ist vom Lärm aufgewacht.",
+    "mm": "သူက ဆူညံသံကြောင့် နိုးလာခဲ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "anfangen",
+  "german": "anfangen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "စတင်သည်",
+   "အစပြုသည်"
+  ],
+  "english": [
+   "start",
+   "begin"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "fange an",
+    "du": "fängst an",
+    "er": "fängt an",
+    "wir": "fangen an",
+    "ihr": "fangt an",
+    "sie": "fangen an"
+   },
+   "preterite": "fing an",
+   "perfect": "hat angefangen",
+   "imperative": {
+    "du": "fang an!",
+    "ihr": "fangt an!",
+    "sie": "fangen Sie an!"
+   },
+   "konjunktiv1": "fange an",
+   "konjunktiv2": "finge an / würde anfangen"
+  },
+  "usage": "anfangen + zu + Infinitiv (trennbar: fängt … an)",
+  "aliases": [
+   "fängt an",
+   "fing an",
+   "angefangen"
+  ],
+  "examples": [
+   {
+    "de": "Wann fängt der Kurs an?",
+    "mm": "အတန်း ဘယ်တော့ စမလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "aufhören",
+  "german": "aufhören",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ရပ်တန့်သည်",
+   "အဆုံးသတ်သည်"
+  ],
+  "english": [
+   "stop",
+   "finish"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "höre auf",
+    "du": "hörst auf",
+    "er": "hört auf",
+    "wir": "hören auf",
+    "ihr": "hört auf",
+    "sie": "hören auf"
+   },
+   "preterite": "hörte auf",
+   "perfect": "hat aufgehört",
+   "imperative": {
+    "du": "hör auf!",
+    "ihr": "hört auf!",
+    "sie": "hören Sie auf!"
+   },
+   "konjunktiv1": "höre auf",
+   "konjunktiv2": "würde aufhören"
+  },
+  "usage": "aufhören + zu + Infinitiv (trennbar: hört … auf)",
+  "aliases": [
+   "hört auf",
+   "hörte auf",
+   "aufgehört"
+  ],
+  "examples": [
+   {
+    "de": "Hör auf zu reden!",
+    "mm": "စကားပြောနေတာကိုရပ်ပါ!"
+   }
+  ]
+ },
+ {
+  "id": "mitnehmen",
+  "german": "mitnehmen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "တစ်ပါတည်း ယူဆောင်သွားသည်",
+   "တစ်ခါတည်း ယူသွားသည်",
+   "ခေါ်ဆောင်သွားသည်"
+  ],
+  "english": [
+   "take along",
+   "bring with"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "nehme mit",
+    "du": "nimmst mit",
+    "er": "nimmt mit",
+    "wir": "nehmen mit",
+    "ihr": "nehmt mit",
+    "sie": "nehmen mit"
+   },
+   "preterite": "nahm mit",
+   "perfect": "hat mitgenommen",
+   "imperative": {
+    "du": "nimm mit!",
+    "ihr": "nehmt mit!",
+    "sie": "nehmen Sie mit!"
+   },
+   "konjunktiv1": "nehme mit",
+   "konjunktiv2": "nähme mit / würde mitnehmen"
+  },
+  "usage": "[+ Akk] mitnehmen + Akkusativ (trennbar: nimmt … mit)",
+  "aliases": [
+   "nimmt mit",
+   "nahm mit",
+   "mitgenommen"
+  ],
+  "examples": [
+   {
+    "de": "Nimm deinen Schlüssel mit.",
+    "mm": "သော့ကို တစ်ခါတည်းယူသွားပါ။"
+   }
+  ]
+ },
+ {
+  "id": "einschalten",
+  "german": "einschalten",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "(ခလုတ်)ဖွင့်သည်",
+   "စက်ဖွင့်သည်"
+  ],
+  "english": [
+   "switch on",
+   "turn on"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schalte ein",
+    "du": "schaltest ein",
+    "er": "schaltet ein",
+    "wir": "schalten ein",
+    "ihr": "schaltet ein",
+    "sie": "schalten ein"
+   },
+   "preterite": "schaltete ein",
+   "perfect": "hat eingeschaltet",
+   "imperative": {
+    "du": "schalte ein!",
+    "ihr": "schaltet ein!",
+    "sie": "schalten Sie ein!"
+   },
+   "konjunktiv1": "schalte ein",
+   "konjunktiv2": "würde einschalten"
+  },
+  "usage": "[+ Akk] einschalten + Akkusativ (trennbar: schaltet … ein)",
+  "aliases": [
+   "schaltet ein",
+   "schaltete ein",
+   "eingeschaltet"
+  ],
+  "examples": [
+   {
+    "de": "Können Sie bitte das Licht einschalten?",
+    "mm": "ကျေးဇူးပြုပြီး မီးလေးဖွင့်ပေးလို့ ရမလား။"
+   },
+   {
+    "de": "Er schaltet den Fernseher ein.",
+    "mm": "သူ တီဗီဖွင့်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ausschalten",
+  "german": "ausschalten",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "(ခလုတ်)ပိတ်သည်",
+   "စက်ပိတ်သည်"
+  ],
+  "english": [
+   "switch off",
+   "turn off"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schalte aus",
+    "du": "schaltest aus",
+    "er": "schaltet aus",
+    "wir": "schalten aus",
+    "ihr": "schaltet aus",
+    "sie": "schalten aus"
+   },
+   "preterite": "schaltete aus",
+   "perfect": "hat ausgeschaltet",
+   "imperative": {
+    "du": "schalte aus!",
+    "ihr": "schaltet aus!",
+    "sie": "schalten Sie aus!"
+   },
+   "konjunktiv1": "schalte aus",
+   "konjunktiv2": "würde ausschalten"
+  },
+  "usage": "[+ Akk] ausschalten + Akkusativ (trennbar: schaltet … aus)",
+  "aliases": [
+   "schaltet aus",
+   "schaltete aus",
+   "ausgeschaltet"
+  ],
+  "examples": [
+   {
+    "de": "Schalte das Radio aus.",
+    "mm": "ရေဒီယိုကို ပိတ်လိုက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "ankommen",
+  "german": "ankommen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "ရောက်သည်",
+   "ဆိုက်ရောက်သည်"
+  ],
+  "english": [
+   "arrive"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "komme an",
+    "du": "kommst an",
+    "er": "kommt an",
+    "wir": "kommen an",
+    "ihr": "kommt an",
+    "sie": "kommen an"
+   },
+   "preterite": "kam an",
+   "perfect": "ist angekommen",
+   "imperative": {
+    "du": "komm an!",
+    "ihr": "kommt an!",
+    "sie": "kommen Sie an!"
+   },
+   "konjunktiv1": "komme an",
+   "konjunktiv2": "käme an / würde ankommen"
+  },
+  "usage": "sein-Perfekt / ankommen in + Dativ (trennbar: kommt … an)",
+  "aliases": [
+   "kommt an",
+   "kam an",
+   "angekommen"
+  ],
+  "examples": [
+   {
+    "de": "Der Zug kommt um 10 Uhr an.",
+    "mm": "ရထားက ၁၀ နာရီမှာ ရောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abfahren",
+  "german": "abfahren",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ထွက်ခွာသည်",
+   "သွားသည်"
+  ],
+  "english": [
+   "depart",
+   "leave"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "fahre ab",
+    "du": "fährst ab",
+    "er": "fährt ab",
+    "wir": "fahren ab",
+    "ihr": "fahrt ab",
+    "sie": "fahren ab"
+   },
+   "preterite": "fuhr ab",
+   "perfect": "ist abgefahren",
+   "imperative": {
+    "du": "fahr ab!",
+    "ihr": "fahrt ab!",
+    "sie": "fahren Sie ab!"
+   },
+   "konjunktiv1": "fahre ab",
+   "konjunktiv2": "führe ab / würde abfahren"
+  },
+  "usage": "sein-Perfekt (trennbar: fährt … ab)",
+  "aliases": [
+   "fährt ab",
+   "fuhr ab",
+   "abgefahren"
+  ],
+  "examples": [
+   {
+    "de": "Der Bus fährt um 8 Uhr ab.",
+    "mm": "ဘတ်စ်ကား ၈ နာရီမှာ ထွက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ausziehen",
+  "german": "ausziehen",
+  "type": "verb",
+  "cefr": "B1",
+  "separable": true,
+  "meanings": [
+   "ပြောင်းထွက်သည်",
+   "ဝတ်စားချွတ်သည်"
+  ],
+  "english": [
+   "move out",
+   "take off (clothes)"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "ziehe aus",
+    "du": "ziehst aus",
+    "er": "zieht aus",
+    "wir": "ziehen aus",
+    "ihr": "zieht aus",
+    "sie": "ziehen aus"
+   },
+   "preterite": "zog aus",
+   "perfect": "ist ausgezogen",
+   "imperative": {
+    "du": "zieh aus!",
+    "ihr": "zieht aus!",
+    "sie": "ziehen Sie aus!"
+   },
+   "konjunktiv1": "ziehe aus",
+   "konjunktiv2": "zöge aus / würde ausziehen"
+  },
+  "usage": "sein-Perfekt (intransitiv) / ausziehen + Akkusativ (Kleidung, trennbar)",
+  "aliases": [
+   "zieht aus",
+   "zog aus",
+   "ausgezogen"
+  ],
+  "examples": [
+   {
+    "de": "Er zieht nächsten Monat aus.",
+    "mm": "သူ လာမယ့်လမှာ ပြောင်းထွက်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einziehen",
+  "german": "einziehen",
+  "type": "verb",
+  "cefr": "B1",
+  "separable": true,
+  "meanings": [
+   "ပြောင်းဝင်သည်"
+  ],
+  "english": [
+   "move in"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "ziehe ein",
+    "du": "ziehst ein",
+    "er": "zieht ein",
+    "wir": "ziehen ein",
+    "ihr": "zieht ein",
+    "sie": "ziehen ein"
+   },
+   "preterite": "zog ein",
+   "perfect": "ist eingezogen",
+   "imperative": {
+    "du": "zieh ein!",
+    "ihr": "zieht ein!",
+    "sie": "ziehen Sie ein!"
+   },
+   "konjunktiv1": "ziehe ein",
+   "konjunktiv2": "zöge ein / würde einziehen"
+  },
+  "usage": "sein-Perfekt / einziehen in + Akkusativ (trennbar: zieht … ein)",
+  "aliases": [
+   "zieht ein",
+   "zog ein",
+   "eingezogen"
+  ],
+  "examples": [
+   {
+    "de": "Wir ziehen nächste Woche ein.",
+    "mm": "ကျွန်တော်တို့ နောက်အပတ် ပြောင်းဝင်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einkaufen",
+  "german": "einkaufen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "ဈေးဝယ်သည်",
+   "ဈေးသွားသည်"
+  ],
+  "english": [
+   "go shopping",
+   "shop"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "kaufe ein",
+    "du": "kaufst ein",
+    "er": "kauft ein",
+    "wir": "kaufen ein",
+    "ihr": "kauft ein",
+    "sie": "kaufen ein"
+   },
+   "preterite": "kaufte ein",
+   "perfect": "hat eingekauft",
+   "imperative": {
+    "du": "kauf ein!",
+    "ihr": "kauft ein!",
+    "sie": "kaufen Sie ein!"
+   },
+   "konjunktiv1": "kaufe ein",
+   "konjunktiv2": "würde einkaufen"
+  },
+  "usage": "einkaufen gehen / einkaufen + Akkusativ (trennbar: kauft … ein)",
+  "aliases": [
+   "kauft ein",
+   "kaufte ein",
+   "eingekauft"
+  ],
+  "examples": [
+   {
+    "de": "Ich kaufe im Supermarkt ein.",
+    "mm": "ကျွန်တော် စူပါမားကက်မှာ ဈေးဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "anziehen",
+  "german": "anziehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ဝတ်ဆင်သည်"
+  ],
+  "english": [
+   "put on (clothes)",
+   "get dressed"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "ziehe an",
+    "du": "ziehst an",
+    "er": "zieht an",
+    "wir": "ziehen an",
+    "ihr": "zieht an",
+    "sie": "ziehen an"
+   },
+   "preterite": "zog an",
+   "perfect": "hat angezogen",
+   "imperative": {
+    "du": "zieh an!",
+    "ihr": "zieht an!",
+    "sie": "ziehen Sie an!"
+   },
+   "konjunktiv1": "ziehe an",
+   "konjunktiv2": "zöge an / würde anziehen"
+  },
+  "usage": "[+ Akk] anziehen + Akkusativ (Kleidung, trennbar: zieht … an)",
+  "aliases": [
+   "zieht an",
+   "zog an",
+   "angezogen"
+  ],
+  "examples": [
+   {
+    "de": "Zieh deine Jacke an.",
+    "mm": "မင်းရဲ့ ဂျာကင်ကို ဝတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "vorstellen",
+  "german": "vorstellen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "မိတ်ဆက်သည်",
+   "တင်ဆက်သည်"
+  ],
+  "english": [
+   "introduce",
+   "present"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stelle vor",
+    "du": "stellst vor",
+    "er": "stellt vor",
+    "wir": "stellen vor",
+    "ihr": "stellt vor",
+    "sie": "stellen vor"
+   },
+   "preterite": "stellte vor",
+   "perfect": "hat vorgestellt",
+   "imperative": {
+    "du": "stell vor!",
+    "ihr": "stellt vor!",
+    "sie": "stellen Sie vor!"
+   },
+   "konjunktiv1": "stelle vor",
+   "konjunktiv2": "würde vorstellen"
+  },
+  "usage": "sich vorstellen (reflexiv) / vorstellen + Akkusativ (trennbar: stellt … vor)",
+  "aliases": [
+   "stellt vor",
+   "stellte vor",
+   "vorgestellt"
+  ],
+  "examples": [
+   {
+    "de": "Darf ich mich vorstellen?",
+    "mm": "ကျွန်တော် မိတ်ဆက်ပေးနိုင်မလား။"
+   }
+  ]
+ },
+ {
+  "id": "zurückgehen",
+  "german": "zurückgehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပြန်သွားသည်"
+  ],
+  "english": [
+   "go back",
+   "return"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gehe zurück",
+    "du": "gehst zurück",
+    "er": "geht zurück",
+    "wir": "gehen zurück",
+    "ihr": "geht zurück",
+    "sie": "gehen zurück"
+   },
+   "preterite": "ging zurück",
+   "perfect": "ist zurückgegangen",
+   "imperative": {
+    "du": "geh zurück!",
+    "ihr": "geht zurück!",
+    "sie": "gehen Sie zurück!"
+   },
+   "konjunktiv1": "gehe zurück",
+   "konjunktiv2": "ginge zurück / würde zurückgehen"
+  },
+  "usage": "sein-Perfekt (trennbar: geht … zurück)",
+  "aliases": [
+   "geht zurück",
+   "ging zurück",
+   "zurückgegangen"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe zurück nach Hause.",
+    "mm": "ကျွန်တော် အိမ်ပြန်သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "helfen",
+  "german": "helfen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ကူညီသည်"
+  ],
+  "english": [
+   "help"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "helfe",
+    "du": "hilfst",
+    "er": "hilft",
+    "wir": "helfen",
+    "ihr": "helft",
+    "sie": "helfen"
+   },
+   "preterite": "half",
+   "perfect": "hat geholfen",
+   "imperative": {
+    "du": "hilf!",
+    "ihr": "helft!",
+    "sie": "helfen Sie!"
+   },
+   "konjunktiv1": "helfe",
+   "konjunktiv2": "hülfe / würde helfen"
+  },
+  "usage": "[+ Dat] helfen + Dativ (jemandem helfen)",
+  "aliases": [
+   "hilft",
+   "half",
+   "geholfen"
+  ],
+  "examples": [
+   {
+    "de": "Kannst du mir helfen?",
+    "mm": "မင်း ကျွန်တော့်ကို ကူနိုင်မလား။"
+   }
+  ]
+ },
+ {
+  "id": "bringen",
+  "german": "bringen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ယူဆောင်လာသည်",
+   "ပို့သည်"
+  ],
+  "english": [
+   "bring",
+   "take"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bringe",
+    "du": "bringst",
+    "er": "bringt",
+    "wir": "bringen",
+    "ihr": "bringt",
+    "sie": "bringen"
+   },
+   "preterite": "brachte",
+   "perfect": "hat gebracht",
+   "imperative": {
+    "du": "bring!",
+    "ihr": "bringt!",
+    "sie": "bringen Sie!"
+   },
+   "konjunktiv1": "bringe",
+   "konjunktiv2": "brächte / würde bringen"
+  },
+  "usage": "[+ Dat+Akk] bringen + Dativ + Akkusativ (jemandem etwas bringen)",
+  "aliases": [
+   "bringt",
+   "brachte",
+   "gebracht"
+  ],
+  "examples": [
+   {
+    "de": "Kannst du mir Wasser bringen?",
+    "mm": "ကျွန်တော့်ကို ရေ ယူဆောင်လာနိုင်မလား။"
+   }
+  ]
+ },
+ {
+  "id": "geben",
+  "german": "geben",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပေးသည်"
+  ],
+  "english": [
+   "give"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gebe",
+    "du": "gibst",
+    "er": "gibt",
+    "wir": "geben",
+    "ihr": "gebt",
+    "sie": "geben"
+   },
+   "preterite": "gab",
+   "perfect": "hat gegeben",
+   "imperative": {
+    "du": "gib!",
+    "ihr": "gebt!",
+    "sie": "geben Sie!"
+   },
+   "konjunktiv1": "gebe",
+   "konjunktiv2": "gäbe / würde geben"
+  },
+  "usage": "[+ Dat+Akk] geben + Dativ + Akkusativ (jemandem etwas geben)",
+  "aliases": [
+   "gibt",
+   "gab",
+   "gegeben"
+  ],
+  "examples": [
+   {
+    "de": "Gib mir bitte das Buch.",
+    "mm": "ကျေးဇူးပြု၍ ကျွန်တော့်ကို စာအုပ်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "nehmen",
+  "german": "nehmen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ယူသည်",
+   "ကိုင်သည်"
+  ],
+  "english": [
+   "take"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "nehme",
+    "du": "nimmst",
+    "er": "nimmt",
+    "wir": "nehmen",
+    "ihr": "nehmt",
+    "sie": "nehmen"
+   },
+   "preterite": "nahm",
+   "perfect": "hat genommen",
+   "imperative": {
+    "du": "nimm!",
+    "ihr": "nehmt!",
+    "sie": "nehmen Sie!"
+   },
+   "konjunktiv1": "nehme",
+   "konjunktiv2": "nähme / würde nehmen"
+  },
+  "usage": "[+ Akk] nehmen + Akkusativ",
+  "aliases": [
+   "nimmt",
+   "nahm",
+   "genommen"
+  ],
+  "examples": [
+   {
+    "de": "Nimm den Bus.",
+    "mm": "ဘတ်စ်ကားစီးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "brauchen",
+  "german": "brauchen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "လိုအပ်သည်",
+   "လိုသည်"
+  ],
+  "english": [
+   "need",
+   "require"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "brauche",
+    "du": "brauchst",
+    "er": "braucht",
+    "wir": "brauchen",
+    "ihr": "braucht",
+    "sie": "brauchen"
+   },
+   "preterite": "brauchte",
+   "perfect": "hat gebraucht",
+   "imperative": {
+    "du": "brauch!",
+    "ihr": "braucht!",
+    "sie": "brauchen Sie!"
+   },
+   "konjunktiv1": "brauche",
+   "konjunktiv2": "würde brauchen"
+  },
+  "usage": "[+ Akk] brauchen + Akkusativ",
+  "aliases": [
+   "braucht",
+   "brauchte",
+   "gebraucht"
+  ],
+  "examples": [
+   {
+    "de": "Ich brauche Hilfe.",
+    "mm": "ကျွန်တော် အကူအညီ လိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "machen",
+  "german": "machen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "လုပ်သည်",
+   "ပြုသည်"
+  ],
+  "english": [
+   "make",
+   "do"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mache",
+    "du": "machst",
+    "er": "macht",
+    "wir": "machen",
+    "ihr": "macht",
+    "sie": "machen"
+   },
+   "preterite": "machte",
+   "perfect": "hat gemacht",
+   "imperative": {
+    "du": "mach!",
+    "ihr": "macht!",
+    "sie": "machen Sie!"
+   },
+   "konjunktiv1": "mache",
+   "konjunktiv2": "würde machen"
+  },
+  "usage": "[+ Akk] machen + Akkusativ",
+  "aliases": [
+   "macht",
+   "machte",
+   "gemacht"
+  ],
+  "examples": [
+   {
+    "de": "Was machst du?",
+    "mm": "မင်း ဘာလုပ်နေတာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "haben",
+  "german": "haben",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ရှိသည်",
+   "ပိုင်ဆိုင်သည်"
+  ],
+  "english": [
+   "have"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "habe",
+    "du": "hast",
+    "er": "hat",
+    "wir": "haben",
+    "ihr": "habt",
+    "sie": "haben"
+   },
+   "preterite": "hatte",
+   "perfect": "hat gehabt",
+   "imperative": {
+    "du": "hab!",
+    "ihr": "habt!",
+    "sie": "haben Sie!"
+   },
+   "konjunktiv1": "habe",
+   "konjunktiv2": "hätte / würde haben"
+  },
+  "usage": "[+ Akk] haben + Akkusativ",
+  "aliases": [
+   "hat",
+   "hatte",
+   "gehabt"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe Zeit.",
+    "mm": "ကျွန်တော်မှာ အချိန်ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sein",
+  "german": "sein",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဖြစ်သည်",
+   "ရှိသည်"
+  ],
+  "english": [
+   "be"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bin",
+    "du": "bist",
+    "er": "ist",
+    "wir": "sind",
+    "ihr": "seid",
+    "sie": "sind"
+   },
+   "preterite": "war",
+   "perfect": "ist gewesen",
+   "imperative": {
+    "du": "sei!",
+    "ihr": "seid!",
+    "sie": "seien Sie!"
+   },
+   "konjunktiv1": "sei",
+   "konjunktiv2": "wäre / würde sein"
+  },
+  "usage": "sein + Adjektiv/Nomen (Hilfsverb)",
+  "aliases": [
+   "ist",
+   "war",
+   "gewesen",
+   "bin",
+   "bist",
+   "sind",
+   "seid"
+  ],
+  "examples": [
+   {
+    "de": "Ich bin müde.",
+    "mm": "ကျွန်တော် ပင်ပန်းနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "werden",
+  "german": "werden",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖြစ်လာသည်",
+   "ဖြစ်မည်"
+  ],
+  "english": [
+   "become",
+   "will"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "werde",
+    "du": "wirst",
+    "er": "wird",
+    "wir": "werden",
+    "ihr": "werdet",
+    "sie": "werden"
+   },
+   "preterite": "wurde",
+   "perfect": "ist geworden",
+   "imperative": {
+    "du": "werd!",
+    "ihr": "werdet!",
+    "sie": "werden Sie!"
+   },
+   "konjunktiv1": "werde",
+   "konjunktiv2": "würde / würde werden"
+  },
+  "usage": "werden + Adjektiv/Nomen (Hilfsverb für Futur/Passiv)",
+  "aliases": [
+   "wird",
+   "wurde",
+   "geworden"
+  ],
+  "examples": [
+   {
+    "de": "Er wird Arzt.",
+    "mm": "သူ ဆရာဝန် ဖြစ်လာမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fahren",
+  "german": "fahren",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "မောင်းသည်",
+   "စီးသွားသည်"
+  ],
+  "english": [
+   "drive",
+   "travel",
+   "ride"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "fahre",
+    "du": "fährst",
+    "er": "fährt",
+    "wir": "fahren",
+    "ihr": "fahrt",
+    "sie": "fahren"
+   },
+   "preterite": "fuhr",
+   "perfect": "ist gefahren",
+   "imperative": {
+    "du": "fahr!",
+    "ihr": "fahrt!",
+    "sie": "fahren Sie!"
+   },
+   "konjunktiv1": "fahre",
+   "konjunktiv2": "führe / würde fahren"
+  },
+  "usage": "sein-Perfekt / fahren mit + Dativ (Verkehrsmittel)",
+  "aliases": [
+   "fährt",
+   "fuhr",
+   "gefahren"
+  ],
+  "examples": [
+   {
+    "de": "Ich fahre mit dem Bus.",
+    "mm": "ကျွန်တော် ဘတ်စ်ကားနဲ့ သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wohnen",
+  "german": "wohnen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "နေထိုင်သည်",
+   "နေသည်"
+  ],
+  "english": [
+   "live",
+   "reside"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wohne",
+    "du": "wohnst",
+    "er": "wohnt",
+    "wir": "wohnen",
+    "ihr": "wohnt",
+    "sie": "wohnen"
+   },
+   "preterite": "wohnte",
+   "perfect": "hat gewohnt",
+   "imperative": {
+    "du": "wohn!",
+    "ihr": "wohnt!",
+    "sie": "wohnen Sie!"
+   },
+   "konjunktiv1": "wohne",
+   "konjunktiv2": "würde wohnen"
+  },
+  "usage": "wohnen in + Dativ (Ort)",
+  "aliases": [
+   "wohnt",
+   "wohnte",
+   "gewohnt"
+  ],
+  "examples": [
+   {
+    "de": "Wo wohnst du?",
+    "mm": "မင်း ဘယ်မှာ နေတာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "kochen",
+  "german": "kochen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ချက်ပြုတ်သည်"
+  ],
+  "english": [
+   "cook"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "koche",
+    "du": "kochst",
+    "er": "kocht",
+    "wir": "kochen",
+    "ihr": "kocht",
+    "sie": "kochen"
+   },
+   "preterite": "kochte",
+   "perfect": "hat gekocht",
+   "imperative": {
+    "du": "koch!",
+    "ihr": "kocht!",
+    "sie": "kochen Sie!"
+   },
+   "konjunktiv1": "koche",
+   "konjunktiv2": "würde kochen"
+  },
+  "usage": "[+ Akk] kochen + Akkusativ",
+  "aliases": [
+   "kocht",
+   "kochte",
+   "gekocht"
+  ],
+  "examples": [
+   {
+    "de": "Ich koche heute Abend.",
+    "mm": "ကျွန်တော် ဒီညနေ ချက်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bezahlen",
+  "german": "bezahlen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ငွေပေးသည်",
+   "ပေးချေသည်"
+  ],
+  "english": [
+   "pay"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bezahle",
+    "du": "bezahlst",
+    "er": "bezahlt",
+    "wir": "bezahlen",
+    "ihr": "bezahlt",
+    "sie": "bezahlen"
+   },
+   "preterite": "bezahlte",
+   "perfect": "hat bezahlt",
+   "imperative": {
+    "du": "bezahl!",
+    "ihr": "bezahlt!",
+    "sie": "bezahlen Sie!"
+   },
+   "konjunktiv1": "bezahle",
+   "konjunktiv2": "würde bezahlen"
+  },
+  "usage": "[+ Akk] bezahlen + Akkusativ",
+  "aliases": [
+   "bezahlt",
+   "bezahlte",
+   "bezahlt"
+  ],
+  "examples": [
+   {
+    "de": "Ich bezahle die Rechnung.",
+    "mm": "ကျွန်တော် ငွေတောင်းခံလွှာ ပေးချေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "küssen",
+  "german": "küssen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "နမ်းသည်"
+  ],
+  "english": [
+   "kiss"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "küsse",
+    "du": "küsst",
+    "er": "küsst",
+    "wir": "küssen",
+    "ihr": "küsst",
+    "sie": "küssen"
+   },
+   "preterite": "küsste",
+   "perfect": "hat geküsst",
+   "imperative": {
+    "du": "küss!",
+    "ihr": "küsst!",
+    "sie": "küssen Sie!"
+   },
+   "konjunktiv1": "küsse",
+   "konjunktiv2": "würde küssen"
+  },
+  "usage": "küssen + Akkusativ / sich küssen (gegenseitig)",
+  "aliases": [
+   "küsst",
+   "küsste",
+   "geküsst"
+  ],
+  "examples": [
+   {
+    "de": "Er küsst sie.",
+    "mm": "သူ သူမကို နမ်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mieten",
+  "german": "mieten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ငှားရမ်းသည်"
+  ],
+  "english": [
+   "rent",
+   "hire"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "miete",
+    "du": "mietest",
+    "er": "mietet",
+    "wir": "mieten",
+    "ihr": "mietet",
+    "sie": "mieten"
+   },
+   "preterite": "mietete",
+   "perfect": "hat gemietet",
+   "imperative": {
+    "du": "miet!",
+    "ihr": "mietet!",
+    "sie": "mieten Sie!"
+   },
+   "konjunktiv1": "miete",
+   "konjunktiv2": "würde mieten"
+  },
+  "usage": "mieten + Akkusativ",
+  "aliases": [
+   "mietet",
+   "mietete",
+   "gemietet"
+  ],
+  "examples": [
+   {
+    "de": "Ich miete ein Auto.",
+    "mm": "ကျွန်တော် ကား ငှားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "putzen",
+  "german": "putzen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "သန့်ရှင်းရေးလုပ်သည်",
+   "ကြက်ဆင်သည်"
+  ],
+  "english": [
+   "clean",
+   "polish"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "putze",
+    "du": "putzt",
+    "er": "putzt",
+    "wir": "putzen",
+    "ihr": "putzt",
+    "sie": "putzen"
+   },
+   "preterite": "putzte",
+   "perfect": "hat geputzt",
+   "imperative": {
+    "du": "putz!",
+    "ihr": "putzt!",
+    "sie": "putzen Sie!"
+   },
+   "konjunktiv1": "putze",
+   "konjunktiv2": "würde putzen"
+  },
+  "usage": "putzen + Akkusativ / Zähne putzen",
+  "aliases": [
+   "putzt",
+   "putzte",
+   "geputzt"
+  ],
+  "examples": [
+   {
+    "de": "Ich putze das Zimmer.",
+    "mm": "ကျွန်တော် အခန်း သန့်ရှင်းရေးလုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wandern",
+  "german": "wandern",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တောင်တက်သည်",
+   "ခရီးလမ်းလျှောက်သည်"
+  ],
+  "english": [
+   "hike",
+   "ramble"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wandere",
+    "du": "wanderst",
+    "er": "wandert",
+    "wir": "wandern",
+    "ihr": "wandert",
+    "sie": "wandern"
+   },
+   "preterite": "wanderte",
+   "perfect": "ist gewandert",
+   "imperative": {
+    "du": "wandere!",
+    "ihr": "wandert!",
+    "sie": "wandern Sie!"
+   },
+   "konjunktiv1": "wandere",
+   "konjunktiv2": "würde wandern"
+  },
+  "usage": "sein-Perfekt / wandern durch + Akkusativ / wandern in + Dativ",
+  "aliases": [
+   "wandert",
+   "wanderte",
+   "gewandert"
+  ],
+  "examples": [
+   {
+    "de": "Wir wandern im Wald.",
+    "mm": "ကျွန်တော်တို့ တောထဲ လမ်းလျှောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schwimmen",
+  "german": "schwimmen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ရေကူးသည်"
+  ],
+  "english": [
+   "swim"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schwimme",
+    "du": "schwimmst",
+    "er": "schwimmt",
+    "wir": "schwimmen",
+    "ihr": "schwimmt",
+    "sie": "schwimmen"
+   },
+   "preterite": "schwamm",
+   "perfect": "ist geschwommen",
+   "imperative": {
+    "du": "schwimm!",
+    "ihr": "schwimmt!",
+    "sie": "schwimmen Sie!"
+   },
+   "konjunktiv1": "schwimme",
+   "konjunktiv2": "schwömme / würde schwimmen"
+  },
+  "usage": "sein-Perfekt (Bewegung) / haben-Perfekt (Aktivität: Ich habe geschwommen.)",
+  "aliases": [
+   "schwimmt",
+   "schwamm",
+   "geschwommen"
+  ],
+  "examples": [
+   {
+    "de": "Ich schwimme gern.",
+    "mm": "ကျွန်တော် ရေကူး ကြိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "reisen",
+  "german": "reisen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခရီးသွားသည်"
+  ],
+  "english": [
+   "travel"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "reise",
+    "du": "reist",
+    "er": "reist",
+    "wir": "reisen",
+    "ihr": "reist",
+    "sie": "reisen"
+   },
+   "preterite": "reiste",
+   "perfect": "ist gereist",
+   "imperative": {
+    "du": "reis!",
+    "ihr": "reist!",
+    "sie": "reisen Sie!"
+   },
+   "konjunktiv1": "reise",
+   "konjunktiv2": "würde reisen"
+  },
+  "usage": "sein-Perfekt / reisen nach + Dativ / reisen durch + Akkusativ",
+  "aliases": [
+   "reist",
+   "reiste",
+   "gereist"
+  ],
+  "examples": [
+   {
+    "de": "Ich reise viel.",
+    "mm": "ကျွန်တော် ခရီးများများ သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "genießen",
+  "german": "genießen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ခံစားသည်",
+   "အပျော်ခံသည်"
+  ],
+  "english": [
+   "enjoy"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "genieße",
+    "du": "genießt",
+    "er": "genießt",
+    "wir": "genießen",
+    "ihr": "genießt",
+    "sie": "genießen"
+   },
+   "preterite": "genoss",
+   "perfect": "hat genossen",
+   "imperative": {
+    "du": "genieß!",
+    "ihr": "genießt!",
+    "sie": "genießen Sie!"
+   },
+   "konjunktiv1": "genieße",
+   "konjunktiv2": "genösse / würde genießen"
+  },
+  "usage": "genießen + Akkusativ",
+  "aliases": [
+   "genießt",
+   "genoss",
+   "genossen"
+  ],
+  "examples": [
+   {
+    "de": "Ich genieße den Urlaub.",
+    "mm": "ကျွန်တော် အားလပ်ချိန်ကို ခံစားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "besuchen",
+  "german": "besuchen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "သွားရောက်သည်",
+   "ဆွေးနွေးသည်"
+  ],
+  "english": [
+   "visit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "besuche",
+    "du": "besuchst",
+    "er": "besucht",
+    "wir": "besuchen",
+    "ihr": "besucht",
+    "sie": "besuchen"
+   },
+   "preterite": "besuchte",
+   "perfect": "hat besucht",
+   "imperative": {
+    "du": "besuch!",
+    "ihr": "besucht!",
+    "sie": "besuchen Sie!"
+   },
+   "konjunktiv1": "besuche",
+   "konjunktiv2": "würde besuchen"
+  },
+  "usage": "besuchen + Akkusativ",
+  "aliases": [
+   "besucht",
+   "besuchte",
+   "besucht"
+  ],
+  "examples": [
+   {
+    "de": "Ich besuche meine Familie.",
+    "mm": "ကျွန်တော် မိသားစုကို သွားရောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "buchen",
+  "german": "buchen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြိုတင်မှာသည်",
+   "ကြိုတင်ဘွတ်ကင်လုပ်သည်"
+  ],
+  "english": [
+   "book",
+   "reserve"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "buche",
+    "du": "buchst",
+    "er": "bucht",
+    "wir": "buchen",
+    "ihr": "bucht",
+    "sie": "buchen"
+   },
+   "preterite": "buchte",
+   "perfect": "hat gebucht",
+   "imperative": {
+    "du": "buch!",
+    "ihr": "bucht!",
+    "sie": "buchen Sie!"
+   },
+   "konjunktiv1": "buche",
+   "konjunktiv2": "würde buchen"
+  },
+  "usage": "buchen + Akkusativ",
+  "aliases": [
+   "bucht",
+   "buchte",
+   "gebucht"
+  ],
+  "examples": [
+   {
+    "de": "Ich buche ein Hotel.",
+    "mm": "ကျွန်တော် ဟိုတယ် ကြိုတင်မှာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "planen",
+  "german": "planen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စီစဉ်သည်",
+   "အစီအစဉ်ချသည်"
+  ],
+  "english": [
+   "plan"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "plane",
+    "du": "planst",
+    "er": "plant",
+    "wir": "planen",
+    "ihr": "plant",
+    "sie": "planen"
+   },
+   "preterite": "plante",
+   "perfect": "hat geplant",
+   "imperative": {
+    "du": "plan!",
+    "ihr": "plant!",
+    "sie": "planen Sie!"
+   },
+   "konjunktiv1": "plane",
+   "konjunktiv2": "würde planen"
+  },
+  "usage": "planen + Akkusativ / planen + zu + Infinitiv",
+  "aliases": [
+   "plant",
+   "plante",
+   "geplant"
+  ],
+  "examples": [
+   {
+    "de": "Ich plane meine Reise.",
+    "mm": "ကျွန်တော် ခရီးစဉ် စီစဉ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "parken",
+  "german": "parken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကားရပ်သည်"
+  ],
+  "english": [
+   "park"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "parke",
+    "du": "parkst",
+    "er": "parkt",
+    "wir": "parken",
+    "ihr": "parkt",
+    "sie": "parken"
+   },
+   "preterite": "parkte",
+   "perfect": "hat geparkt",
+   "imperative": {
+    "du": "park!",
+    "ihr": "parkt!",
+    "sie": "parken Sie!"
+   },
+   "konjunktiv1": "parke",
+   "konjunktiv2": "würde parken"
+  },
+  "usage": "parken + Akkusativ / hier parken verboten",
+  "aliases": [
+   "parkt",
+   "parkte",
+   "geparkt"
+  ],
+  "examples": [
+   {
+    "de": "Ich parke das Auto.",
+    "mm": "ကျွန်တော် ကားရပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "tanken",
+  "german": "tanken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆီဖြည့်သည်"
+  ],
+  "english": [
+   "fill up",
+   "refuel"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "tanke",
+    "du": "tankst",
+    "er": "tankt",
+    "wir": "tanken",
+    "ihr": "tankt",
+    "sie": "tanken"
+   },
+   "preterite": "tankte",
+   "perfect": "hat getankt",
+   "imperative": {
+    "du": "tank!",
+    "ihr": "tankt!",
+    "sie": "tanken Sie!"
+   },
+   "konjunktiv1": "tanke",
+   "konjunktiv2": "würde tanken"
+  },
+  "usage": "tanken + Akkusativ (Benzin tanken)",
+  "aliases": [
+   "tankt",
+   "tankte",
+   "getankt"
+  ],
+  "examples": [
+   {
+    "de": "Ich muss tanken.",
+    "mm": "ကျွန်တော် ဆီဖြည့်ရမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "frühstücken",
+  "german": "frühstücken",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "မနက်စာ စားသည်"
+  ],
+  "english": [
+   "have breakfast"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "frühstücke",
+    "du": "frühstückst",
+    "er": "frühstückt",
+    "wir": "frühstücken",
+    "ihr": "frühstückt",
+    "sie": "frühstücken"
+   },
+   "preterite": "frühstückte",
+   "perfect": "hat gefrühstückt",
+   "imperative": {
+    "du": "frühstück!",
+    "ihr": "frühstückt!",
+    "sie": "frühstücken Sie!"
+   },
+   "konjunktiv1": "frühstücke",
+   "konjunktiv2": "würde frühstücken"
+  },
+  "aliases": [
+   "frühstückt",
+   "frühstückte",
+   "gefrühstückt"
+  ],
+  "examples": [
+   {
+    "de": "Ich frühstücke um 7 Uhr.",
+    "mm": "ကျွန်တော် ၇ နာရီမှာ မနက်စာ စားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schützen",
+  "german": "schützen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ကာကွယ်သည်"
+  ],
+  "english": [
+   "protect"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schütze",
+    "du": "schützt",
+    "er": "schützt",
+    "wir": "schützen",
+    "ihr": "schützt",
+    "sie": "schützen"
+   },
+   "preterite": "schützte",
+   "perfect": "hat geschützt",
+   "imperative": {
+    "du": "schütz!",
+    "ihr": "schützt!",
+    "sie": "schützen Sie!"
+   },
+   "konjunktiv1": "schütze",
+   "konjunktiv2": "würde schützen"
+  },
+  "usage": "schützen + Akkusativ / schützen vor + Dativ",
+  "aliases": [
+   "schützt",
+   "schützte",
+   "geschützt"
+  ],
+  "examples": [
+   {
+    "de": "Schütz dich!",
+    "mm": "မင်းကိုယ်ကို ကာကွယ်ပါ!"
+   }
+  ]
+ },
+ {
+  "id": "backen",
+  "german": "backen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖုတ်သည်"
+  ],
+  "english": [
+   "bake"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "backe",
+    "du": "bäckst",
+    "er": "bäckt",
+    "wir": "backen",
+    "ihr": "backt",
+    "sie": "backen"
+   },
+   "preterite": "backte",
+   "perfect": "hat gebacken",
+   "imperative": {
+    "du": "back!",
+    "ihr": "backt!",
+    "sie": "backen Sie!"
+   },
+   "konjunktiv1": "backe",
+   "konjunktiv2": "würde backen"
+  },
+  "usage": "backen + Akkusativ",
+  "aliases": [
+   "bäckt",
+   "backte",
+   "gebacken"
+  ],
+  "examples": [
+   {
+    "de": "Sie bäckt einen Kuchen.",
+    "mm": "သူမ ကိတ်မုန့် ဖုတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "benutzen",
+  "german": "benutzen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အသုံးပြုသည်",
+   "သုံးသည်"
+  ],
+  "english": [
+   "use"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "benutze",
+    "du": "benutzt",
+    "er": "benutzt",
+    "wir": "benutzen",
+    "ihr": "benutzt",
+    "sie": "benutzen"
+   },
+   "preterite": "benutzte",
+   "perfect": "hat benutzt",
+   "imperative": {
+    "du": "benutz!",
+    "ihr": "benutzt!",
+    "sie": "benutzen Sie!"
+   },
+   "konjunktiv1": "benutze",
+   "konjunktiv2": "würde benutzen"
+  },
+  "usage": "benutzen + Akkusativ",
+  "aliases": [
+   "benutzt",
+   "benutzte",
+   "benutzt"
+  ],
+  "examples": [
+   {
+    "de": "Darf ich das benutzen?",
+    "mm": "ဒါကို သုံးလို့ ရမလား။"
+   }
+  ]
+ },
+ {
+  "id": "landen",
+  "german": "landen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆင်းသက်သည်",
+   "ရောက်သည်"
+  ],
+  "english": [
+   "land"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lande",
+    "du": "landest",
+    "er": "landet",
+    "wir": "landen",
+    "ihr": "landet",
+    "sie": "landen"
+   },
+   "preterite": "landete",
+   "perfect": "ist gelandet",
+   "imperative": {
+    "du": "lande!",
+    "ihr": "landet!",
+    "sie": "landen Sie!"
+   },
+   "konjunktiv1": "lande",
+   "konjunktiv2": "würde landen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "landet",
+   "landete",
+   "gelandet"
+  ],
+  "examples": [
+   {
+    "de": "Das Flugzeug landet.",
+    "mm": "လေယာဉ် ဆင်းသက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "überholen",
+  "german": "überholen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ကျော်တက်သည်",
+   "ကျော်ဖြတ်သည်"
+  ],
+  "english": [
+   "overtake",
+   "pass"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "überhole",
+    "du": "überholst",
+    "er": "überholt",
+    "wir": "überholen",
+    "ihr": "überholt",
+    "sie": "überholen"
+   },
+   "preterite": "überholte",
+   "perfect": "hat überholt",
+   "imperative": {
+    "du": "überhole!",
+    "ihr": "überholt!",
+    "sie": "überholen Sie!"
+   },
+   "konjunktiv1": "überhole",
+   "konjunktiv2": "würde überholen"
+  },
+  "usage": "überholen + Akkusativ (inseparable)",
+  "aliases": [
+   "überholt",
+   "überholte",
+   "überholt"
+  ],
+  "examples": [
+   {
+    "de": "Er überholt das Auto.",
+    "mm": "သူ ကားကို ကျော်တက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schicken",
+  "german": "schicken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပို့သည်",
+   "သွားစေသည်"
+  ],
+  "english": [
+   "send"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schicke",
+    "du": "schickst",
+    "er": "schickt",
+    "wir": "schicken",
+    "ihr": "schickt",
+    "sie": "schicken"
+   },
+   "preterite": "schickte",
+   "perfect": "hat geschickt",
+   "imperative": {
+    "du": "schick!",
+    "ihr": "schickt!",
+    "sie": "schicken Sie!"
+   },
+   "konjunktiv1": "schicke",
+   "konjunktiv2": "würde schicken"
+  },
+  "usage": "schicken + Akkusativ + Dativ (jemandem etwas schicken)",
+  "aliases": [
+   "schickt",
+   "schickte",
+   "geschickt"
+  ],
+  "examples": [
+   {
+    "de": "Ich schicke eine Nachricht.",
+    "mm": "ကျွန်တော် မက်ဆေ့ပို့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "vergessen",
+  "german": "vergessen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "မေ့သည်",
+   "မေ့လျော့သည်"
+  ],
+  "english": [
+   "forget"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "vergesse",
+    "du": "vergisst",
+    "er": "vergisst",
+    "wir": "vergessen",
+    "ihr": "vergesst",
+    "sie": "vergessen"
+   },
+   "preterite": "vergaß",
+   "perfect": "hat vergessen",
+   "imperative": {
+    "du": "vergiss!",
+    "ihr": "vergesst!",
+    "sie": "vergessen Sie!"
+   },
+   "konjunktiv1": "vergesse",
+   "konjunktiv2": "vergäße / würde vergessen"
+  },
+  "usage": "vergessen + Akkusativ / vergessen + zu + Infinitiv",
+  "aliases": [
+   "vergisst",
+   "vergaß",
+   "vergessen"
+  ],
+  "examples": [
+   {
+    "de": "Ich vergesse das immer.",
+    "mm": "ကျွန်တော် ဒါကို အမြဲ မေ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sparen",
+  "german": "sparen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ချွေတာသည်",
+   "စုဆောင်းသည်"
+  ],
+  "english": [
+   "save",
+   "economise"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "spare",
+    "du": "sparst",
+    "er": "spart",
+    "wir": "sparen",
+    "ihr": "spart",
+    "sie": "sparen"
+   },
+   "preterite": "sparte",
+   "perfect": "hat gespart",
+   "imperative": {
+    "du": "spar!",
+    "ihr": "spart!",
+    "sie": "sparen Sie!"
+   },
+   "konjunktiv1": "spare",
+   "konjunktiv2": "würde sparen"
+  },
+  "usage": "sparen + Akkusativ / sparen für + Akkusativ",
+  "aliases": [
+   "spart",
+   "sparte",
+   "gespart"
+  ],
+  "examples": [
+   {
+    "de": "Ich spare Geld.",
+    "mm": "ကျွန်တော် ငွေ စုဆောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erklären",
+  "german": "erklären",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရှင်းပြသည်",
+   "ပြောပြသည်"
+  ],
+  "english": [
+   "explain"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "erkläre",
+    "du": "erklärst",
+    "er": "erklärt",
+    "wir": "erklären",
+    "ihr": "erklärt",
+    "sie": "erklären"
+   },
+   "preterite": "erklärte",
+   "perfect": "hat erklärt",
+   "imperative": {
+    "du": "erkläre!",
+    "ihr": "erklärt!",
+    "sie": "erklären Sie!"
+   },
+   "konjunktiv1": "erkläre",
+   "konjunktiv2": "würde erklären"
+  },
+  "usage": "erklären + Akkusativ + Dativ (jemandem etwas erklären)",
+  "aliases": [
+   "erklärt",
+   "erklärte",
+   "erklärt"
+  ],
+  "examples": [
+   {
+    "de": "Erklär mir das bitte.",
+    "mm": "ဒါကို ရှင်းပြပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "zeigen",
+  "german": "zeigen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပြသည်",
+   "ညွှန်သည်"
+  ],
+  "english": [
+   "show",
+   "point"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "zeige",
+    "du": "zeigst",
+    "er": "zeigt",
+    "wir": "zeigen",
+    "ihr": "zeigt",
+    "sie": "zeigen"
+   },
+   "preterite": "zeigte",
+   "perfect": "hat gezeigt",
+   "imperative": {
+    "du": "zeig!",
+    "ihr": "zeigt!",
+    "sie": "zeigen Sie!"
+   },
+   "konjunktiv1": "zeige",
+   "konjunktiv2": "würde zeigen"
+  },
+  "usage": "zeigen + Akkusativ + Dativ (jemandem etwas zeigen)",
+  "aliases": [
+   "zeigt",
+   "zeigte",
+   "gezeigt"
+  ],
+  "examples": [
+   {
+    "de": "Zeig mir den Weg.",
+    "mm": "လမ်းကို ပြပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "umsteigen",
+  "german": "umsteigen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ယာဉ်လဲသည်",
+   "ပြောင်းစီးသည်"
+  ],
+  "english": [
+   "change (transport)",
+   "transfer"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "steige um",
+    "du": "steigst um",
+    "er": "steigt um",
+    "wir": "steigen um",
+    "ihr": "steigt um",
+    "sie": "steigen um"
+   },
+   "preterite": "stieg um",
+   "perfect": "ist umgestiegen",
+   "imperative": {
+    "du": "steig um!",
+    "ihr": "steigt um!",
+    "sie": "steigen Sie um!"
+   },
+   "konjunktiv1": "steige um",
+   "konjunktiv2": "stiege um / würde umsteigen"
+  },
+  "usage": "sein-Perfekt / trennbar: steigt … um / umsteigen in + Akkusativ",
+  "aliases": [
+   "steigt um",
+   "stieg um",
+   "umgestiegen"
+  ],
+  "examples": [
+   {
+    "de": "Ich muss umsteigen.",
+    "mm": "ကျွန်တော် ယာဉ်လဲရမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abschließen",
+  "german": "abschließen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "သော့ပြတ်သည်",
+   "ပိတ်သည်"
+  ],
+  "english": [
+   "lock",
+   "conclude"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schließe ab",
+    "du": "schließt ab",
+    "er": "schließt ab",
+    "wir": "schließen ab",
+    "ihr": "schließt ab",
+    "sie": "schließen ab"
+   },
+   "preterite": "schloss ab",
+   "perfect": "hat abgeschlossen",
+   "imperative": {
+    "du": "schließe ab!",
+    "ihr": "schließt ab!",
+    "sie": "schließen Sie ab!"
+   },
+   "konjunktiv1": "schließe ab",
+   "konjunktiv2": "schlösse ab / würde abschließen"
+  },
+  "usage": "trennbar: schließt … ab / abschließen + Akkusativ",
+  "aliases": [
+   "schließt ab",
+   "schloss ab",
+   "abgeschlossen"
+  ],
+  "examples": [
+   {
+    "de": "Schließ die Tür ab.",
+    "mm": "တံခါးကို သော့ပြတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "zurückgeben",
+  "german": "zurückgeben",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပြန်ပေးသည်",
+   "ပြန်အပ်သည်"
+  ],
+  "english": [
+   "return",
+   "give back"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gebe zurück",
+    "du": "gibst zurück",
+    "er": "gibt zurück",
+    "wir": "geben zurück",
+    "ihr": "gebt zurück",
+    "sie": "geben zurück"
+   },
+   "preterite": "gab zurück",
+   "perfect": "hat zurückgegeben",
+   "imperative": {
+    "du": "gib zurück!",
+    "ihr": "gebt zurück!",
+    "sie": "geben Sie zurück!"
+   },
+   "konjunktiv1": "gebe zurück",
+   "konjunktiv2": "gäbe zurück / würde zurückgeben"
+  },
+  "usage": "trennbar: gibt … zurück / zurückgeben + Akkusativ + Dativ",
+  "aliases": [
+   "gibt zurück",
+   "gab zurück",
+   "zurückgegeben"
+  ],
+  "examples": [
+   {
+    "de": "Gib mir das zurück.",
+    "mm": "ဒါကို ပြန်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "abbiegen",
+  "german": "abbiegen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ကွေ့သည်",
+   "လမ်းကြောင်းပြောင်းသည်"
+  ],
+  "english": [
+   "turn off",
+   "turn (direction)"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "biege ab",
+    "du": "biegst ab",
+    "er": "biegt ab",
+    "wir": "biegen ab",
+    "ihr": "biegt ab",
+    "sie": "biegen ab"
+   },
+   "preterite": "bog ab",
+   "perfect": "ist abgebogen",
+   "imperative": {
+    "du": "bieg ab!",
+    "ihr": "biegt ab!",
+    "sie": "biegen Sie ab!"
+   },
+   "konjunktiv1": "biege ab",
+   "konjunktiv2": "böge ab / würde abbiegen"
+  },
+  "usage": "sein-Perfekt / trennbar: biegt … ab / links/rechts abbiegen",
+  "aliases": [
+   "biegt ab",
+   "bog ab",
+   "abgebogen"
+  ],
+  "examples": [
+   {
+    "de": "Hier links abbiegen.",
+    "mm": "ဒီမှာ ဘယ်ဘက်ကွေ့ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "aufschließen",
+  "german": "aufschließen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "သော့ဖွင့်သည်"
+  ],
+  "english": [
+   "unlock",
+   "open with key"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schließe auf",
+    "du": "schließt auf",
+    "er": "schließt auf",
+    "wir": "schließen auf",
+    "ihr": "schließt auf",
+    "sie": "schließen auf"
+   },
+   "preterite": "schloss auf",
+   "perfect": "hat aufgeschlossen",
+   "imperative": {
+    "du": "schließe auf!",
+    "ihr": "schließt auf!",
+    "sie": "schließen Sie auf!"
+   },
+   "konjunktiv1": "schließe auf",
+   "konjunktiv2": "schlösse auf / würde aufschließen"
+  },
+  "usage": "trennbar: schließt … auf / aufschließen + Akkusativ",
+  "aliases": [
+   "schließt auf",
+   "schloss auf",
+   "aufgeschlossen"
+  ],
+  "examples": [
+   {
+    "de": "Schließ bitte auf.",
+    "mm": "သော့ဖွင့်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "anstellen",
+  "german": "anstellen",
+  "type": "verb",
+  "cefr": "B1",
+  "separable": true,
+  "meanings": [
+   "ငှားသည်",
+   "ခန့်ထားသည်"
+  ],
+  "english": [
+   "employ",
+   "hire"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stelle an",
+    "du": "stellst an",
+    "er": "stellt an",
+    "wir": "stellen an",
+    "ihr": "stellt an",
+    "sie": "stellen an"
+   },
+   "preterite": "stellte an",
+   "perfect": "hat angestellt",
+   "imperative": {
+    "du": "stell an!",
+    "ihr": "stellt an!",
+    "sie": "stellen Sie an!"
+   },
+   "konjunktiv1": "stelle an",
+   "konjunktiv2": "würde anstellen"
+  },
+  "usage": "trennbar: stellt … an / anstellen + Akkusativ (als + Rolle)",
+  "aliases": [
+   "stellt an",
+   "stellte an",
+   "angestellt"
+  ],
+  "examples": [
+   {
+    "de": "Die Firma stellt mich an.",
+    "mm": "ကုမ္ပဏီ ကျွန်တော်ကို ငှားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ausprobieren",
+  "german": "ausprobieren",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "စမ်းကြည့်သည်",
+   "စစ်ဆေးသည်"
+  ],
+  "english": [
+   "try out",
+   "test"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "probiere aus",
+    "du": "probierst aus",
+    "er": "probiert aus",
+    "wir": "probieren aus",
+    "ihr": "probiert aus",
+    "sie": "probieren aus"
+   },
+   "preterite": "probierte aus",
+   "perfect": "hat ausprobiert",
+   "imperative": {
+    "du": "probier aus!",
+    "ihr": "probiert aus!",
+    "sie": "probieren Sie aus!"
+   },
+   "konjunktiv1": "probiere aus",
+   "konjunktiv2": "würde ausprobieren"
+  },
+  "usage": "trennbar: probiert … aus / ausprobieren + Akkusativ",
+  "aliases": [
+   "probiert aus",
+   "probierte aus",
+   "ausprobiert"
+  ],
+  "examples": [
+   {
+    "de": "Probier das mal aus.",
+    "mm": "ဒါကို စမ်းကြည့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "einsteigen",
+  "german": "einsteigen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စီးသည်",
+   "တက်သည် (ယာဉ်)"
+  ],
+  "english": [
+   "to get in",
+   "to board"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "steige ein",
+    "du": "steigst ein",
+    "er": "steigt ein",
+    "wir": "steigen ein",
+    "ihr": "steigt ein",
+    "sie": "steigen ein"
+   },
+   "preterite": "stieg ein",
+   "perfect": "ist eingestiegen",
+   "imperative": {
+    "du": "steig ein!",
+    "ihr": "steigt ein!",
+    "sie": "steigen Sie ein!"
+   },
+   "konjunktiv1": "steige ein",
+   "konjunktiv2": "stiege ein / würde einsteigen"
+  },
+  "usage": "sein-Perfekt | einsteigen in + Akkusativ (Bus, Zug usw.)",
+  "separable": true,
+  "aliases": [
+   "steigt ein",
+   "stieg ein",
+   "eingestiegen"
+  ],
+  "examples": [
+   {
+    "de": "Wir steigen in den Bus ein.",
+    "mm": "ကျွန်တော်တို့ ဘတ်စ်ကားပေါ် တက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "aussteigen",
+  "german": "aussteigen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆင်းသည် (ယာဉ်)"
+  ],
+  "english": [
+   "to get out",
+   "to get off"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "steige aus",
+    "du": "steigst aus",
+    "er": "steigt aus",
+    "wir": "steigen aus",
+    "ihr": "steigt aus",
+    "sie": "steigen aus"
+   },
+   "preterite": "stieg aus",
+   "perfect": "ist ausgestiegen",
+   "imperative": {
+    "du": "steig aus!",
+    "ihr": "steigt aus!",
+    "sie": "steigen Sie aus!"
+   },
+   "konjunktiv1": "steige aus",
+   "konjunktiv2": "stiege aus / würde aussteigen"
+  },
+  "usage": "sein-Perfekt | aussteigen aus + Dativ",
+  "separable": true,
+  "aliases": [
+   "steigt aus",
+   "stieg aus",
+   "ausgestiegen"
+  ],
+  "examples": [
+   {
+    "de": "Ich steige an der nächsten Haltestelle aus.",
+    "mm": "ကျွန်တော် နောက်ထပ် မှတ်တိုင်မှာ ဆင်းမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "weitergehen",
+  "german": "weitergehen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆက်သွားသည်",
+   "ဆက်လက်သွားသည်"
+  ],
+  "english": [
+   "to continue walking",
+   "to go on"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gehe weiter",
+    "du": "gehst weiter",
+    "er": "geht weiter",
+    "wir": "gehen weiter",
+    "ihr": "geht weiter",
+    "sie": "gehen weiter"
+   },
+   "preterite": "ging weiter",
+   "perfect": "ist weitergegangen",
+   "imperative": {
+    "du": "geh weiter!",
+    "ihr": "geht weiter!",
+    "sie": "gehen Sie weiter!"
+   },
+   "konjunktiv1": "gehe weiter",
+   "konjunktiv2": "ginge weiter / würde weitergehen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "separable": true,
+  "aliases": [
+   "geht weiter",
+   "ging weiter",
+   "weitergegangen"
+  ],
+  "examples": [
+   {
+    "de": "Geh einfach weiter!",
+    "mm": "ဆက်သွားပဲ!"
+   }
+  ]
+ },
+ {
+  "id": "vorhaben",
+  "german": "vorhaben",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ရည်မှန်းသည်",
+   "စီစဉ်သည်"
+  ],
+  "english": [
+   "to plan",
+   "to intend"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "habe vor",
+    "du": "hast vor",
+    "er": "hat vor",
+    "wir": "haben vor",
+    "ihr": "habt vor",
+    "sie": "haben vor"
+   },
+   "preterite": "hatte vor",
+   "perfect": "hat vorgehabt",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "habe vor",
+   "konjunktiv2": "hätte vor / würde vorhaben"
+  },
+  "usage": "vorhaben + zu-Infinitiv (kein Imperativ üblich)",
+  "separable": true,
+  "aliases": [
+   "hat vor",
+   "hatte vor",
+   "vorgehabt"
+  ],
+  "examples": [
+   {
+    "de": "Was hast du vor?",
+    "mm": "မင်း ဘာ စီစဉ်ထားလဲ?"
+   }
+  ]
+ },
+ {
+  "id": "herunterladen",
+  "german": "herunterladen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဒေါင်းလုပ် လုပ်သည်"
+  ],
+  "english": [
+   "to download"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lade herunter",
+    "du": "lädst herunter",
+    "er": "lädt herunter",
+    "wir": "laden herunter",
+    "ihr": "ladet herunter",
+    "sie": "laden herunter"
+   },
+   "preterite": "lud herunter",
+   "perfect": "hat heruntergeladen",
+   "imperative": {
+    "du": "lade herunter!",
+    "ihr": "ladet herunter!",
+    "sie": "laden Sie herunter!"
+   },
+   "konjunktiv1": "lade herunter",
+   "konjunktiv2": "lüde herunter / würde herunterladen"
+  },
+  "usage": "[+ Akk] herunterladen + Akkusativ",
+  "separable": true,
+  "aliases": [
+   "lädt herunter",
+   "lud herunter",
+   "heruntergeladen"
+  ],
+  "examples": [
+   {
+    "de": "Ich lade die App herunter.",
+    "mm": "ကျွန်တော် အက်ပ်ကို ဒေါင်းလုပ် လုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hochladen",
+  "german": "hochladen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အပ်လုဒ် လုပ်သည်"
+  ],
+  "english": [
+   "to upload"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lade hoch",
+    "du": "lädst hoch",
+    "er": "lädt hoch",
+    "wir": "laden hoch",
+    "ihr": "ladet hoch",
+    "sie": "laden hoch"
+   },
+   "preterite": "lud hoch",
+   "perfect": "hat hochgeladen",
+   "imperative": {
+    "du": "lade hoch!",
+    "ihr": "ladet hoch!",
+    "sie": "laden Sie hoch!"
+   },
+   "konjunktiv1": "lade hoch",
+   "konjunktiv2": "lüde hoch / würde hochladen"
+  },
+  "usage": "[+ Akk] hochladen + Akkusativ",
+  "separable": true,
+  "aliases": [
+   "lädt hoch",
+   "lud hoch",
+   "hochgeladen"
+  ],
+  "examples": [
+   {
+    "de": "Ich lade das Foto hoch.",
+    "mm": "ကျွန်တော် ဓာတ်ပုံ အပ်လုဒ် လုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einchecken",
+  "german": "einchecken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဟိုတယ် မှတ်ပုံတင်သည်",
+   "ချက်အင် လုပ်သည်"
+  ],
+  "english": [
+   "to check in"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "checke ein",
+    "du": "checkst ein",
+    "er": "checkt ein",
+    "wir": "checken ein",
+    "ihr": "checkt ein",
+    "sie": "checken ein"
+   },
+   "preterite": "checkte ein",
+   "perfect": "hat eingecheckt",
+   "imperative": {
+    "du": "check ein!",
+    "ihr": "checkt ein!",
+    "sie": "checken Sie ein!"
+   },
+   "konjunktiv1": "checke ein",
+   "konjunktiv2": "würde einchecken"
+  },
+  "usage": "einchecken in + Akkusativ (Hotel, Flug)",
+  "separable": true,
+  "aliases": [
+   "checkt ein",
+   "checkte ein",
+   "eingecheckt"
+  ],
+  "examples": [
+   {
+    "de": "Wir checken um 14 Uhr ein.",
+    "mm": "ကျွန်တော်တို့ ညနေ ၂ နာရီမှာ ချက်အင် လုပ်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abheben",
+  "german": "abheben",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ငွေထုတ်သည်",
+   "ကောက်ယူသည်"
+  ],
+  "english": [
+   "to withdraw (money)",
+   "to lift off"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "hebe ab",
+    "du": "hebst ab",
+    "er": "hebt ab",
+    "wir": "heben ab",
+    "ihr": "hebt ab",
+    "sie": "heben ab"
+   },
+   "preterite": "hob ab",
+   "perfect": "hat abgehoben",
+   "imperative": {
+    "du": "heb ab!",
+    "ihr": "hebt ab!",
+    "sie": "heben Sie ab!"
+   },
+   "konjunktiv1": "hebe ab",
+   "konjunktiv2": "höbe ab / würde abheben"
+  },
+  "usage": "[+ Akk] Geld abheben",
+  "separable": true,
+  "aliases": [
+   "hebt ab",
+   "hob ab",
+   "abgehoben"
+  ],
+  "examples": [
+   {
+    "de": "Ich hebe Geld ab.",
+    "mm": "ကျွန်တော် ငွေ ထုတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "umziehen",
+  "german": "umziehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပြောင်းရွေ့သည်",
+   "နေရာပြောင်းသည်"
+  ],
+  "english": [
+   "move",
+   "relocate"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "ziehe um",
+    "du": "ziehst um",
+    "er": "zieht um",
+    "wir": "ziehen um",
+    "ihr": "zieht um",
+    "sie": "ziehen um"
+   },
+   "preterite": "zog um",
+   "perfect": "ist umgezogen",
+   "imperative": {
+    "du": "zieh um!",
+    "ihr": "zieht um!",
+    "sie": "ziehen Sie um!"
+   },
+   "konjunktiv1": "ziehe um",
+   "konjunktiv2": "zöge um / würde umziehen"
+  },
+  "usage": "sein-Perfekt / umziehen nach + Dativ (trennbar: zieht … um)",
+  "aliases": [
+   "zieht um",
+   "zog um",
+   "umgezogen"
+  ],
+  "examples": [
+   {
+    "de": "Wir ziehen nächsten Monat um.",
+    "mm": "ကျွန်တော်တို့ လာမည့်လတွင် ပြောင်းရွေ့မည်။"
+   }
+  ]
+ },
+ {
+  "id": "vermieten",
+  "german": "vermieten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ငှားရမ်းပေးသည်"
+  ],
+  "english": [
+   "rent out",
+   "let"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "vermiete",
+    "du": "vermietest",
+    "er": "vermietet",
+    "wir": "vermieten",
+    "ihr": "vermietet",
+    "sie": "vermieten"
+   },
+   "preterite": "vermietete",
+   "perfect": "hat vermietet",
+   "imperative": {
+    "du": "vermiet!",
+    "ihr": "vermietet!",
+    "sie": "vermieten Sie!"
+   },
+   "konjunktiv1": "vermiete",
+   "konjunktiv2": "würde vermieten"
+  },
+  "usage": "vermieten + Akkusativ / vermieten an + Akkusativ",
+  "aliases": [
+   "vermietet",
+   "vermietete",
+   "vermietet"
+  ],
+  "examples": [
+   {
+    "de": "Er vermietet sein Zimmer.",
+    "mm": "သူ သူ့အခန်းကို ငှားပေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kündigen",
+  "german": "kündigen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ထွက်မည်ကြောင်း အကြောင်းကြားသည်",
+   "ဖျက်သိမ်းသည်"
+  ],
+  "english": [
+   "give notice",
+   "terminate"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "kündige",
+    "du": "kündigst",
+    "er": "kündigt",
+    "wir": "kündigen",
+    "ihr": "kündigt",
+    "sie": "kündigen"
+   },
+   "preterite": "kündigte",
+   "perfect": "hat gekündigt",
+   "imperative": {
+    "du": "kündige!",
+    "ihr": "kündigt!",
+    "sie": "kündigen Sie!"
+   },
+   "konjunktiv1": "kündige",
+   "konjunktiv2": "würde kündigen"
+  },
+  "usage": "kündigen + Dativ (jemandem kündigen) / kündigen + Akkusativ (Vertrag)",
+  "aliases": [
+   "kündigt",
+   "kündigte",
+   "gekündigt"
+  ],
+  "examples": [
+   {
+    "de": "Sie kündigt ihren Job.",
+    "mm": "သူမ အလုပ်ထွက်မည်ကြောင်း အကြောင်းကြားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einrichten",
+  "german": "einrichten",
+  "type": "verb",
+  "cefr": "B1",
+  "separable": true,
+  "meanings": [
+   "ပြင်ဆင်ဖြည့်ဆည်းသည်",
+   "ပရိဘောဂတပ်ဆင်သည်"
+  ],
+  "english": [
+   "furnish",
+   "set up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "richte ein",
+    "du": "richtest ein",
+    "er": "richtet ein",
+    "wir": "richten ein",
+    "ihr": "richtet ein",
+    "sie": "richten ein"
+   },
+   "preterite": "richtete ein",
+   "perfect": "hat eingerichtet",
+   "imperative": {
+    "du": "richte ein!",
+    "ihr": "richtet ein!",
+    "sie": "richten Sie ein!"
+   },
+   "konjunktiv1": "richte ein",
+   "konjunktiv2": "würde einrichten"
+  },
+  "usage": "einrichten + Akkusativ (trennbar: richtet … ein)",
+  "aliases": [
+   "richtet ein",
+   "richtete ein",
+   "eingerichtet"
+  ],
+  "examples": [
+   {
+    "de": "Wir richten die Wohnung ein.",
+    "mm": "ကျွန်တော်တို့ တိုက်ခန်းကို ပြင်ဆင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "heizen",
+  "german": "heizen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အပူပေးသည်",
+   "မီးဖိုဖွင့်သည်"
+  ],
+  "english": [
+   "heat",
+   "warm up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "heize",
+    "du": "heizt",
+    "er": "heizt",
+    "wir": "heizen",
+    "ihr": "heizt",
+    "sie": "heizen"
+   },
+   "preterite": "heizte",
+   "perfect": "hat geheizt",
+   "imperative": {
+    "du": "heiz!",
+    "ihr": "heizt!",
+    "sie": "heizen Sie!"
+   },
+   "konjunktiv1": "heize",
+   "konjunktiv2": "würde heizen"
+  },
+  "usage": "heizen + Akkusativ / mit + Dativ heizen",
+  "aliases": [
+   "heizt",
+   "heizte",
+   "geheizt"
+  ],
+  "examples": [
+   {
+    "de": "Wir heizen mit Gas.",
+    "mm": "ကျွန်တော်တို့ ဓာတ်ငွေ့နဲ့ မီးဖိုဖွင့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "drücken",
+  "german": "drücken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "နှိပ်သည်",
+   "ဖိသည်"
+  ],
+  "english": [
+   "press",
+   "push"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "drücke",
+    "du": "drückst",
+    "er": "drückt",
+    "wir": "drücken",
+    "ihr": "drückt",
+    "sie": "drücken"
+   },
+   "preterite": "drückte",
+   "perfect": "hat gedrückt",
+   "imperative": {
+    "du": "drück!",
+    "ihr": "drückt!",
+    "sie": "drücken Sie!"
+   },
+   "konjunktiv1": "drücke",
+   "konjunktiv2": "würde drücken"
+  },
+  "usage": "drücken + Akkusativ (auf + Akkusativ)",
+  "aliases": [
+   "drückt",
+   "drückte",
+   "gedrückt"
+  ],
+  "examples": [
+   {
+    "de": "Drück den Knopf.",
+    "mm": "ခလုတ်ကို နှိပ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "anmachen",
+  "german": "anmachen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ဖွင့်သည်"
+  ],
+  "english": [
+   "turn on",
+   "switch on"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mache an",
+    "du": "machst an",
+    "er": "macht an",
+    "wir": "machen an",
+    "ihr": "macht an",
+    "sie": "machen an"
+   },
+   "preterite": "machte an",
+   "perfect": "hat angemacht",
+   "imperative": {
+    "du": "mach an!",
+    "ihr": "macht an!",
+    "sie": "machen Sie an!"
+   },
+   "konjunktiv1": "mache an",
+   "konjunktiv2": "würde anmachen"
+  },
+  "usage": "anmachen + Akkusativ (trennbar: macht … an)",
+  "aliases": [
+   "macht an",
+   "machte an",
+   "angemacht"
+  ],
+  "examples": [
+   {
+    "de": "Mach das Licht an.",
+    "mm": "မီးကို ဖွင့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "ausmachen",
+  "german": "ausmachen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပိတ်သည်"
+  ],
+  "english": [
+   "turn off",
+   "switch off"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mache aus",
+    "du": "machst aus",
+    "er": "macht aus",
+    "wir": "machen aus",
+    "ihr": "macht aus",
+    "sie": "machen aus"
+   },
+   "preterite": "machte aus",
+   "perfect": "hat ausgemacht",
+   "imperative": {
+    "du": "mach aus!",
+    "ihr": "macht aus!",
+    "sie": "machen Sie aus!"
+   },
+   "konjunktiv1": "mache aus",
+   "konjunktiv2": "würde ausmachen"
+  },
+  "usage": "ausmachen + Akkusativ (trennbar: macht … aus)",
+  "aliases": [
+   "macht aus",
+   "machte aus",
+   "ausgemacht"
+  ],
+  "examples": [
+   {
+    "de": "Mach den Fernseher aus.",
+    "mm": "တီဗွီကို ပိတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "braten",
+  "german": "braten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြော်သည်",
+   "ကင်သည်"
+  ],
+  "english": [
+   "fry",
+   "roast"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "brate",
+    "du": "brätst",
+    "er": "brät",
+    "wir": "braten",
+    "ihr": "bratet",
+    "sie": "braten"
+   },
+   "preterite": "briet",
+   "perfect": "hat gebraten",
+   "imperative": {
+    "du": "brat!",
+    "ihr": "bratet!",
+    "sie": "braten Sie!"
+   },
+   "konjunktiv1": "brate",
+   "konjunktiv2": "briete / würde braten"
+  },
+  "usage": "braten + Akkusativ (in der Pfanne braten)",
+  "aliases": [
+   "brät",
+   "briet",
+   "gebraten"
+  ],
+  "examples": [
+   {
+    "de": "Ich brate das Fleisch.",
+    "mm": "ကျွန်တော် အသားကို ကြော်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "spülen",
+  "german": "spülen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆေးကြောသည်",
+   "ပန်းကန်ဆေးသည်"
+  ],
+  "english": [
+   "wash up",
+   "rinse"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "spüle",
+    "du": "spülst",
+    "er": "spült",
+    "wir": "spülen",
+    "ihr": "spült",
+    "sie": "spülen"
+   },
+   "preterite": "spülte",
+   "perfect": "hat gespült",
+   "imperative": {
+    "du": "spül!",
+    "ihr": "spült!",
+    "sie": "spülen Sie!"
+   },
+   "konjunktiv1": "spüle",
+   "konjunktiv2": "würde spülen"
+  },
+  "usage": "spülen + Akkusativ / Geschirr spülen",
+  "aliases": [
+   "spült",
+   "spülte",
+   "gespült"
+  ],
+  "examples": [
+   {
+    "de": "Ich spüle das Geschirr.",
+    "mm": "ကျွန်တော် ပန်းကန်တွေ ဆေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abtrocknen",
+  "german": "abtrocknen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "သုတ်ပစ်သည်",
+   "ရေသုတ်သည်"
+  ],
+  "english": [
+   "dry off",
+   "wipe dry"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "trockne ab",
+    "du": "trocknest ab",
+    "er": "trocknet ab",
+    "wir": "trocknen ab",
+    "ihr": "trocknet ab",
+    "sie": "trocknen ab"
+   },
+   "preterite": "trocknete ab",
+   "perfect": "hat abgetrocknet",
+   "imperative": {
+    "du": "trockne ab!",
+    "ihr": "trocknet ab!",
+    "sie": "trocknen Sie ab!"
+   },
+   "konjunktiv1": "trockne ab",
+   "konjunktiv2": "würde abtrocknen"
+  },
+  "usage": "abtrocknen + Akkusativ (trennbar: trocknet … ab)",
+  "aliases": [
+   "trocknet ab",
+   "trocknete ab",
+   "abgetrocknet"
+  ],
+  "examples": [
+   {
+    "de": "Trockne das Geschirr ab.",
+    "mm": "ပန်းကန်တွေကို ရေသုတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "saugen",
+  "german": "saugen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖုန်စုပ်သည်",
+   "စုပ်ယူသည်"
+  ],
+  "english": [
+   "vacuum",
+   "hoover"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sauge",
+    "du": "saugst",
+    "er": "saugt",
+    "wir": "saugen",
+    "ihr": "saugt",
+    "sie": "saugen"
+   },
+   "preterite": "saugte",
+   "perfect": "hat gesaugt",
+   "imperative": {
+    "du": "saug!",
+    "ihr": "saugt!",
+    "sie": "saugen Sie!"
+   },
+   "konjunktiv1": "sauge",
+   "konjunktiv2": "würde saugen"
+  },
+  "usage": "saugen + Akkusativ (Staubsauger benutzen)",
+  "aliases": [
+   "saugt",
+   "saugte",
+   "gesaugt"
+  ],
+  "examples": [
+   {
+    "de": "Ich sauge den Boden.",
+    "mm": "ကျွန်တော် ကြမ်းကို ဖုန်စုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wischen",
+  "german": "wischen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "သုတ်သည်",
+   "ပွတ်သည်"
+  ],
+  "english": [
+   "mop",
+   "wipe"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wische",
+    "du": "wischst",
+    "er": "wischt",
+    "wir": "wischen",
+    "ihr": "wischt",
+    "sie": "wischen"
+   },
+   "preterite": "wischte",
+   "perfect": "hat gewischt",
+   "imperative": {
+    "du": "wisch!",
+    "ihr": "wischt!",
+    "sie": "wischen Sie!"
+   },
+   "konjunktiv1": "wische",
+   "konjunktiv2": "würde wischen"
+  },
+  "usage": "wischen + Akkusativ (den Boden wischen)",
+  "aliases": [
+   "wischt",
+   "wischte",
+   "gewischt"
+  ],
+  "examples": [
+   {
+    "de": "Wisch den Tisch.",
+    "mm": "စားပွဲကို သုတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "bügeln",
+  "german": "bügeln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အင်္ကျီပူတိုက်သည်"
+  ],
+  "english": [
+   "iron"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bügle",
+    "du": "bügelst",
+    "er": "bügelt",
+    "wir": "bügeln",
+    "ihr": "bügelt",
+    "sie": "bügeln"
+   },
+   "preterite": "bügelte",
+   "perfect": "hat gebügelt",
+   "imperative": {
+    "du": "bügle!",
+    "ihr": "bügelt!",
+    "sie": "bügeln Sie!"
+   },
+   "konjunktiv1": "bügle",
+   "konjunktiv2": "würde bügeln"
+  },
+  "usage": "bügeln + Akkusativ (Kleidung bügeln)",
+  "aliases": [
+   "bügelt",
+   "bügelte",
+   "gebügelt"
+  ],
+  "examples": [
+   {
+    "de": "Ich bügle mein Hemd.",
+    "mm": "ကျွန်တော် ရှပ်အင်္ကျီကို ပူတိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "klingeln",
+  "german": "klingeln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "လောင်းမြည်သည်",
+   "တံတိုင်းပေါ်ဖိသည်"
+  ],
+  "english": [
+   "ring",
+   "buzz"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "klingle",
+    "du": "klingelst",
+    "er": "klingelt",
+    "wir": "klingeln",
+    "ihr": "klingelt",
+    "sie": "klingeln"
+   },
+   "preterite": "klingelte",
+   "perfect": "hat geklingelt",
+   "imperative": {
+    "du": "klingle!",
+    "ihr": "klingelt!",
+    "sie": "klingeln Sie!"
+   },
+   "konjunktiv1": "klingle",
+   "konjunktiv2": "würde klingeln"
+  },
+  "usage": "klingeln (intransitiv) / an der Tür klingeln",
+  "aliases": [
+   "klingelt",
+   "klingelte",
+   "geklingelt"
+  ],
+  "examples": [
+   {
+    "de": "Es klingelt.",
+    "mm": "လောင်းမြည်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stecken",
+  "german": "stecken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ထည့်သည်",
+   "ထိုးထည့်သည်"
+  ],
+  "english": [
+   "plug in",
+   "insert"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stecke",
+    "du": "steckst",
+    "er": "steckt",
+    "wir": "stecken",
+    "ihr": "steckt",
+    "sie": "stecken"
+   },
+   "preterite": "steckte",
+   "perfect": "hat gesteckt",
+   "imperative": {
+    "du": "steck!",
+    "ihr": "steckt!",
+    "sie": "stecken Sie!"
+   },
+   "konjunktiv1": "stecke",
+   "konjunktiv2": "würde stecken"
+  },
+  "usage": "stecken + Akkusativ + in + Akkusativ",
+  "aliases": [
+   "steckt",
+   "steckte",
+   "gesteckt"
+  ],
+  "examples": [
+   {
+    "de": "Steck den Stecker in die Dose.",
+    "mm": "ပလပ်ကို ဆော့ကင်ထဲ ထည့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "aufmachen",
+  "german": "aufmachen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "ဖွင့်သည်"
+  ],
+  "english": [
+   "open"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mache auf",
+    "du": "machst auf",
+    "er": "macht auf",
+    "wir": "machen auf",
+    "ihr": "macht auf",
+    "sie": "machen auf"
+   },
+   "preterite": "machte auf",
+   "perfect": "hat aufgemacht",
+   "imperative": {
+    "du": "mach auf!",
+    "ihr": "macht auf!",
+    "sie": "machen Sie auf!"
+   },
+   "konjunktiv1": "mache auf",
+   "konjunktiv2": "würde aufmachen"
+  },
+  "usage": "aufmachen + Akkusativ (trennbar: macht … auf)",
+  "aliases": [
+   "macht auf",
+   "machte auf",
+   "aufgemacht"
+  ],
+  "examples": [
+   {
+    "de": "Mach bitte die Tür auf.",
+    "mm": "တံခါးကို ဖွင့်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "zumachen",
+  "german": "zumachen",
+  "type": "verb",
+  "cefr": "A1",
+  "separable": true,
+  "meanings": [
+   "ပိတ်သည်"
+  ],
+  "english": [
+   "close",
+   "shut"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "mache zu",
+    "du": "machst zu",
+    "er": "macht zu",
+    "wir": "machen zu",
+    "ihr": "macht zu",
+    "sie": "machen zu"
+   },
+   "preterite": "machte zu",
+   "perfect": "hat zugemacht",
+   "imperative": {
+    "du": "mach zu!",
+    "ihr": "macht zu!",
+    "sie": "machen Sie zu!"
+   },
+   "konjunktiv1": "mache zu",
+   "konjunktiv2": "würde zumachen"
+  },
+  "usage": "zumachen + Akkusativ (trennbar: macht … zu)",
+  "aliases": [
+   "macht zu",
+   "machte zu",
+   "zugemacht"
+  ],
+  "examples": [
+   {
+    "de": "Mach bitte das Fenster zu.",
+    "mm": "ပြတင်းပေါက်ကို ပိတ်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "pflanzen",
+  "german": "pflanzen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စိုက်ပျိုးသည်"
+  ],
+  "english": [
+   "plant"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "pflanze",
+    "du": "pflanzt",
+    "er": "pflanzt",
+    "wir": "pflanzen",
+    "ihr": "pflanzt",
+    "sie": "pflanzen"
+   },
+   "preterite": "pflanzte",
+   "perfect": "hat gepflanzt",
+   "imperative": {
+    "du": "pflanz!",
+    "ihr": "pflanzt!",
+    "sie": "pflanzen Sie!"
+   },
+   "konjunktiv1": "pflanze",
+   "konjunktiv2": "würde pflanzen"
+  },
+  "usage": "pflanzen + Akkusativ",
+  "aliases": [
+   "pflanzt",
+   "pflanzte",
+   "gepflanzt"
+  ],
+  "examples": [
+   {
+    "de": "Er pflanzt Blumen.",
+    "mm": "သူ ပန်းတွေ စိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gießen",
+  "german": "gießen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရေသွင်းသည်",
+   "ရေလောင်းသည်"
+  ],
+  "english": [
+   "water",
+   "pour"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gieße",
+    "du": "gießt",
+    "er": "gießt",
+    "wir": "gießen",
+    "ihr": "gießt",
+    "sie": "gießen"
+   },
+   "preterite": "goss",
+   "perfect": "hat gegossen",
+   "imperative": {
+    "du": "gieß!",
+    "ihr": "gießt!",
+    "sie": "gießen Sie!"
+   },
+   "konjunktiv1": "gieße",
+   "konjunktiv2": "gösse / würde gießen"
+  },
+  "usage": "gießen + Akkusativ (Pflanzen gießen / Wasser gießen)",
+  "aliases": [
+   "gießt",
+   "goss",
+   "gegossen"
+  ],
+  "examples": [
+   {
+    "de": "Ich gieße die Blumen.",
+    "mm": "ကျွန်တော် ပန်းပင်တွေကို ရေလောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wachsen",
+  "german": "wachsen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြီးထွားသည်",
+   "သန်မာသည်"
+  ],
+  "english": [
+   "grow"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wachse",
+    "du": "wächst",
+    "er": "wächst",
+    "wir": "wachsen",
+    "ihr": "wachst",
+    "sie": "wachsen"
+   },
+   "preterite": "wuchs",
+   "perfect": "ist gewachsen",
+   "imperative": {
+    "du": "wachs!",
+    "ihr": "wachst!",
+    "sie": "wachsen Sie!"
+   },
+   "konjunktiv1": "wachse",
+   "konjunktiv2": "wüchse / würde wachsen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "wächst",
+   "wuchs",
+   "gewachsen"
+  ],
+  "examples": [
+   {
+    "de": "Der Baum wächst schnell.",
+    "mm": "သစ်ပင် မြန်မြန် ကြီးထွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "blühen",
+  "german": "blühen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပွင့်သည်",
+   "ပန်းပွင့်သည်"
+  ],
+  "english": [
+   "bloom",
+   "blossom"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "blühe",
+    "du": "blühst",
+    "er": "blüht",
+    "wir": "blühen",
+    "ihr": "blüht",
+    "sie": "blühen"
+   },
+   "preterite": "blühte",
+   "perfect": "hat geblüht",
+   "imperative": {
+    "du": "blüh!",
+    "ihr": "blüht!",
+    "sie": "blühen Sie!"
+   },
+   "konjunktiv1": "blühe",
+   "konjunktiv2": "würde blühen"
+  },
+  "usage": "blühen (intransitiv)",
+  "aliases": [
+   "blüht",
+   "blühte",
+   "geblüht"
+  ],
+  "examples": [
+   {
+    "de": "Die Blumen blühen.",
+    "mm": "ပန်းတွေ ပွင့်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "füttern",
+  "german": "füttern",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကျွေးသည်",
+   "အစာကျွေးသည်"
+  ],
+  "english": [
+   "feed"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "füttere",
+    "du": "fütterst",
+    "er": "füttert",
+    "wir": "füttern",
+    "ihr": "füttert",
+    "sie": "füttern"
+   },
+   "preterite": "fütterte",
+   "perfect": "hat gefüttert",
+   "imperative": {
+    "du": "füttere!",
+    "ihr": "füttert!",
+    "sie": "füttern Sie!"
+   },
+   "konjunktiv1": "füttere",
+   "konjunktiv2": "würde füttern"
+  },
+  "usage": "füttern + Akkusativ (Tiere füttern)",
+  "aliases": [
+   "füttert",
+   "fütterte",
+   "gefüttert"
+  ],
+  "examples": [
+   {
+    "de": "Ich füttere den Hund.",
+    "mm": "ကျွန်တော် ခွေးကို ကျွေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fischen",
+  "german": "fischen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ငါးဖမ်းသည်"
+  ],
+  "english": [
+   "fish"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "fische",
+    "du": "fischst",
+    "er": "fischt",
+    "wir": "fischen",
+    "ihr": "fischt",
+    "sie": "fischen"
+   },
+   "preterite": "fischte",
+   "perfect": "hat gefischt",
+   "imperative": {
+    "du": "fisch!",
+    "ihr": "fischt!",
+    "sie": "fischen Sie!"
+   },
+   "konjunktiv1": "fische",
+   "konjunktiv2": "würde fischen"
+  },
+  "usage": "fischen (intransitiv) / fischen + Akkusativ",
+  "aliases": [
+   "fischt",
+   "fischte",
+   "gefischt"
+  ],
+  "examples": [
+   {
+    "de": "Er fischt am See.",
+    "mm": "သူ အိုင်မှာ ငါးဖမ်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "angeln",
+  "german": "angeln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တံငါဖမ်းသည်"
+  ],
+  "english": [
+   "fish",
+   "angle"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "angle",
+    "du": "angelst",
+    "er": "angelt",
+    "wir": "angeln",
+    "ihr": "angelt",
+    "sie": "angeln"
+   },
+   "preterite": "angelte",
+   "perfect": "hat geangelt",
+   "imperative": {
+    "du": "angle!",
+    "ihr": "angelt!",
+    "sie": "angeln Sie!"
+   },
+   "konjunktiv1": "angle",
+   "konjunktiv2": "würde angeln"
+  },
+  "usage": "angeln (intransitiv) / angeln gehen",
+  "aliases": [
+   "angelt",
+   "angelte",
+   "geangelt"
+  ],
+  "examples": [
+   {
+    "de": "Wir gehen angeln.",
+    "mm": "ကျွန်တော်တို့ တံငါဖမ်းသွားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "frieren",
+  "german": "frieren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ချမ်းသည်",
+   "နေအေးသည်"
+  ],
+  "english": [
+   "freeze",
+   "be cold"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "friere",
+    "du": "frierst",
+    "er": "friert",
+    "wir": "frieren",
+    "ihr": "friert",
+    "sie": "frieren"
+   },
+   "preterite": "fror",
+   "perfect": "hat gefroren",
+   "imperative": {
+    "du": "frier!",
+    "ihr": "friert!",
+    "sie": "frieren Sie!"
+   },
+   "konjunktiv1": "friere",
+   "konjunktiv2": "fröre / würde frieren"
+  },
+  "usage": "frieren (intransitiv, es friert / mich friert)",
+  "aliases": [
+   "friert",
+   "fror",
+   "gefroren"
+  ],
+  "examples": [
+   {
+    "de": "Ich friere sehr.",
+    "mm": "ကျွန်တော် အရမ်း ချမ်းနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gefrieren",
+  "german": "gefrieren",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ရေခဲသည်",
+   "ပုံသေဖြစ်သည်"
+  ],
+  "english": [
+   "freeze"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gefriere",
+    "du": "gefriertst",
+    "er": "gefriert",
+    "wir": "gefrieren",
+    "ihr": "gefriert",
+    "sie": "gefrieren"
+   },
+   "preterite": "gefror",
+   "perfect": "ist gefroren",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "gefriere",
+   "konjunktiv2": "gefröre / würde gefrieren"
+  },
+  "usage": "sein-Perfekt (intransitiv, kein Imperativ üblich)",
+  "aliases": [
+   "gefriert",
+   "gefror",
+   "gefroren"
+  ],
+  "examples": [
+   {
+    "de": "Das Wasser gefriert.",
+    "mm": "ရေ ခဲသွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verschmutzen",
+  "german": "verschmutzen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ညစ်ပတ်သည်",
+   "မည်းနေသည်"
+  ],
+  "english": [
+   "pollute",
+   "get dirty"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verschmutze",
+    "du": "verschmutzt",
+    "er": "verschmutzt",
+    "wir": "verschmutzen",
+    "ihr": "verschmutzt",
+    "sie": "verschmutzen"
+   },
+   "preterite": "verschmutzte",
+   "perfect": "hat verschmutzt",
+   "imperative": {
+    "du": "verschmutz!",
+    "ihr": "verschmutzt!",
+    "sie": "verschmutzen Sie!"
+   },
+   "konjunktiv1": "verschmutze",
+   "konjunktiv2": "würde verschmutzen"
+  },
+  "usage": "verschmutzen + Akkusativ",
+  "aliases": [
+   "verschmutzt",
+   "verschmutzte",
+   "verschmutzt"
+  ],
+  "examples": [
+   {
+    "de": "Autos verschmutzen die Luft.",
+    "mm": "ကားတွေ လေကို ညစ်ပတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "recyceln",
+  "german": "recyceln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြန်ချောင်းစိပ်သည်"
+  ],
+  "english": [
+   "recycle"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "recycele",
+    "du": "recycelst",
+    "er": "recycelt",
+    "wir": "recyceln",
+    "ihr": "recycelt",
+    "sie": "recyceln"
+   },
+   "preterite": "recycelte",
+   "perfect": "hat recycelt",
+   "imperative": {
+    "du": "recycele!",
+    "ihr": "recycelt!",
+    "sie": "recyceln Sie!"
+   },
+   "konjunktiv1": "recycele",
+   "konjunktiv2": "würde recyceln"
+  },
+  "usage": "recyceln + Akkusativ",
+  "aliases": [
+   "recycelt",
+   "recycelte",
+   "recycelt"
+  ],
+  "examples": [
+   {
+    "de": "Wir recyceln Papier.",
+    "mm": "ကျွန်တော်တို့ စက္ကူ ပြန်ချောင်းစိပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sammeln",
+  "german": "sammeln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စုဆောင်းသည်",
+   "ကောက်ယူသည်"
+  ],
+  "english": [
+   "collect",
+   "gather"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sammle",
+    "du": "sammelst",
+    "er": "sammelt",
+    "wir": "sammeln",
+    "ihr": "sammelt",
+    "sie": "sammeln"
+   },
+   "preterite": "sammelte",
+   "perfect": "hat gesammelt",
+   "imperative": {
+    "du": "sammle!",
+    "ihr": "sammelt!",
+    "sie": "sammeln Sie!"
+   },
+   "konjunktiv1": "sammle",
+   "konjunktiv2": "würde sammeln"
+  },
+  "usage": "sammeln + Akkusativ",
+  "aliases": [
+   "sammelt",
+   "sammelte",
+   "gesammelt"
+  ],
+  "examples": [
+   {
+    "de": "Ich sammle Briefmarken.",
+    "mm": "ကျွန်တော် တံဆိပ်ခေါင်းတွေ စုဆောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "trennen",
+  "german": "trennen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခွဲထားသည်",
+   "ခွဲထုတ်သည်"
+  ],
+  "english": [
+   "separate"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "trenne",
+    "du": "trennst",
+    "er": "trennt",
+    "wir": "trennen",
+    "ihr": "trennt",
+    "sie": "trennen"
+   },
+   "preterite": "trennte",
+   "perfect": "hat getrennt",
+   "imperative": {
+    "du": "trenn!",
+    "ihr": "trennt!",
+    "sie": "trennen Sie!"
+   },
+   "konjunktiv1": "trenne",
+   "konjunktiv2": "würde trennen"
+  },
+  "usage": "trennen + Akkusativ / trennen von + Dativ",
+  "aliases": [
+   "trennt",
+   "trennte",
+   "getrennt"
+  ],
+  "examples": [
+   {
+    "de": "Trenne den Müll.",
+    "mm": "အမှိုက်ကို ခွဲထုတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "verbrauchen",
+  "german": "verbrauchen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "သုံးစွဲသည်",
+   "ကုန်ဆုံးသည်"
+  ],
+  "english": [
+   "consume",
+   "use up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verbrauche",
+    "du": "verbrauchst",
+    "er": "verbraucht",
+    "wir": "verbrauchen",
+    "ihr": "verbraucht",
+    "sie": "verbrauchen"
+   },
+   "preterite": "verbrauchte",
+   "perfect": "hat verbraucht",
+   "imperative": {
+    "du": "verbrauch!",
+    "ihr": "verbraucht!",
+    "sie": "verbrauchen Sie!"
+   },
+   "konjunktiv1": "verbrauche",
+   "konjunktiv2": "würde verbrauchen"
+  },
+  "usage": "verbrauchen + Akkusativ",
+  "aliases": [
+   "verbraucht",
+   "verbrauchte",
+   "verbraucht"
+  ],
+  "examples": [
+   {
+    "de": "Das Auto verbraucht viel Benzin.",
+    "mm": "ကား ဓာတ်ဆီ အများကြီး သုံးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zerstören",
+  "german": "zerstören",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ဖျက်ဆီးသည်"
+  ],
+  "english": [
+   "destroy"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "zerstöre",
+    "du": "zerstörst",
+    "er": "zerstört",
+    "wir": "zerstören",
+    "ihr": "zerstört",
+    "sie": "zerstören"
+   },
+   "preterite": "zerstörte",
+   "perfect": "hat zerstört",
+   "imperative": {
+    "du": "zerstör!",
+    "ihr": "zerstört!",
+    "sie": "zerstören Sie!"
+   },
+   "konjunktiv1": "zerstöre",
+   "konjunktiv2": "würde zerstören"
+  },
+  "usage": "zerstören + Akkusativ",
+  "aliases": [
+   "zerstört",
+   "zerstörte",
+   "zerstört"
+  ],
+  "examples": [
+   {
+    "de": "Der Krieg zerstört alles.",
+    "mm": "စစ်ပွဲ အားလုံးကို ဖျက်ဆီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "überqueren",
+  "german": "überqueren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖြတ်ကူးသည်",
+   "ကူးသည်"
+  ],
+  "english": [
+   "cross"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "überquere",
+    "du": "überquerst",
+    "er": "überquert",
+    "wir": "überqueren",
+    "ihr": "überquert",
+    "sie": "überqueren"
+   },
+   "preterite": "überquerte",
+   "perfect": "hat überquert",
+   "imperative": {
+    "du": "überquer!",
+    "ihr": "überquert!",
+    "sie": "überqueren Sie!"
+   },
+   "konjunktiv1": "überquere",
+   "konjunktiv2": "würde überqueren"
+  },
+  "usage": "überqueren + Akkusativ (die Straße überqueren)",
+  "aliases": [
+   "überquert",
+   "überquerte",
+   "überquert"
+  ],
+  "examples": [
+   {
+    "de": "Überquere die Straße vorsichtig.",
+    "mm": "လမ်းကို သတိထားပြီး ဖြတ်ကူးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "verbringen",
+  "german": "verbringen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကုန်ဆုံးသည်",
+   "ဖြတ်သန်းသည်"
+  ],
+  "english": [
+   "spend (time)"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verbringe",
+    "du": "verbringst",
+    "er": "verbringt",
+    "wir": "verbringen",
+    "ihr": "verbringt",
+    "sie": "verbringen"
+   },
+   "preterite": "verbrachte",
+   "perfect": "hat verbracht",
+   "imperative": {
+    "du": "verbring!",
+    "ihr": "verbringt!",
+    "sie": "verbringen Sie!"
+   },
+   "konjunktiv1": "verbringe",
+   "konjunktiv2": "verbrächte / würde verbringen"
+  },
+  "usage": "verbringen + Akkusativ (Zeit verbringen)",
+  "aliases": [
+   "verbringt",
+   "verbrachte",
+   "verbracht"
+  ],
+  "examples": [
+   {
+    "de": "Ich verbringe Zeit mit meiner Familie.",
+    "mm": "ကျွန်တော် မိသားစုနဲ့ အချိန်ဖြတ်သန်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verreisen",
+  "german": "verreisen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခရီးသွားသည်",
+   "အပြင်ထွက်သည်"
+  ],
+  "english": [
+   "go away",
+   "travel"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verreise",
+    "du": "vereist",
+    "er": "vereist",
+    "wir": "verreisen",
+    "ihr": "vereist",
+    "sie": "verreisen"
+   },
+   "preterite": "verreiste",
+   "perfect": "ist verreist",
+   "imperative": {
+    "du": "verreise!",
+    "ihr": "vereist!",
+    "sie": "verreisen Sie!"
+   },
+   "konjunktiv1": "verreise",
+   "konjunktiv2": "würde verreisen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "vereist",
+   "verreiste",
+   "verreist"
+  ],
+  "examples": [
+   {
+    "de": "Wir verreisen nächste Woche.",
+    "mm": "ကျွန်တော်တို့ နောက်အပတ် ခရီးသွားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abreisen",
+  "german": "abreisen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ထွက်ခွါသည်",
+   "ခရီးထွက်သည်"
+  ],
+  "english": [
+   "depart",
+   "leave"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "reise ab",
+    "du": "reist ab",
+    "er": "reist ab",
+    "wir": "reisen ab",
+    "ihr": "reist ab",
+    "sie": "reisen ab"
+   },
+   "preterite": "reiste ab",
+   "perfect": "ist abgereist",
+   "imperative": {
+    "du": "reis ab!",
+    "ihr": "reist ab!",
+    "sie": "reisen Sie ab!"
+   },
+   "konjunktiv1": "reise ab",
+   "konjunktiv2": "würde abreisen"
+  },
+  "usage": "sein-Perfekt (trennbar: reist … ab)",
+  "aliases": [
+   "reist ab",
+   "reiste ab",
+   "abgereist"
+  ],
+  "examples": [
+   {
+    "de": "Wir reisen morgen ab.",
+    "mm": "ကျွန်တော်တို့ မနက်ဖြန် ထွက်ခွါမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "besichtigen",
+  "german": "besichtigen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "လေ့လာသည်",
+   "ကြည့်ရှုသည်"
+  ],
+  "english": [
+   "visit",
+   "tour"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "besichtige",
+    "du": "besichtigst",
+    "er": "besichtigt",
+    "wir": "besichtigen",
+    "ihr": "besichtigt",
+    "sie": "besichtigen"
+   },
+   "preterite": "besichtigte",
+   "perfect": "hat besichtigt",
+   "imperative": {
+    "du": "besichtige!",
+    "ihr": "besichtigt!",
+    "sie": "besichtigen Sie!"
+   },
+   "konjunktiv1": "besichtige",
+   "konjunktiv2": "würde besichtigen"
+  },
+  "usage": "besichtigen + Akkusativ (Sehenswürdigkeiten besichtigen)",
+  "aliases": [
+   "besichtigt",
+   "besichtigte",
+   "besichtigt"
+  ],
+  "examples": [
+   {
+    "de": "Wir besichtigen das Museum.",
+    "mm": "ကျွန်တော်တို့ ပြတိုက်ကို လေ့လာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ansehen",
+  "german": "ansehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ကြည့်သည်",
+   "ရှုမြင်သည်"
+  ],
+  "english": [
+   "look at",
+   "watch"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sehe an",
+    "du": "siehst an",
+    "er": "sieht an",
+    "wir": "sehen an",
+    "ihr": "seht an",
+    "sie": "sehen an"
+   },
+   "preterite": "sah an",
+   "perfect": "hat angesehen",
+   "imperative": {
+    "du": "sieh an!",
+    "ihr": "seht an!",
+    "sie": "sehen Sie an!"
+   },
+   "konjunktiv1": "sehe an",
+   "konjunktiv2": "sähe an / würde ansehen"
+  },
+  "usage": "ansehen + Akkusativ (trennbar: sieht … an)",
+  "aliases": [
+   "sieht an",
+   "sah an",
+   "angesehen"
+  ],
+  "examples": [
+   {
+    "de": "Ich sehe mir den Film an.",
+    "mm": "ကျွန်တော် ရုပ်ရှင် ကြည့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bestätigen",
+  "german": "bestätigen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "အတည်ပြုသည်"
+  ],
+  "english": [
+   "confirm"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bestätige",
+    "du": "bestätigst",
+    "er": "bestätigt",
+    "wir": "bestätigen",
+    "ihr": "bestätigt",
+    "sie": "bestätigen"
+   },
+   "preterite": "bestätigte",
+   "perfect": "hat bestätigt",
+   "imperative": {
+    "du": "bestätige!",
+    "ihr": "bestätigt!",
+    "sie": "bestätigen Sie!"
+   },
+   "konjunktiv1": "bestätige",
+   "konjunktiv2": "würde bestätigen"
+  },
+  "usage": "bestätigen + Akkusativ",
+  "aliases": [
+   "bestätigt",
+   "bestätigte",
+   "bestätigt"
+  ],
+  "examples": [
+   {
+    "de": "Bitte bestätige die Buchung.",
+    "mm": "ဘွတ်ကင်ကို အတည်ပြုပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "reservieren",
+  "german": "reservieren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြိုတင်မှာသည်",
+   "ဘွတ်ကင်လုပ်သည်"
+  ],
+  "english": [
+   "reserve",
+   "book"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "reserviere",
+    "du": "reservierst",
+    "er": "reserviert",
+    "wir": "reservieren",
+    "ihr": "reserviert",
+    "sie": "reservieren"
+   },
+   "preterite": "reservierte",
+   "perfect": "hat reserviert",
+   "imperative": {
+    "du": "reserviere!",
+    "ihr": "reserviert!",
+    "sie": "reservieren Sie!"
+   },
+   "konjunktiv1": "reserviere",
+   "konjunktiv2": "würde reservieren"
+  },
+  "usage": "reservieren + Akkusativ (einen Tisch / ein Zimmer reservieren)",
+  "aliases": [
+   "reserviert",
+   "reservierte",
+   "reserviert"
+  ],
+  "examples": [
+   {
+    "de": "Ich reserviere einen Tisch.",
+    "mm": "ကျွန်တော် စားပွဲ ကြိုတင်မှာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zelten",
+  "german": "zelten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တဲထိုင်သည်",
+   "ကင်မ်ပ်ဆင်းသည်"
+  ],
+  "english": [
+   "camp"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "zelte",
+    "du": "zeltest",
+    "er": "zeltet",
+    "wir": "zelten",
+    "ihr": "zeltet",
+    "sie": "zelten"
+   },
+   "preterite": "zeltete",
+   "perfect": "hat gezeltet",
+   "imperative": {
+    "du": "zelte!",
+    "ihr": "zeltet!",
+    "sie": "zelten Sie!"
+   },
+   "konjunktiv1": "zelte",
+   "konjunktiv2": "würde zelten"
+  },
+  "usage": "zelten (intransitiv) / zelten + in + Dativ",
+  "aliases": [
+   "zeltet",
+   "zeltete",
+   "gezeltet"
+  ],
+  "examples": [
+   {
+    "de": "Wir zelten im Wald.",
+    "mm": "ကျွန်တော်တို့ တောထဲ တဲထိုင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abfliegen",
+  "german": "abfliegen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "လေယာဉ်ဖြင့် ထွက်ခွါသည်"
+  ],
+  "english": [
+   "take off",
+   "fly out"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "fliege ab",
+    "du": "fliegst ab",
+    "er": "fliegt ab",
+    "wir": "fliegen ab",
+    "ihr": "fliegt ab",
+    "sie": "fliegen ab"
+   },
+   "preterite": "flog ab",
+   "perfect": "ist abgeflogen",
+   "imperative": {
+    "du": "flieg ab!",
+    "ihr": "fliegt ab!",
+    "sie": "fliegen Sie ab!"
+   },
+   "konjunktiv1": "fliege ab",
+   "konjunktiv2": "flöge ab / würde abfliegen"
+  },
+  "usage": "sein-Perfekt (trennbar: fliegt … ab)",
+  "aliases": [
+   "fliegt ab",
+   "flog ab",
+   "abgeflogen"
+  ],
+  "examples": [
+   {
+    "de": "Das Flugzeug fliegt um 10 Uhr ab.",
+    "mm": "လေယာဉ် ၁၀ နာရီမှာ ထွက်ခွါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verpassen",
+  "german": "verpassen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "လွတ်သွားသည်",
+   "နောက်ကျသည်"
+  ],
+  "english": [
+   "miss"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verpasse",
+    "du": "verpasst",
+    "er": "verpasst",
+    "wir": "verpassen",
+    "ihr": "verpasst",
+    "sie": "verpassen"
+   },
+   "preterite": "verpasste",
+   "perfect": "hat verpasst",
+   "imperative": {
+    "du": "verpass!",
+    "ihr": "verpasst!",
+    "sie": "verpassen Sie!"
+   },
+   "konjunktiv1": "verpasse",
+   "konjunktiv2": "würde verpassen"
+  },
+  "usage": "verpassen + Akkusativ (den Bus verpassen)",
+  "aliases": [
+   "verpasst",
+   "verpasste",
+   "verpasst"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe den Zug verpasst.",
+    "mm": "ကျွန်တော် ရထား လွတ်သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "halten",
+  "german": "halten",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရပ်တန့်သည်",
+   "ကိုင်သည်"
+  ],
+  "english": [
+   "stop",
+   "hold"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "halte",
+    "du": "hältst",
+    "er": "hält",
+    "wir": "halten",
+    "ihr": "haltet",
+    "sie": "halten"
+   },
+   "preterite": "hielt",
+   "perfect": "hat gehalten",
+   "imperative": {
+    "du": "halt!",
+    "ihr": "haltet!",
+    "sie": "halten Sie!"
+   },
+   "konjunktiv1": "halte",
+   "konjunktiv2": "hielte / würde halten"
+  },
+  "usage": "halten + Akkusativ / halten an + Dativ",
+  "aliases": [
+   "hält",
+   "hielt",
+   "gehalten"
+  ],
+  "examples": [
+   {
+    "de": "Der Bus hält hier.",
+    "mm": "ဘတ်စ်ကား ဒီမှာ ရပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bremsen",
+  "german": "bremsen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ထိန်းသည်",
+   "ဘရိတ်နင်းသည်"
+  ],
+  "english": [
+   "brake"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bremse",
+    "du": "bremst",
+    "er": "bremst",
+    "wir": "bremsen",
+    "ihr": "bremst",
+    "sie": "bremsen"
+   },
+   "preterite": "bremste",
+   "perfect": "hat gebremst",
+   "imperative": {
+    "du": "brems!",
+    "ihr": "bremst!",
+    "sie": "bremsen Sie!"
+   },
+   "konjunktiv1": "bremse",
+   "konjunktiv2": "würde bremsen"
+  },
+  "usage": "bremsen (intransitiv) / scharf bremsen",
+  "aliases": [
+   "bremst",
+   "bremste",
+   "gebremst"
+  ],
+  "examples": [
+   {
+    "de": "Bremse jetzt!",
+    "mm": "အခု ဘရိတ်နင်းပါ!"
+   }
+  ]
+ },
+ {
+  "id": "passieren",
+  "german": "passieren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖြစ်ပျက်သည်"
+  ],
+  "english": [
+   "happen",
+   "occur"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "passiere",
+    "du": "passierst",
+    "er": "passiert",
+    "wir": "passieren",
+    "ihr": "passiert",
+    "sie": "passieren"
+   },
+   "preterite": "passierte",
+   "perfect": "ist passiert",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "passiere",
+   "konjunktiv2": "würde passieren"
+  },
+  "usage": "sein-Perfekt (unpersönlich: es passiert)",
+  "aliases": [
+   "passiert",
+   "passierte",
+   "passiert"
+  ],
+  "examples": [
+   {
+    "de": "Was ist passiert?",
+    "mm": "ဘာဖြစ်ခဲ့တာလဲ?"
+   }
+  ]
+ },
+ {
+  "id": "ausgehen",
+  "german": "ausgehen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "အပြင်ထွက်သည်"
+  ],
+  "english": [
+   "go out"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "gehe aus",
+    "du": "gehst aus",
+    "er": "geht aus",
+    "wir": "gehen aus",
+    "ihr": "geht aus",
+    "sie": "gehen aus"
+   },
+   "preterite": "ging aus",
+   "perfect": "ist ausgegangen",
+   "imperative": {
+    "du": "geh aus!",
+    "ihr": "geht aus!",
+    "sie": "gehen Sie aus!"
+   },
+   "konjunktiv1": "gehe aus",
+   "konjunktiv2": "ginge aus / würde ausgehen"
+  },
+  "usage": "sein-Perfekt (trennbar: geht … aus)",
+  "aliases": [
+   "geht aus",
+   "ging aus",
+   "ausgegangen"
+  ],
+  "examples": [
+   {
+    "de": "Wir gehen heute Abend aus.",
+    "mm": "ကျွန်တော်တို့ ဒီညနေ အပြင်ထွက်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bestellen",
+  "german": "bestellen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "မှာသည်",
+   "ပစ္စည်းမှာသည်"
+  ],
+  "english": [
+   "order"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bestelle",
+    "du": "bestellst",
+    "er": "bestellt",
+    "wir": "bestellen",
+    "ihr": "bestellt",
+    "sie": "bestellen"
+   },
+   "preterite": "bestellte",
+   "perfect": "hat bestellt",
+   "imperative": {
+    "du": "bestell!",
+    "ihr": "bestellt!",
+    "sie": "bestellen Sie!"
+   },
+   "konjunktiv1": "bestelle",
+   "konjunktiv2": "würde bestellen"
+  },
+  "usage": "bestellen + Akkusativ (Essen / Ware bestellen)",
+  "aliases": [
+   "bestellt",
+   "bestellte",
+   "bestellt"
+  ],
+  "examples": [
+   {
+    "de": "Ich bestelle eine Pizza.",
+    "mm": "ကျွန်တော် ပီဇာ မှာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schmecken",
+  "german": "schmecken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အရသာ ရှိသည်"
+  ],
+  "english": [
+   "taste"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schmecke",
+    "du": "schmeckst",
+    "er": "schmeckt",
+    "wir": "schmecken",
+    "ihr": "schmeckt",
+    "sie": "schmecken"
+   },
+   "preterite": "schmeckte",
+   "perfect": "hat geschmeckt",
+   "imperative": {
+    "du": "schmeck!",
+    "ihr": "schmeckt!",
+    "sie": "schmecken Sie!"
+   },
+   "konjunktiv1": "schmecke",
+   "konjunktiv2": "würde schmecken"
+  },
+  "usage": "schmecken + Dativ (es schmeckt mir) / schmecken nach + Dativ",
+  "aliases": [
+   "schmeckt",
+   "schmeckte",
+   "geschmeckt"
+  ],
+  "examples": [
+   {
+    "de": "Das schmeckt gut.",
+    "mm": "ဒါ အရသာ ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "grillen",
+  "german": "grillen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကင်သည်"
+  ],
+  "english": [
+   "grill",
+   "barbecue"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "grille",
+    "du": "grillst",
+    "er": "grillt",
+    "wir": "grillen",
+    "ihr": "grillt",
+    "sie": "grillen"
+   },
+   "preterite": "grillte",
+   "perfect": "hat gegrillt",
+   "imperative": {
+    "du": "grill!",
+    "ihr": "grillt!",
+    "sie": "grillen Sie!"
+   },
+   "konjunktiv1": "grille",
+   "konjunktiv2": "würde grillen"
+  },
+  "usage": "grillen + Akkusativ",
+  "aliases": [
+   "grillt",
+   "grillte",
+   "gegrillt"
+  ],
+  "examples": [
+   {
+    "de": "Wir grillen am Wochenende.",
+    "mm": "ကျွန်တော်တို့ စနေ/တနင်္ဂနွေမှာ ကင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zubereiten",
+  "german": "zubereiten",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပြင်ဆင်သည်",
+   "ချက်ပြုတ်ပြင်ဆင်သည်"
+  ],
+  "english": [
+   "prepare"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bereite zu",
+    "du": "bereitest zu",
+    "er": "bereitet zu",
+    "wir": "bereiten zu",
+    "ihr": "bereitet zu",
+    "sie": "bereiten zu"
+   },
+   "preterite": "bereitete zu",
+   "perfect": "hat zubereitet",
+   "imperative": {
+    "du": "bereite zu!",
+    "ihr": "bereitet zu!",
+    "sie": "bereiten Sie zu!"
+   },
+   "konjunktiv1": "bereite zu",
+   "konjunktiv2": "würde zubereiten"
+  },
+  "usage": "zubereiten + Akkusativ (trennbar: bereitet … zu)",
+  "aliases": [
+   "bereitet zu",
+   "bereitete zu",
+   "zubereitet"
+  ],
+  "examples": [
+   {
+    "de": "Sie bereitet das Essen zu.",
+    "mm": "သူမ အစားအစာ ပြင်ဆင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schneiden",
+  "german": "schneiden",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဖြတ်သည်",
+   "ညှပ်သည်"
+  ],
+  "english": [
+   "cut"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schneide",
+    "du": "schneidest",
+    "er": "schneidet",
+    "wir": "schneiden",
+    "ihr": "schneidet",
+    "sie": "schneiden"
+   },
+   "preterite": "schnitt",
+   "perfect": "hat geschnitten",
+   "imperative": {
+    "du": "schneid!",
+    "ihr": "schneidet!",
+    "sie": "schneiden Sie!"
+   },
+   "konjunktiv1": "schneide",
+   "konjunktiv2": "schnitte / würde schneiden"
+  },
+  "usage": "schneiden + Akkusativ",
+  "aliases": [
+   "schneidet",
+   "schnitt",
+   "geschnitten"
+  ],
+  "examples": [
+   {
+    "de": "Schneide das Brot.",
+    "mm": "မုန့်ကို ဖြတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "rühren",
+  "german": "rühren",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "မွှေသည်",
+   "ပေါင်းသည်"
+  ],
+  "english": [
+   "stir",
+   "mix"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "rühre",
+    "du": "rührst",
+    "er": "rührt",
+    "wir": "rühren",
+    "ihr": "rührt",
+    "sie": "rühren"
+   },
+   "preterite": "rührte",
+   "perfect": "hat gerührt",
+   "imperative": {
+    "du": "rühr!",
+    "ihr": "rührt!",
+    "sie": "rühren Sie!"
+   },
+   "konjunktiv1": "rühre",
+   "konjunktiv2": "würde rühren"
+  },
+  "usage": "rühren + Akkusativ (die Soße rühren)",
+  "aliases": [
+   "rührt",
+   "rührte",
+   "gerührt"
+  ],
+  "examples": [
+   {
+    "de": "Rühr die Soße um.",
+    "mm": "ဟင်းရည်ကို မွှေပါ။"
+   }
+  ]
+ },
+ {
+  "id": "einfrieren",
+  "german": "einfrieren",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ဖရိုဇင်ထည့်သည်",
+   "အေးခဲသည်"
+  ],
+  "english": [
+   "freeze"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "friere ein",
+    "du": "frierst ein",
+    "er": "friert ein",
+    "wir": "frieren ein",
+    "ihr": "friert ein",
+    "sie": "frieren ein"
+   },
+   "preterite": "fror ein",
+   "perfect": "hat eingefroren",
+   "imperative": {
+    "du": "frier ein!",
+    "ihr": "friert ein!",
+    "sie": "frieren Sie ein!"
+   },
+   "konjunktiv1": "friere ein",
+   "konjunktiv2": "fröre ein / würde einfrieren"
+  },
+  "usage": "einfrieren + Akkusativ (trennbar: friert … ein)",
+  "aliases": [
+   "friert ein",
+   "fror ein",
+   "eingefroren"
+  ],
+  "examples": [
+   {
+    "de": "Ich friere das Fleisch ein.",
+    "mm": "ကျွန်တော် အသားကို ဖရိုဇင်ထည့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "holen",
+  "german": "holen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ယူလာသည်",
+   "သွားယူသည်"
+  ],
+  "english": [
+   "fetch",
+   "get"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "hole",
+    "du": "holst",
+    "er": "holt",
+    "wir": "holen",
+    "ihr": "holt",
+    "sie": "holen"
+   },
+   "preterite": "holte",
+   "perfect": "hat geholt",
+   "imperative": {
+    "du": "hol!",
+    "ihr": "holt!",
+    "sie": "holen Sie!"
+   },
+   "konjunktiv1": "hole",
+   "konjunktiv2": "würde holen"
+  },
+  "usage": "holen + Akkusativ (etwas holen)",
+  "aliases": [
+   "holt",
+   "holte",
+   "geholt"
+  ],
+  "examples": [
+   {
+    "de": "Hol mir bitte ein Glas Wasser.",
+    "mm": "ကျွန်တော့်အတွက် ရေတစ်ခွက် ယူလာပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "zahlen",
+  "german": "zahlen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပေးချေသည်"
+  ],
+  "english": [
+   "pay"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "zahle",
+    "du": "zahlst",
+    "er": "zahlt",
+    "wir": "zahlen",
+    "ihr": "zahlt",
+    "sie": "zahlen"
+   },
+   "preterite": "zahlte",
+   "perfect": "hat gezahlt",
+   "imperative": {
+    "du": "zahl!",
+    "ihr": "zahlt!",
+    "sie": "zahlen Sie!"
+   },
+   "konjunktiv1": "zahle",
+   "konjunktiv2": "würde zahlen"
+  },
+  "usage": "zahlen + Akkusativ / zahlen für + Akkusativ",
+  "aliases": [
+   "zahlt",
+   "zahlte",
+   "gezahlt"
+  ],
+  "examples": [
+   {
+    "de": "Ich zahle die Rechnung.",
+    "mm": "ကျွန်တော် ငွေတောင်းခံလွှာ ပေးချေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "umtauschen",
+  "german": "umtauschen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ပြန်လဲသည်"
+  ],
+  "english": [
+   "exchange",
+   "swap"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "tausche um",
+    "du": "tauschst um",
+    "er": "tauscht um",
+    "wir": "tauschen um",
+    "ihr": "tauscht um",
+    "sie": "tauschen um"
+   },
+   "preterite": "tauschte um",
+   "perfect": "hat umgetauscht",
+   "imperative": {
+    "du": "tausch um!",
+    "ihr": "tauscht um!",
+    "sie": "tauschen Sie um!"
+   },
+   "konjunktiv1": "tausche um",
+   "konjunktiv2": "würde umtauschen"
+  },
+  "usage": "umtauschen + Akkusativ (trennbar: tauscht … um)",
+  "aliases": [
+   "tauscht um",
+   "tauschte um",
+   "umgetauscht"
+  ],
+  "examples": [
+   {
+    "de": "Ich möchte das umtauschen.",
+    "mm": "ကျွန်တော် ဒါကို ပြန်လဲချင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "senden",
+  "german": "senden",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပို့သည်",
+   "ထုတ်လွှင့်သည်"
+  ],
+  "english": [
+   "send",
+   "broadcast"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sende",
+    "du": "sendest",
+    "er": "sendet",
+    "wir": "senden",
+    "ihr": "sendet",
+    "sie": "senden"
+   },
+   "preterite": "sandte",
+   "perfect": "hat gesandt",
+   "imperative": {
+    "du": "send!",
+    "ihr": "sendet!",
+    "sie": "senden Sie!"
+   },
+   "konjunktiv1": "sende",
+   "konjunktiv2": "sendete / würde senden"
+  },
+  "usage": "senden + Akkusativ + Dativ (jemandem etwas senden)",
+  "aliases": [
+   "sendet",
+   "sandte",
+   "gesandt"
+  ],
+  "examples": [
+   {
+    "de": "Ich sende dir die Datei.",
+    "mm": "ကျွန်တော် မင်းကို ဖိုင်ပို့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "auflegen",
+  "german": "auflegen",
+  "type": "verb",
+  "cefr": "A2",
+  "separable": true,
+  "meanings": [
+   "ဖုန်းချသည်"
+  ],
+  "english": [
+   "hang up"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lege auf",
+    "du": "legst auf",
+    "er": "legt auf",
+    "wir": "legen auf",
+    "ihr": "legt auf",
+    "sie": "legen auf"
+   },
+   "preterite": "legte auf",
+   "perfect": "hat aufgelegt",
+   "imperative": {
+    "du": "leg auf!",
+    "ihr": "legt auf!",
+    "sie": "legen Sie auf!"
+   },
+   "konjunktiv1": "lege auf",
+   "konjunktiv2": "würde auflegen"
+  },
+  "usage": "auflegen (intransitiv: den Hörer auflegen, trennbar: legt … auf)",
+  "aliases": [
+   "legt auf",
+   "legte auf",
+   "aufgelegt"
+  ],
+  "examples": [
+   {
+    "de": "Er legt auf.",
+    "mm": "သူ ဖုန်းချတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "telefonieren",
+  "german": "telefonieren",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဖုန်းပြောသည်"
+  ],
+  "english": [
+   "phone",
+   "call"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "telefoniere",
+    "du": "telefonierst",
+    "er": "telefoniert",
+    "wir": "telefonieren",
+    "ihr": "telefoniert",
+    "sie": "telefonieren"
+   },
+   "preterite": "telefonierte",
+   "perfect": "hat telefoniert",
+   "imperative": {
+    "du": "telefonier!",
+    "ihr": "telefoniert!",
+    "sie": "telefonieren Sie!"
+   },
+   "konjunktiv1": "telefonier",
+   "konjunktiv2": "würde telefonieren"
+  },
+  "usage": "telefonieren mit + Dativ / telefonieren (intransitiv)",
+  "aliases": [
+   "telefoniert",
+   "telefonierte",
+   "telefoniert"
+  ],
+  "examples": [
+   {
+    "de": "Ich telefoniere mit meiner Mutter.",
+    "mm": "ကျွန်တော် မိခင်နဲ့ ဖုန်းပြောတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wählen",
+  "german": "wählen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ရွေးချယ်သည်",
+   "ဖုန်းနံပါတ်လှည့်သည်"
+  ],
+  "english": [
+   "choose",
+   "dial",
+   "vote"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wähle",
+    "du": "wählst",
+    "er": "wählt",
+    "wir": "wählen",
+    "ihr": "wählt",
+    "sie": "wählen"
+   },
+   "preterite": "wählte",
+   "perfect": "hat gewählt",
+   "imperative": {
+    "du": "wähl!",
+    "ihr": "wählt!",
+    "sie": "wählen Sie!"
+   },
+   "konjunktiv1": "wähle",
+   "konjunktiv2": "würde wählen"
+  },
+  "usage": "wählen + Akkusativ",
+  "aliases": [
+   "wählt",
+   "wählte",
+   "gewählt"
+  ],
+  "examples": [
+   {
+    "de": "Ich wähle die Nummer.",
+    "mm": "ကျွန်တော် နံပါတ်ကို လှည့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "surfen",
+  "german": "surfen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကိုယ်လှိုင်းစီးသည်",
+   "အင်တာနက်ကြည့်သည်"
+  ],
+  "english": [
+   "surf",
+   "browse"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "surfe",
+    "du": "surfst",
+    "er": "surft",
+    "wir": "surfen",
+    "ihr": "surft",
+    "sie": "surfen"
+   },
+   "preterite": "surfte",
+   "perfect": "hat gesurft",
+   "imperative": {
+    "du": "surf!",
+    "ihr": "surft!",
+    "sie": "surfen Sie!"
+   },
+   "konjunktiv1": "surfe",
+   "konjunktiv2": "würde surfen"
+  },
+  "usage": "surfen im Internet / surfen auf + Dativ",
+  "aliases": [
+   "surft",
+   "surfte",
+   "gesurft"
+  ],
+  "examples": [
+   {
+    "de": "Ich surfe im Internet.",
+    "mm": "ကျွန်တော် အင်တာနက် ကြည့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mailen",
+  "german": "mailen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အီးမေးပို့သည်"
+  ],
+  "english": [
+   "email"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "maile",
+    "du": "mailest",
+    "er": "mailt",
+    "wir": "mailen",
+    "ihr": "mailt",
+    "sie": "mailen"
+   },
+   "preterite": "mailte",
+   "perfect": "hat gemailt",
+   "imperative": {
+    "du": "mail!",
+    "ihr": "mailt!",
+    "sie": "mailen Sie!"
+   },
+   "konjunktiv1": "maile",
+   "konjunktiv2": "würde mailen"
+  },
+  "usage": "mailen + Dativ (jemandem mailen)",
+  "aliases": [
+   "mailt",
+   "mailte",
+   "gemailt"
+  ],
+  "examples": [
+   {
+    "de": "Ich maile dir die Informationen.",
+    "mm": "ကျွန်တော် မင်းကို အချက်အလက်တွေ အီးမေးပို့မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einzahlen",
+  "german": "einzahlen",
+  "type": "verb",
+  "cefr": "B1",
+  "separable": true,
+  "meanings": [
+   "ငွေသွင်းသည်"
+  ],
+  "english": [
+   "pay in",
+   "deposit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "zahle ein",
+    "du": "zahlst ein",
+    "er": "zahlt ein",
+    "wir": "zahlen ein",
+    "ihr": "zahlt ein",
+    "sie": "zahlen ein"
+   },
+   "preterite": "zahlte ein",
+   "perfect": "hat eingezahlt",
+   "imperative": {
+    "du": "zahl ein!",
+    "ihr": "zahlt ein!",
+    "sie": "zahlen Sie ein!"
+   },
+   "konjunktiv1": "zahle ein",
+   "konjunktiv2": "würde einzahlen"
+  },
+  "usage": "einzahlen + Akkusativ (trennbar: zahlt … ein)",
+  "aliases": [
+   "zahlt ein",
+   "zahlte ein",
+   "eingezahlt"
+  ],
+  "examples": [
+   {
+    "de": "Ich zahle Geld ein.",
+    "mm": "ကျွန်တော် ငွေသွင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "überweisen",
+  "german": "überweisen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ငွေလွှဲသည်"
+  ],
+  "english": [
+   "transfer",
+   "remit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "überweise",
+    "du": "überweist",
+    "er": "überweist",
+    "wir": "überweisen",
+    "ihr": "überweist",
+    "sie": "überweisen"
+   },
+   "preterite": "überwies",
+   "perfect": "hat überwiesen",
+   "imperative": {
+    "du": "überweise!",
+    "ihr": "überweist!",
+    "sie": "überweisen Sie!"
+   },
+   "konjunktiv1": "überweise",
+   "konjunktiv2": "überwiese / würde überweisen"
+  },
+  "usage": "überweisen + Akkusativ / überweisen an + Akkusativ",
+  "aliases": [
+   "überweist",
+   "überwies",
+   "überwiesen"
+  ],
+  "examples": [
+   {
+    "de": "Ich überweise den Betrag.",
+    "mm": "ကျွန်တော် ငွေပမာဏ လွှဲတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stehlen",
+  "german": "stehlen",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ခိုးသည်"
+  ],
+  "english": [
+   "steal"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stehle",
+    "du": "stiehlst",
+    "er": "stiehlt",
+    "wir": "stehlen",
+    "ihr": "stehlt",
+    "sie": "stehlen"
+   },
+   "preterite": "stahl",
+   "perfect": "hat gestohlen",
+   "imperative": {
+    "du": "stiehl!",
+    "ihr": "stehlt!",
+    "sie": "stehlen Sie!"
+   },
+   "konjunktiv1": "stehle",
+   "konjunktiv2": "stähle / würde stehlen"
+  },
+  "usage": "stehlen + Akkusativ",
+  "aliases": [
+   "stiehlt",
+   "stahl",
+   "gestohlen"
+  ],
+  "examples": [
+   {
+    "de": "Jemand hat mein Fahrrad gestohlen.",
+    "mm": "တစ်ယောက်ယောက်က ကျွန်တော့် စက်ဘီးကို ခိုးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "brennen",
+  "german": "brennen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "မီးလောင်သည်",
+   "ပူသည်"
+  ],
+  "english": [
+   "burn"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "brenne",
+    "du": "brennst",
+    "er": "brennt",
+    "wir": "brennen",
+    "ihr": "brennt",
+    "sie": "brennen"
+   },
+   "preterite": "brannte",
+   "perfect": "hat gebrannt",
+   "imperative": {
+    "du": "brenn!",
+    "ihr": "brennt!",
+    "sie": "brennen Sie!"
+   },
+   "konjunktiv1": "brenne",
+   "konjunktiv2": "brennte / würde brennen"
+  },
+  "usage": "brennen (intransitiv) / es brennt",
+  "aliases": [
+   "brennt",
+   "brannte",
+   "gebrannt"
+  ],
+  "examples": [
+   {
+    "de": "Das Feuer brennt.",
+    "mm": "မီး လောင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bleiben",
+  "german": "bleiben",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "နေသည်",
+   "ကျန်ရှိသည်"
+  ],
+  "english": [
+   "stay",
+   "remain"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "bleibe",
+    "du": "bleibst",
+    "er": "bleibt",
+    "wir": "bleiben",
+    "ihr": "bleibt",
+    "sie": "bleiben"
+   },
+   "preterite": "blieb",
+   "perfect": "ist geblieben",
+   "imperative": {
+    "du": "bleib!",
+    "ihr": "bleibt!",
+    "sie": "bleiben Sie!"
+   },
+   "konjunktiv1": "bleibe",
+   "konjunktiv2": "bliebe / würde bleiben"
+  },
+  "usage": "sein-Perfekt / bleiben in + Dativ (Ort)",
+  "aliases": [
+   "bleibt",
+   "blieb",
+   "geblieben"
+  ],
+  "examples": [
+   {
+    "de": "Ich bleibe zu Hause.",
+    "mm": "ကျွန်တော် အိမ်မှာ နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stehen",
+  "german": "stehen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ရပ်နေသည်"
+  ],
+  "english": [
+   "stand"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stehe",
+    "du": "stehst",
+    "er": "steht",
+    "wir": "stehen",
+    "ihr": "steht",
+    "sie": "stehen"
+   },
+   "preterite": "stand",
+   "perfect": "hat gestanden",
+   "imperative": {
+    "du": "steh!",
+    "ihr": "steht!",
+    "sie": "stehen Sie!"
+   },
+   "konjunktiv1": "stehe",
+   "konjunktiv2": "stünde / würde stehen"
+  },
+  "usage": "stehen (intransitiv) / stehen vor + Dativ",
+  "aliases": [
+   "steht",
+   "stand",
+   "gestanden"
+  ],
+  "examples": [
+   {
+    "de": "Er steht vor dem Haus.",
+    "mm": "သူ အိမ်ရှေ့မှာ ရပ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sitzen",
+  "german": "sitzen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ထိုင်နေသည်"
+  ],
+  "english": [
+   "sit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sitze",
+    "du": "sitzt",
+    "er": "sitzt",
+    "wir": "sitzen",
+    "ihr": "sitzt",
+    "sie": "sitzen"
+   },
+   "preterite": "saß",
+   "perfect": "hat gesessen",
+   "imperative": {
+    "du": "sitz!",
+    "ihr": "sitzt!",
+    "sie": "sitzen Sie!"
+   },
+   "konjunktiv1": "sitze",
+   "konjunktiv2": "säße / würde sitzen"
+  },
+  "usage": "sitzen + in/auf + Dativ",
+  "aliases": [
+   "sitzt",
+   "saß",
+   "gesessen"
+  ],
+  "examples": [
+   {
+    "de": "Ich sitze am Tisch.",
+    "mm": "ကျွန်တော် စားပွဲနား ထိုင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "denken",
+  "german": "denken",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တွေးသည်",
+   "ကြံဆသည်"
+  ],
+  "english": [
+   "think"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "denke",
+    "du": "denkst",
+    "er": "denkt",
+    "wir": "denken",
+    "ihr": "denkt",
+    "sie": "denken"
+   },
+   "preterite": "dachte",
+   "perfect": "hat gedacht",
+   "imperative": {
+    "du": "denk!",
+    "ihr": "denkt!",
+    "sie": "denken Sie!"
+   },
+   "konjunktiv1": "denke",
+   "konjunktiv2": "dächte / würde denken"
+  },
+  "usage": "denken an + Akkusativ / denken über + Akkusativ",
+  "aliases": [
+   "denkt",
+   "dachte",
+   "gedacht"
+  ],
+  "examples": [
+   {
+    "de": "Ich denke an dich.",
+    "mm": "ကျွန်တော် မင်းကို တွေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "glauben",
+  "german": "glauben",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ယုံကြည်သည်",
+   "ထင်သည်"
+  ],
+  "english": [
+   "believe",
+   "think"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "glaube",
+    "du": "glaubst",
+    "er": "glaubt",
+    "wir": "glauben",
+    "ihr": "glaubt",
+    "sie": "glauben"
+   },
+   "preterite": "glaubte",
+   "perfect": "hat geglaubt",
+   "imperative": {
+    "du": "glaub!",
+    "ihr": "glaubt!",
+    "sie": "glauben Sie!"
+   },
+   "konjunktiv1": "glaube",
+   "konjunktiv2": "würde glauben"
+  },
+  "usage": "glauben + Dativ (jemandem glauben) / glauben + dass-Satz",
+  "aliases": [
+   "glaubt",
+   "glaubte",
+   "geglaubt"
+  ],
+  "examples": [
+   {
+    "de": "Ich glaube dir.",
+    "mm": "ကျွန်တော် မင်းကို ယုံတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hoffen",
+  "german": "hoffen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "မျှော်လင့်သည်"
+  ],
+  "english": [
+   "hope"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "hoffe",
+    "du": "hoffst",
+    "er": "hofft",
+    "wir": "hoffen",
+    "ihr": "hofft",
+    "sie": "hoffen"
+   },
+   "preterite": "hoffte",
+   "perfect": "hat gehofft",
+   "imperative": {
+    "du": "hoff!",
+    "ihr": "hofft!",
+    "sie": "hoffen Sie!"
+   },
+   "konjunktiv1": "hoffe",
+   "konjunktiv2": "würde hoffen"
+  },
+  "usage": "hoffen auf + Akkusativ / hoffen + dass-Satz",
+  "aliases": [
+   "hofft",
+   "hoffte",
+   "gehofft"
+  ],
+  "examples": [
+   {
+    "de": "Ich hoffe auf gutes Wetter.",
+    "mm": "ကျွန်တော် ရာသီဥတု ကောင်းမည်ဟု မျှော်လင့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "suchen",
+  "german": "suchen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ရှာသည်",
+   "ရှာဖွေသည်"
+  ],
+  "english": [
+   "search",
+   "look for"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "suche",
+    "du": "suchst",
+    "er": "sucht",
+    "wir": "suchen",
+    "ihr": "sucht",
+    "sie": "suchen"
+   },
+   "preterite": "suchte",
+   "perfect": "hat gesucht",
+   "imperative": {
+    "du": "such!",
+    "ihr": "sucht!",
+    "sie": "suchen Sie!"
+   },
+   "konjunktiv1": "suche",
+   "konjunktiv2": "würde suchen"
+  },
+  "usage": "suchen + Akkusativ",
+  "aliases": [
+   "sucht",
+   "suchte",
+   "gesucht"
+  ],
+  "examples": [
+   {
+    "de": "Ich suche meine Schlüssel.",
+    "mm": "ကျွန်တော် သော့တွေ ရှာနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "finden",
+  "german": "finden",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "တွေ့သည်",
+   "တွေ့ရှိသည်"
+  ],
+  "english": [
+   "find"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "finde",
+    "du": "findest",
+    "er": "findet",
+    "wir": "finden",
+    "ihr": "findet",
+    "sie": "finden"
+   },
+   "preterite": "fand",
+   "perfect": "hat gefunden",
+   "imperative": {
+    "du": "find!",
+    "ihr": "findet!",
+    "sie": "finden Sie!"
+   },
+   "konjunktiv1": "finde",
+   "konjunktiv2": "fände / würde finden"
+  },
+  "usage": "finden + Akkusativ",
+  "aliases": [
+   "findet",
+   "fand",
+   "gefunden"
+  ],
+  "examples": [
+   {
+    "de": "Ich finde das Buch.",
+    "mm": "ကျွန်တော် စာအုပ်ကို တွေ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lächeln",
+  "german": "lächeln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြုံးသည်"
+  ],
+  "english": [
+   "smile"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lächele",
+    "du": "lächelst",
+    "er": "lächelt",
+    "wir": "lächeln",
+    "ihr": "lächelt",
+    "sie": "lächeln"
+   },
+   "preterite": "lächelte",
+   "perfect": "hat gelächelt",
+   "imperative": {
+    "du": "lächele!",
+    "ihr": "lächelt!",
+    "sie": "lächeln Sie!"
+   },
+   "konjunktiv1": "lächele",
+   "konjunktiv2": "würde lächeln"
+  },
+  "usage": "lächeln (intransitiv) / lächeln über + Akkusativ",
+  "aliases": [
+   "lächelt",
+   "lächelte",
+   "gelächelt"
+  ],
+  "examples": [
+   {
+    "de": "Sie lächelt freundlich.",
+    "mm": "သူမ ရင်းနှီးစွာ ပြုံးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "rufen",
+  "german": "rufen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခေါ်သည်",
+   "ကြွေးကြော်သည်"
+  ],
+  "english": [
+   "call",
+   "shout"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "rufe",
+    "du": "rufst",
+    "er": "ruft",
+    "wir": "rufen",
+    "ihr": "ruft",
+    "sie": "rufen"
+   },
+   "preterite": "rief",
+   "perfect": "hat gerufen",
+   "imperative": {
+    "du": "ruf!",
+    "ihr": "ruft!",
+    "sie": "rufen Sie!"
+   },
+   "konjunktiv1": "rufe",
+   "konjunktiv2": "riefe / würde rufen"
+  },
+  "usage": "rufen + Akkusativ / rufen nach + Dativ",
+  "aliases": [
+   "ruft",
+   "rief",
+   "gerufen"
+  ],
+  "examples": [
+   {
+    "de": "Sie ruft meinen Namen.",
+    "mm": "သူမ ကျွန်တော့်နာမည်ကို ခေါ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schreien",
+  "german": "schreien",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အော်ဟစ်သည်",
+   "ကြွေးကြော်သည်"
+  ],
+  "english": [
+   "shout",
+   "scream"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schreie",
+    "du": "schreist",
+    "er": "schreit",
+    "wir": "schreien",
+    "ihr": "schreit",
+    "sie": "schreien"
+   },
+   "preterite": "schrie",
+   "perfect": "hat geschrien",
+   "imperative": {
+    "du": "schrei!",
+    "ihr": "schreit!",
+    "sie": "schreien Sie!"
+   },
+   "konjunktiv1": "schreie",
+   "konjunktiv2": "schriee / würde schreien"
+  },
+  "usage": "schreien (intransitiv) / schreien + Akkusativ",
+  "aliases": [
+   "schreit",
+   "schrie",
+   "geschrien"
+  ],
+  "examples": [
+   {
+    "de": "Hör auf zu schreien!",
+    "mm": "အော်ဟစ်တာ ရပ်ပါ!"
+   }
+  ]
+ },
+ {
+  "id": "rennen",
+  "german": "rennen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြေးသည်",
+   "မြန်မြန်သွားသည်"
+  ],
+  "english": [
+   "run",
+   "sprint"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "renne",
+    "du": "rennst",
+    "er": "rennt",
+    "wir": "rennen",
+    "ihr": "rennt",
+    "sie": "rennen"
+   },
+   "preterite": "rannte",
+   "perfect": "ist gerannt",
+   "imperative": {
+    "du": "renn!",
+    "ihr": "rennt!",
+    "sie": "rennen Sie!"
+   },
+   "konjunktiv1": "renne",
+   "konjunktiv2": "rennte / würde rennen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "rennt",
+   "rannte",
+   "gerannt"
+  ],
+  "examples": [
+   {
+    "de": "Er rennt schnell.",
+    "mm": "သူ မြန်မြန် ပြေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "springen",
+  "german": "springen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခုန်သည်"
+  ],
+  "english": [
+   "jump"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "springe",
+    "du": "springst",
+    "er": "springt",
+    "wir": "springen",
+    "ihr": "springt",
+    "sie": "springen"
+   },
+   "preterite": "sprang",
+   "perfect": "ist gesprungen",
+   "imperative": {
+    "du": "spring!",
+    "ihr": "springt!",
+    "sie": "springen Sie!"
+   },
+   "konjunktiv1": "springe",
+   "konjunktiv2": "spränge / würde springen"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "springt",
+   "sprang",
+   "gesprungen"
+  ],
+  "examples": [
+   {
+    "de": "Das Kind springt hoch.",
+    "mm": "ကလေးသည် မြင့်မြင့် ခုန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sinken",
+  "german": "sinken",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "နိမ့်ကျသည်",
+   "မြှုပ်သည်"
+  ],
+  "english": [
+   "sink",
+   "fall"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "sinke",
+    "du": "sinkst",
+    "er": "sinkt",
+    "wir": "sinken",
+    "ihr": "sinkt",
+    "sie": "sinken"
+   },
+   "preterite": "sank",
+   "perfect": "ist gesunken",
+   "imperative": {
+    "du": "sink!",
+    "ihr": "sinkt!",
+    "sie": "sinken Sie!"
+   },
+   "konjunktiv1": "sinke",
+   "konjunktiv2": "sänke / würde sinken"
+  },
+  "usage": "sein-Perfekt (intransitiv)",
+  "aliases": [
+   "sinkt",
+   "sank",
+   "gesunken"
+  ],
+  "examples": [
+   {
+    "de": "Das Schiff sinkt.",
+    "mm": "သင်္ဘော နစ်မြုပ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "steigen",
+  "german": "steigen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "တက်သည်",
+   "မြင့်တက်သည်"
+  ],
+  "english": [
+   "climb",
+   "rise"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "steige",
+    "du": "steigst",
+    "er": "steigt",
+    "wir": "steigen",
+    "ihr": "steigt",
+    "sie": "steigen"
+   },
+   "preterite": "stieg",
+   "perfect": "ist gestiegen",
+   "imperative": {
+    "du": "steig!",
+    "ihr": "steigt!",
+    "sie": "steigen Sie!"
+   },
+   "konjunktiv1": "steige",
+   "konjunktiv2": "stiege / würde steigen"
+  },
+  "usage": "sein-Perfekt / steigen auf + Akkusativ / steigen in + Akkusativ",
+  "aliases": [
+   "steigt",
+   "stieg",
+   "gestiegen"
+  ],
+  "examples": [
+   {
+    "de": "Die Preise steigen.",
+    "mm": "စျေးနှုန်းတွေ တက်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verlassen",
+  "german": "verlassen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ထွက်ခွါသည်",
+   "စွန့်ခွါသည်"
+  ],
+  "english": [
+   "leave",
+   "abandon"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "verlasse",
+    "du": "verlässt",
+    "er": "verlässt",
+    "wir": "verlassen",
+    "ihr": "verlasst",
+    "sie": "verlassen"
+   },
+   "preterite": "verließ",
+   "perfect": "hat verlassen",
+   "imperative": {
+    "du": "verlass!",
+    "ihr": "verlasst!",
+    "sie": "verlassen Sie!"
+   },
+   "konjunktiv1": "verlasse",
+   "konjunktiv2": "verließe / würde verlassen"
+  },
+  "usage": "verlassen + Akkusativ",
+  "aliases": [
+   "verlässt",
+   "verließ",
+   "verlassen"
+  ],
+  "examples": [
+   {
+    "de": "Er verlässt das Haus.",
+    "mm": "သူ အိမ်ကို ထွက်ခွါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "öffnen",
+  "german": "öffnen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ဖွင့်သည်"
+  ],
+  "english": [
+   "open"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "öffne",
+    "du": "öffnest",
+    "er": "öffnet",
+    "wir": "öffnen",
+    "ihr": "öffnet",
+    "sie": "öffnen"
+   },
+   "preterite": "öffnete",
+   "perfect": "hat geöffnet",
+   "imperative": {
+    "du": "öffne!",
+    "ihr": "öffnet!",
+    "sie": "öffnen Sie!"
+   },
+   "konjunktiv1": "öffne",
+   "konjunktiv2": "würde öffnen"
+  },
+  "usage": "öffnen + Akkusativ",
+  "aliases": [
+   "öffnet",
+   "öffnete",
+   "geöffnet"
+  ],
+  "examples": [
+   {
+    "de": "Öffne bitte die Tür.",
+    "mm": "တံခါးကို ဖွင့်ပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "schließen",
+  "german": "schließen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ပိတ်သည်"
+  ],
+  "english": [
+   "close",
+   "lock"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "schließe",
+    "du": "schließt",
+    "er": "schließt",
+    "wir": "schließen",
+    "ihr": "schließt",
+    "sie": "schließen"
+   },
+   "preterite": "schloss",
+   "perfect": "hat geschlossen",
+   "imperative": {
+    "du": "schließ!",
+    "ihr": "schließt!",
+    "sie": "schließen Sie!"
+   },
+   "konjunktiv1": "schließe",
+   "konjunktiv2": "schlösse / würde schließen"
+  },
+  "usage": "schließen + Akkusativ",
+  "aliases": [
+   "schließt",
+   "schloss",
+   "geschlossen"
+  ],
+  "examples": [
+   {
+    "de": "Schließ die Tür.",
+    "mm": "တံခါးကို ပိတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "stellen",
+  "german": "stellen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ထားသည်",
+   "တပ်ဆင်သည်"
+  ],
+  "english": [
+   "place",
+   "put"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "stelle",
+    "du": "stellst",
+    "er": "stellt",
+    "wir": "stellen",
+    "ihr": "stellt",
+    "sie": "stellen"
+   },
+   "preterite": "stellte",
+   "perfect": "hat gestellt",
+   "imperative": {
+    "du": "stell!",
+    "ihr": "stellt!",
+    "sie": "stellen Sie!"
+   },
+   "konjunktiv1": "stelle",
+   "konjunktiv2": "würde stellen"
+  },
+  "usage": "stellen + Akkusativ + in/auf + Akkusativ (senkrecht)",
+  "aliases": [
+   "stellt",
+   "stellte",
+   "gestellt"
+  ],
+  "examples": [
+   {
+    "de": "Stell die Flasche auf den Tisch.",
+    "mm": "ဗူးကို စားပွဲပေါ် ထားပါ။"
+   }
+  ]
+ },
+ {
+  "id": "legen",
+  "german": "legen",
+  "type": "verb",
+  "cefr": "A1",
+  "meanings": [
+   "ချထားသည်",
+   "တင်ထားသည်"
+  ],
+  "english": [
+   "lay",
+   "put down"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "lege",
+    "du": "legst",
+    "er": "legt",
+    "wir": "legen",
+    "ihr": "legt",
+    "sie": "legen"
+   },
+   "preterite": "legte",
+   "perfect": "hat gelegt",
+   "imperative": {
+    "du": "leg!",
+    "ihr": "legt!",
+    "sie": "legen Sie!"
+   },
+   "konjunktiv1": "lege",
+   "konjunktiv2": "würde legen"
+  },
+  "usage": "legen + Akkusativ + in/auf + Akkusativ (waagerecht)",
+  "aliases": [
+   "legt",
+   "legte",
+   "gelegt"
+  ],
+  "examples": [
+   {
+    "de": "Leg das Buch auf den Tisch.",
+    "mm": "စာအုပ်ကို စားပွဲပေါ် ချထားပါ။"
+   }
+  ]
+ },
+ {
+  "id": "setzen",
+  "german": "setzen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ထိုင်ချသည်",
+   "ထားသည်"
+  ],
+  "english": [
+   "set",
+   "sit down"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "setze",
+    "du": "setzt",
+    "er": "setzt",
+    "wir": "setzen",
+    "ihr": "setzt",
+    "sie": "setzen"
+   },
+   "preterite": "setzte",
+   "perfect": "hat gesetzt",
+   "imperative": {
+    "du": "setz!",
+    "ihr": "setzt!",
+    "sie": "setzen Sie!"
+   },
+   "konjunktiv1": "setze",
+   "konjunktiv2": "würde setzen"
+  },
+  "usage": "setzen + Akkusativ / sich setzen (reflexiv)",
+  "aliases": [
+   "setzt",
+   "setzte",
+   "gesetzt"
+  ],
+  "examples": [
+   {
+    "de": "Setz dich hin.",
+    "mm": "ထိုင်လိုက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "nennen",
+  "german": "nennen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခေါ်သည်",
+   "နာမည်ပေးသည်"
+  ],
+  "english": [
+   "name",
+   "call"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "nenne",
+    "du": "nennst",
+    "er": "nennt",
+    "wir": "nennen",
+    "ihr": "nennt",
+    "sie": "nennen"
+   },
+   "preterite": "nannte",
+   "perfect": "hat genannt",
+   "imperative": {
+    "du": "nenn!",
+    "ihr": "nennt!",
+    "sie": "nennen Sie!"
+   },
+   "konjunktiv1": "nenne",
+   "konjunktiv2": "nennte / würde nennen"
+  },
+  "usage": "nennen + Akkusativ (+ Akkusativ-Prädikativ)",
+  "aliases": [
+   "nennt",
+   "nannte",
+   "genannt"
+  ],
+  "examples": [
+   {
+    "de": "Wie nennt man das?",
+    "mm": "ဒါကို ဘယ်လို ခေါ်သလဲ?"
+   }
+  ]
+ },
+ {
+  "id": "beginnen",
+  "german": "beginnen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "စတင်သည်"
+  ],
+  "english": [
+   "begin",
+   "start"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "beginne",
+    "du": "beginnst",
+    "er": "beginnt",
+    "wir": "beginnen",
+    "ihr": "beginnt",
+    "sie": "beginnen"
+   },
+   "preterite": "begann",
+   "perfect": "hat begonnen",
+   "imperative": {
+    "du": "beginn!",
+    "ihr": "beginnt!",
+    "sie": "beginnen Sie!"
+   },
+   "konjunktiv1": "beginne",
+   "konjunktiv2": "begänne / würde beginnen"
+  },
+  "usage": "beginnen + Akkusativ / beginnen + mit + Dativ / beginnen + zu + Infinitiv",
+  "aliases": [
+   "beginnt",
+   "begann",
+   "begonnen"
+  ],
+  "examples": [
+   {
+    "de": "Der Unterricht beginnt um 8 Uhr.",
+    "mm": "သင်ခန်းစာ ၈ နာရီမှာ စတင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "enden",
+  "german": "enden",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ဆုံးသည်",
+   "ပြီးသည်"
+  ],
+  "english": [
+   "end",
+   "finish"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "ende",
+    "du": "endest",
+    "er": "endet",
+    "wir": "enden",
+    "ihr": "endet",
+    "sie": "enden"
+   },
+   "preterite": "endete",
+   "perfect": "hat geendet",
+   "imperative": {
+    "du": "ende!",
+    "ihr": "endet!",
+    "sie": "enden Sie!"
+   },
+   "konjunktiv1": "ende",
+   "konjunktiv2": "würde enden"
+  },
+  "usage": "enden (intransitiv) / enden mit + Dativ",
+  "aliases": [
+   "endet",
+   "endete",
+   "geendet"
+  ],
+  "examples": [
+   {
+    "de": "Der Film endet um 10 Uhr.",
+    "mm": "ရုပ်ရှင် ၁၀ နာရီမှာ ဆုံးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wechseln",
+  "german": "wechseln",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြောင်းသည်",
+   "လဲသည်"
+  ],
+  "english": [
+   "change",
+   "switch"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wechsle",
+    "du": "wechselst",
+    "er": "wechselt",
+    "wir": "wechseln",
+    "ihr": "wechselt",
+    "sie": "wechseln"
+   },
+   "preterite": "wechselte",
+   "perfect": "hat gewechselt",
+   "imperative": {
+    "du": "wechsle!",
+    "ihr": "wechselt!",
+    "sie": "wechseln Sie!"
+   },
+   "konjunktiv1": "wechsle",
+   "konjunktiv2": "würde wechseln"
+  },
+  "usage": "wechseln + Akkusativ (Geld / Reifen wechseln)",
+  "aliases": [
+   "wechselt",
+   "wechselte",
+   "gewechselt"
+  ],
+  "examples": [
+   {
+    "de": "Ich wechsle das Thema.",
+    "mm": "ကျွန်တော် ခေါင်းစဉ် ပြောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dauern",
+  "german": "dauern",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြာသည်",
+   "ကြာမြင့်သည်"
+  ],
+  "english": [
+   "last",
+   "take (time)"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "dauere",
+    "du": "dauerst",
+    "er": "dauert",
+    "wir": "dauern",
+    "ihr": "dauert",
+    "sie": "dauern"
+   },
+   "preterite": "dauerte",
+   "perfect": "hat gedauert",
+   "imperative": {
+    "du": "—",
+    "ihr": "—",
+    "sie": "—"
+   },
+   "konjunktiv1": "dauere",
+   "konjunktiv2": "würde dauern"
+  },
+  "usage": "es dauert + Zeitangabe (unpersönlich, kein Imperativ)",
+  "aliases": [
+   "dauert",
+   "dauerte",
+   "gedauert"
+  ],
+  "examples": [
+   {
+    "de": "Das dauert eine Stunde.",
+    "mm": "ဒါ တစ်နာရီ ကြာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "empfehlen",
+  "german": "empfehlen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "အကြံပြုသည်",
+   "ညွှန်ကြားသည်"
+  ],
+  "english": [
+   "recommend"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "empfehle",
+    "du": "empfiehlst",
+    "er": "empfiehlt",
+    "wir": "empfehlen",
+    "ihr": "empfehlt",
+    "sie": "empfehlen"
+   },
+   "preterite": "empfahl",
+   "perfect": "hat empfohlen",
+   "imperative": {
+    "du": "empfiehl!",
+    "ihr": "empfehlt!",
+    "sie": "empfehlen Sie!"
+   },
+   "konjunktiv1": "empfehle",
+   "konjunktiv2": "empföhle / würde empfehlen"
+  },
+  "usage": "empfehlen + Akkusativ + Dativ (jemandem etwas empfehlen)",
+  "aliases": [
+   "empfiehlt",
+   "empfahl",
+   "empfohlen"
+  ],
+  "examples": [
+   {
+    "de": "Ich empfehle dieses Restaurant.",
+    "mm": "ကျွန်တော် ဒီစားသောက်ဆိုင်ကို အကြံပြုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "entscheiden",
+  "german": "entscheiden",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ဆုံးဖြတ်သည်"
+  ],
+  "english": [
+   "decide"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "entscheide",
+    "du": "entscheidest",
+    "er": "entscheidet",
+    "wir": "entscheiden",
+    "ihr": "entscheidet",
+    "sie": "entscheiden"
+   },
+   "preterite": "entschied",
+   "perfect": "hat entschieden",
+   "imperative": {
+    "du": "entscheide!",
+    "ihr": "entscheidet!",
+    "sie": "entscheiden Sie!"
+   },
+   "konjunktiv1": "entscheide",
+   "konjunktiv2": "entschiede / würde entscheiden"
+  },
+  "usage": "entscheiden + Akkusativ / sich entscheiden für + Akkusativ",
+  "aliases": [
+   "entscheidet",
+   "entschied",
+   "entschieden"
+  ],
+  "examples": [
+   {
+    "de": "Entscheide dich schnell.",
+    "mm": "မြန်မြန် ဆုံးဖြတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "versuchen",
+  "german": "versuchen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ကြိုးစားသည်",
+   "စမ်းသည်"
+  ],
+  "english": [
+   "try",
+   "attempt"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "versuche",
+    "du": "versuchst",
+    "er": "versucht",
+    "wir": "versuchen",
+    "ihr": "versucht",
+    "sie": "versuchen"
+   },
+   "preterite": "versuchte",
+   "perfect": "hat versucht",
+   "imperative": {
+    "du": "versuch!",
+    "ihr": "versucht!",
+    "sie": "versuchen Sie!"
+   },
+   "konjunktiv1": "versuche",
+   "konjunktiv2": "würde versuchen"
+  },
+  "usage": "versuchen + Akkusativ / versuchen + zu + Infinitiv",
+  "aliases": [
+   "versucht",
+   "versuchte",
+   "versucht"
+  ],
+  "examples": [
+   {
+    "de": "Ich versuche es.",
+    "mm": "ကျွန်တော် ကြိုးစားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erlauben",
+  "german": "erlauben",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ခွင့်ပြုသည်"
+  ],
+  "english": [
+   "allow",
+   "permit"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "erlaube",
+    "du": "erlaubst",
+    "er": "erlaubt",
+    "wir": "erlauben",
+    "ihr": "erlaubt",
+    "sie": "erlauben"
+   },
+   "preterite": "erlaubte",
+   "perfect": "hat erlaubt",
+   "imperative": {
+    "du": "erlaub!",
+    "ihr": "erlaubt!",
+    "sie": "erlauben Sie!"
+   },
+   "konjunktiv1": "erlaube",
+   "konjunktiv2": "würde erlauben"
+  },
+  "usage": "erlauben + Dativ + Akkusativ (jemandem etwas erlauben)",
+  "aliases": [
+   "erlaubt",
+   "erlaubte",
+   "erlaubt"
+  ],
+  "examples": [
+   {
+    "de": "Darf ich fragen? — Erlaubt!",
+    "mm": "ကျွန်တော် မေးလို့ ရမလား — ရပါတယ်!"
+   }
+  ]
+ },
+ {
+  "id": "erhalten",
+  "german": "erhalten",
+  "type": "verb",
+  "cefr": "B1",
+  "meanings": [
+   "ရရှိသည်",
+   "လက်ခံရသည်"
+  ],
+  "english": [
+   "receive",
+   "obtain"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "erhalte",
+    "du": "erhältst",
+    "er": "erhält",
+    "wir": "erhalten",
+    "ihr": "erhaltet",
+    "sie": "erhalten"
+   },
+   "preterite": "erhielt",
+   "perfect": "hat erhalten",
+   "imperative": {
+    "du": "erhalt!",
+    "ihr": "erhaltet!",
+    "sie": "erhalten Sie!"
+   },
+   "konjunktiv1": "erhalte",
+   "konjunktiv2": "erhielte / würde erhalten"
+  },
+  "usage": "erhalten + Akkusativ",
+  "aliases": [
+   "erhält",
+   "erhielt",
+   "erhalten"
+  ],
+  "examples": [
+   {
+    "de": "Ich erhalte eine E-Mail.",
+    "mm": "ကျွန်တော် အီးမေး တစ်ပေါင်ရတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wiederholen",
+  "german": "wiederholen",
+  "type": "verb",
+  "cefr": "A2",
+  "meanings": [
+   "ထပ်မှာ်ပြောသည်",
+   "ပြန်လုပ်သည်"
+  ],
+  "english": [
+   "repeat",
+   "revise"
+  ],
+  "forms": {
+   "präsens": {
+    "ich": "wiederhole",
+    "du": "wiederholst",
+    "er": "wiederholt",
+    "wir": "wiederholen",
+    "ihr": "wiederholt",
+    "sie": "wiederholen"
+   },
+   "preterite": "wiederholte",
+   "perfect": "hat wiederholt",
+   "imperative": {
+    "du": "wiederhol!",
+    "ihr": "wiederholt!",
+    "sie": "wiederholen Sie!"
+   },
+   "konjunktiv1": "wiederhole",
+   "konjunktiv2": "würde wiederholen"
+  },
+  "usage": "wiederholen + Akkusativ",
+  "aliases": [
+   "wiederholt",
+   "wiederholte",
+   "wiederholt"
+  ],
+  "examples": [
+   {
+    "de": "Wiederhol das bitte.",
+    "mm": "ထပ်ပြောပေးပါ။"
+   }
+  ]
+ }
+]

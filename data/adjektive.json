@@ -1,0 +1,3916 @@
+[
+ {
+  "id": "verheiratet",
+  "german": "verheiratet",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အိမ်ထောင်ရှိသော"
+  ],
+  "english": [
+   "married"
+  ],
+  "examples": [
+   {
+    "de": "Sie ist verheiratet.",
+    "mm": "သူမမှာ အိမ်ထောင်ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ledig",
+  "german": "ledig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အိမ်ထောင်မရှိသော",
+   "လူပျို၊အပျို"
+  ],
+  "english": [
+   "single",
+   "unmarried"
+  ],
+  "examples": [
+   {
+    "de": "Er ist noch ledig.",
+    "mm": "သူကအခုထိလူပျိုပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "freundlich",
+  "german": "freundlich",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရင်းနှီးဖော်ရွေသော",
+   "ကြင်နာသော"
+  ],
+  "english": [
+   "friendly",
+   "kind"
+  ],
+  "komparativ": "freundlicher",
+  "superlativ": "am freundlichsten",
+  "examples": [
+   {
+    "de": "Er ist sehr freundlich.",
+    "mm": "သူက သိပ်ဖော်ရွေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nett",
+  "german": "nett",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ကောင်းသော",
+   "ကြင်နာသော",
+   "ချစ်စရာကောင်းသော"
+  ],
+  "english": [
+   "nice",
+   "kind",
+   "cute"
+  ],
+  "komparativ": "netter",
+  "superlativ": "am nettesten",
+  "examples": [
+   {
+    "de": "Das ist sehr nett.",
+    "mm": "အဲ့ဒါ အရမ်းကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hübsch",
+  "german": "hübsch",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "လှပသော",
+   "ချောမောသော"
+  ],
+  "english": [
+   "pretty",
+   "attractive"
+  ],
+  "komparativ": "hübscher",
+  "superlativ": "am hübschesten",
+  "examples": [
+   {
+    "de": "Sie ist sehr hübsch.",
+    "mm": "သူမ အရမ်းလှတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schlank",
+  "german": "schlank",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပိန်သေးသော",
+   "ပိန်လျသော"
+  ],
+  "english": [
+   "slim",
+   "slender"
+  ],
+  "komparativ": "schlanker",
+  "superlativ": "am schlanksten",
+  "examples": [
+   {
+    "de": "Sie ist schlank.",
+    "mm": "သူမက ပိန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gesund",
+  "german": "gesund",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ကျန်းမာသော"
+  ],
+  "english": [
+   "healthy"
+  ],
+  "komparativ": "gesünder",
+  "superlativ": "am gesündesten",
+  "examples": [
+   {
+    "de": "Bleib gesund!",
+    "mm": "ကျန်းကျန်းမာမာ နေပါ!"
+   }
+  ]
+ },
+ {
+  "id": "krank",
+  "german": "krank",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "နာမကျန်းဖြစ်သော",
+   "ဖျားနာသော"
+  ],
+  "english": [
+   "ill",
+   "sick"
+  ],
+  "komparativ": "kränker",
+  "superlativ": "am kränksten",
+  "examples": [
+   {
+    "de": "Ich bin krank.",
+    "mm": "ကျွန်တော် ဖျားနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "müde",
+  "german": "müde",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပင်ပန်းသော",
+   "အိပ်ငိုက်သော"
+  ],
+  "english": [
+   "tired",
+   "sleepy"
+  ],
+  "komparativ": "müder",
+  "superlativ": "am müdesten",
+  "examples": [
+   {
+    "de": "Ich bin sehr müde.",
+    "mm": "ကျွန်တော် အရမ်းပင်ပန်းနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schnell",
+  "german": "schnell",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "မြန်သော",
+   "လျင်မြန်သော"
+  ],
+  "english": [
+   "fast",
+   "quick"
+  ],
+  "komparativ": "schneller",
+  "superlativ": "am schnellsten",
+  "examples": [
+   {
+    "de": "Das Auto ist schnell.",
+    "mm": "ကားက မြန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "langsam",
+  "german": "langsam",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "နှေးသော",
+   "ဖြေးညင်းသော"
+  ],
+  "english": [
+   "slow"
+  ],
+  "komparativ": "langsamer",
+  "superlativ": "am langsamsten",
+  "examples": [
+   {
+    "de": "Bitte sprich langsam.",
+    "mm": "ကျေးဇူးပြု၍ စကားကိုနှေးနှေးလေးပြောပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "schwer",
+  "german": "schwer",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လေးသော",
+   "ခက်ခဲသော"
+  ],
+  "english": [
+   "heavy",
+   "difficult"
+  ],
+  "komparativ": "schwerer",
+  "superlativ": "am schwersten",
+  "examples": [
+   {
+    "de": "Das ist wirklich schwer.",
+    "mm": "ဒါကတကယ်ခက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "richtig",
+  "german": "richtig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "မှန်ကန်သော"
+  ],
+  "english": [
+   "correct",
+   "right"
+  ],
+  "komparativ": "richtiger",
+  "superlativ": "am richtigsten",
+  "examples": [
+   {
+    "de": "Das ist richtig.",
+    "mm": "ဒါ မှန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "falsch",
+  "german": "falsch",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "မှားသော",
+   "မမှန်သော"
+  ],
+  "english": [
+   "wrong",
+   "false"
+  ],
+  "komparativ": "falscher",
+  "superlativ": "am falschsten",
+  "examples": [
+   {
+    "de": "Das ist falsch.",
+    "mm": "ဒါ မှားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "perfekt",
+  "german": "perfekt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပြည့်စုံသော"
+  ],
+  "english": [
+   "perfect"
+  ],
+  "examples": [
+   {
+    "de": "Das ist perfekt!",
+    "mm": "ဒါ ပြည့်စုံတယ်!"
+   }
+  ]
+ },
+ {
+  "id": "schlecht",
+  "german": "schlecht",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "မကောင်းသော",
+   "ညံ့သော",
+   "ဆိုးသော"
+  ],
+  "english": [
+   "bad"
+  ],
+  "komparativ": "schlechter",
+  "superlativ": "am schlechtesten",
+  "examples": [
+   {
+    "de": "Das Wetter ist schlecht.",
+    "mm": "ရာသီဥတု မကောင်းဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "rot",
+  "german": "rot",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အနီရောင်"
+  ],
+  "english": [
+   "red"
+  ],
+  "examples": [
+   {
+    "de": "Das Kleid ist rot.",
+    "mm": "ဝတ်စုံက အနီရောင်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "schwarz",
+  "german": "schwarz",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အနက်ရောင်"
+  ],
+  "english": [
+   "black"
+  ],
+  "examples": [
+   {
+    "de": "Die Katze ist schwarz.",
+    "mm": "ကြောင်က အနက်ရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "grün",
+  "german": "grün",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အစိမ်းရောင်"
+  ],
+  "english": [
+   "green"
+  ],
+  "examples": [
+   {
+    "de": "Das Gras ist grün.",
+    "mm": "မြက်ခင်းက အစိမ်းရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "männlich",
+  "german": "männlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ယောက်ျားဆန်သော",
+   "အမျိုးသား(ကျား)",
+   "တိရိစ္ဆာန်အထီး"
+  ],
+  "english": [
+   "male",
+   "masculine"
+  ],
+  "examples": [
+   {
+    "de": "Bitte kreuzen Sie „männlich“.",
+    "mm": "ကျေးဇူးပြု၍ အမျိုးသားကို အမှန်ခြစ်ပေးပါ။"
+   },
+   {
+    "de": "Er ist sehr männlich.",
+    "mm": "သူက အရမ်းကိုယောက်ျားပီသတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "weiblich",
+  "german": "weiblich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အမျိုးသမီး(မ)",
+   "အမျိုးသမီးဆန်သော",
+   "တိရိစ္ဆာန်အမ"
+  ],
+  "english": [
+   "female",
+   "feminine"
+  ],
+  "examples": [
+   {
+    "de": "Das Design ist sehr weiblich.",
+    "mm": "ဒီဇိုင်းက အရမ်း အမျိုးသမီးဆန်တယ်။"
+   },
+   {
+    "de": "Mein Haustier ist weiblich.",
+    "mm": "ကျွန်တော့်ရဲ့ အိမ်မွေးတိရစ္ဆာန်က အမ ဖြစ်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zuverlässig",
+  "german": "zuverlässig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ယုံကြည်စိတ်ချရသော",
+   "အားကိုးရသော"
+  ],
+  "english": [
+   "reliable",
+   "trustworthy"
+  ],
+  "komparativ": "zuverlässiger",
+  "superlativ": "am zuverlässigsten",
+  "examples": [
+   {
+    "de": "Er ist zuverlässig.",
+    "mm": "သူက ယုံကြည်စိတ်ချရတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "geduldig",
+  "german": "geduldig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "သည်းခံသော",
+   "စိတ်ရှည်သော"
+  ],
+  "english": [
+   "patient"
+  ],
+  "komparativ": "geduldiger",
+  "superlativ": "am geduldigsten",
+  "examples": [
+   {
+    "de": "Sei geduldig!",
+    "mm": "သည်းခံပါ!"
+   }
+  ]
+ },
+ {
+  "id": "blass",
+  "german": "blass",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ဖျော့တော့သော",
+   "ဖြူရော်သော",
+   "ဖြူဖတ်ဖြူရော်ဖြစ်သည်"
+  ],
+  "english": [
+   "pale"
+  ],
+  "komparativ": "blasser",
+  "superlativ": "am blassesten",
+  "examples": [
+   {
+    "de": "Du siehst blass aus.",
+    "mm": "မင်းကို ကြည့်ရတာ ဖျော့နေတာပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "sympathisch",
+  "german": "sympathisch",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "နှစ်သက်ဖွယ်ကောင်းသော",
+   "သဘောကျဖွယ်ကောင်းသော"
+  ],
+  "english": [
+   "likeable",
+   "pleasant"
+  ],
+  "komparativ": "sympathischer",
+  "superlativ": "am sympathischsten",
+  "examples": [
+   {
+    "de": "Er ist sehr sympathisch.",
+    "mm": "သူက အရမ်းနှစ်သက်ဖွယ်ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "groß",
+  "german": "groß",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ကြီးသော",
+   "အရပ်မြင့်သော"
+  ],
+  "english": [
+   "big",
+   "large",
+   "tall"
+  ],
+  "komparativ": "größer",
+  "superlativ": "am größten",
+  "examples": [
+   {
+    "de": "Das Haus ist groß.",
+    "mm": "ဒီအိမ်က အကြီးကြီးပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "klein",
+  "german": "klein",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "သေးသော",
+   "အသေးအဖွဲ"
+  ],
+  "english": [
+   "small",
+   "little"
+  ],
+  "komparativ": "kleiner",
+  "superlativ": "am kleinsten",
+  "examples": [
+   {
+    "de": "Die Katze ist klein.",
+    "mm": "ကြောင်လေးက သေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "alt",
+  "german": "alt",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အသက်ကြီးသော",
+   "အိုဟောင်းသော"
+  ],
+  "english": [
+   "old"
+  ],
+  "komparativ": "älter",
+  "superlativ": "am ältesten",
+  "examples": [
+   {
+    "de": "Er ist alt.",
+    "mm": "သူက အသက်ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "jung",
+  "german": "jung",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လူငယ်",
+   "ငယ်သော"
+  ],
+  "english": [
+   "young"
+  ],
+  "komparativ": "jünger",
+  "superlativ": "am jüngsten",
+  "examples": [
+   {
+    "de": "Sie ist noch jung.",
+    "mm": "သူမ အသက်ငယ်သေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "teuer",
+  "german": "teuer",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "စျေးကြီးသော"
+  ],
+  "english": [
+   "expensive"
+  ],
+  "komparativ": "teurer",
+  "superlativ": "am teuersten",
+  "examples": [
+   {
+    "de": "Das ist zu teuer.",
+    "mm": "ဒီဟာက အရမ်းစျေးကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "billig",
+  "german": "billig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "စျေးပေါသော",
+   "စျေးသက်သာသော"
+  ],
+  "english": [
+   "cheap",
+   "inexpensive"
+  ],
+  "komparativ": "billiger",
+  "superlativ": "am billigsten",
+  "examples": [
+   {
+    "de": "Das ist wirklich billig.",
+    "mm": "ဒါက တကယ်ကို စျေးပေါတာပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "gut",
+  "german": "gut",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ကောင်းသော"
+  ],
+  "english": [
+   "good"
+  ],
+  "komparativ": "besser",
+  "superlativ": "am besten",
+  "examples": [
+   {
+    "de": "Das ist gut.",
+    "mm": "ဒါ ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schön",
+  "german": "schön",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လှပသော",
+   "သာယာသော"
+  ],
+  "english": [
+   "beautiful",
+   "nice"
+  ],
+  "komparativ": "schöner",
+  "superlativ": "am schönsten",
+  "examples": [
+   {
+    "de": "Das Wetter ist schön.",
+    "mm": "ရာသီဥတု သာယာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "interessant",
+  "german": "interessant",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "စိတ်ဝင်စားဖွယ်ကောင်းသော"
+  ],
+  "english": [
+   "interesting"
+  ],
+  "komparativ": "interessanter",
+  "superlativ": "am interessantesten",
+  "examples": [
+   {
+    "de": "Das Buch ist sehr interessant.",
+    "mm": "စာအုပ်က သိပ်စိတ်ဝင်စားစရာကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wichtig",
+  "german": "wichtig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အရေးကြီးသော"
+  ],
+  "english": [
+   "important"
+  ],
+  "komparativ": "wichtiger",
+  "superlativ": "am wichtigsten",
+  "examples": [
+   {
+    "de": "Das ist sehr wichtig.",
+    "mm": "ဒါ သိပ်အရေးကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "einfach",
+  "german": "einfach",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လွယ်ကူသော",
+   "ရိုးရှင်းသော"
+  ],
+  "english": [
+   "simple",
+   "easy"
+  ],
+  "komparativ": "einfacher",
+  "superlativ": "am einfachsten",
+  "examples": [
+   {
+    "de": "Das ist einfach.",
+    "mm": "အဲ့ဒါက အလွယ်လေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "schwierig",
+  "german": "schwierig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ခက်ခဲသော"
+  ],
+  "english": [
+   "difficult",
+   "hard"
+  ],
+  "komparativ": "schwieriger",
+  "superlativ": "am schwierigsten",
+  "examples": [
+   {
+    "de": "Die Prüfung ist schwierig.",
+    "mm": "စာမေးပွဲက ခက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "glücklich",
+  "german": "glücklich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပျော်ရွှင်သော",
+   "ကံကောင်းသော"
+  ],
+  "english": [
+   "happy",
+   "lucky"
+  ],
+  "komparativ": "glücklicher",
+  "superlativ": "am glücklichsten",
+  "examples": [
+   {
+    "de": "Ich bin glücklich.",
+    "mm": "ကျွန်တော် ပျော်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "traurig",
+  "german": "traurig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဝမ်းနည်းသော"
+  ],
+  "english": [
+   "sad"
+  ],
+  "komparativ": "trauriger",
+  "superlativ": "am traurigsten",
+  "examples": [
+   {
+    "de": "Sie ist traurig.",
+    "mm": "သူမ ဝမ်းနည်းနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "geschieden",
+  "german": "geschieden",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကွာရှင်းပြီးသော"
+  ],
+  "english": [
+   "divorced"
+  ],
+  "examples": [
+   {
+    "de": "Er ist geschieden.",
+    "mm": "သူ ကွာရှင်းပြီးပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "fröhlich",
+  "german": "fröhlich",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရွှင်လန်းသော",
+   "ပျော်ပါးသော"
+  ],
+  "english": [
+   "cheerful",
+   "happy",
+   "merry"
+  ],
+  "komparativ": "fröhlicher",
+  "superlativ": "am fröhlichsten",
+  "examples": [
+   {
+    "de": "Das Kind ist fröhlich.",
+    "mm": "ကလေး ရွှင်လန်းနေတာပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "intelligent",
+  "german": "intelligent",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဉာဏ်ကောင်းသော",
+   "ပညာရှိသော"
+  ],
+  "english": [
+   "intelligent",
+   "smart"
+  ],
+  "komparativ": "intelligenter",
+  "superlativ": "am intelligentesten",
+  "examples": [
+   {
+    "de": "Sie ist sehr intelligent.",
+    "mm": "သူမက သိပ် ဉာဏ်ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fleißig",
+  "german": "fleißig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကြိုးစားသော",
+   "လုံလဝီရိယရှိသော",
+   "တက်ကြွသော"
+  ],
+  "english": [
+   "hardworking",
+   "diligent"
+  ],
+  "komparativ": "fleißiger",
+  "superlativ": "am fleißigsten",
+  "examples": [
+   {
+    "de": "Er ist sehr fleißig.",
+    "mm": "သူက အရမ်း ကြိုးစားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "faul",
+  "german": "faul",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပျင်းရိသော",
+   "ပုပ်သိုးသော"
+  ],
+  "english": [
+   "lazy"
+  ],
+  "komparativ": "fauler",
+  "superlativ": "am faulsten",
+  "examples": [
+   {
+    "de": "Sei nicht so faul!",
+    "mm": "ဒီလောက် မပျင်းပါနဲ့!"
+   },
+   {
+    "de": "Der Apfel ist faul.",
+    "mm": "ပန်းသီးက ပုပ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ehrlich",
+  "german": "ehrlich",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ဖြောင့်မတ်သော",
+   "မှန်ကန်သော",
+   "ရိုးသားသော",
+   "ပွင့်လင်းသော"
+  ],
+  "english": [
+   "honest",
+   "truthful"
+  ],
+  "komparativ": "ehrlicher",
+  "superlativ": "am ehrlichsten",
+  "examples": [
+   {
+    "de": "Sei ehrlich zu mir.",
+    "mm": "ကျွန်တော့်ကို ပွင့်ပွင့်လင်းလင်းပြောပါ။"
+   },
+   {
+    "de": "Er ist sehr ehrlich.",
+    "mm": "သူကအရမ်းကိုရိုးသားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mutig",
+  "german": "mutig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "သတ္တိရှိသော",
+   "ရဲရင့်သော"
+  ],
+  "english": [
+   "brave",
+   "courageous"
+  ],
+  "komparativ": "mutiger",
+  "superlativ": "am mutigsten",
+  "examples": [
+   {
+    "de": "Sie ist sehr mutig.",
+    "mm": "သူမ သိပ် သတ္တိရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nervös",
+  "german": "nervös",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကြောက်ရွံ့တုန်လှုပ်သော",
+   "စိတ်ပူသော"
+  ],
+  "english": [
+   "nervous",
+   "anxious"
+  ],
+  "komparativ": "nervöser",
+  "superlativ": "am nervösesten",
+  "examples": [
+   {
+    "de": "Ich bin nervös.",
+    "mm": "ကျွန်တော် တုန်လှုပ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "neugierig",
+  "german": "neugierig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "သိချင်တတ်သော",
+   "စပ်စုသော"
+  ],
+  "english": [
+   "curious",
+   "nosy"
+  ],
+  "komparativ": "neugieriger",
+  "superlativ": "am neugierigsten",
+  "examples": [
+   {
+    "de": "Kinder sind neugierig.",
+    "mm": "ကလေးတွေ စပ်စုတတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "langweilig",
+  "german": "langweilig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ငြီးငွေ့ဖွယ်ကောင်းသော",
+   "ပျင်းစရာကောင်းသော"
+  ],
+  "english": [
+   "boring",
+   "dull"
+  ],
+  "komparativ": "langweiliger",
+  "superlativ": "am langweiligsten",
+  "examples": [
+   {
+    "de": "Der Film ist langweilig.",
+    "mm": "ဇာတ်ကားက ပျင်းစရာကြီး!"
+   }
+  ]
+ },
+ {
+  "id": "pünktlich",
+  "german": "pünktlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အချိန်မှန်သော",
+   "တိတိကျကျ ရောက်သော"
+  ],
+  "english": [
+   "on time",
+   "punctual"
+  ],
+  "komparativ": "pünktlicher",
+  "superlativ": "am pünktlichsten",
+  "examples": [
+   {
+    "de": "Sei bitte pünktlich.",
+    "mm": "အချိန်မှန်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "sonnig",
+  "german": "sonnig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "နေသာသော",
+   "နေပူသော"
+  ],
+  "english": [
+   "sunny"
+  ],
+  "examples": [
+   {
+    "de": "Es ist sonnig heute.",
+    "mm": "ဒီနေ့ နေပူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bewölkt",
+  "german": "bewölkt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "တိမ်ထူထပ်သော",
+   "မိုးအုံ့သော"
+  ],
+  "english": [
+   "cloudy",
+   "overcast"
+  ],
+  "examples": [
+   {
+    "de": "Heute ist es bewölkt.",
+    "mm": "ဒီနေ့တိမ်ထူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "öffentlich",
+  "german": "öffentlich",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အများသုံးသော",
+   "အများပိုင်သော",
+   "အများပြည်သူနှင့်ဆိုင်သော"
+  ],
+  "english": [
+   "public"
+  ],
+  "examples": [
+   {
+    "de": "Der Park ist öffentlich.",
+    "mm": "ဒီပန်းခြံကအများပိုင်။"
+   }
+  ]
+ },
+ {
+  "id": "gemütlich",
+  "german": "gemütlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "သက်တောင့်သက်သာရှိသော",
+   "စိတ်ချမ်းမြေ့ဖွယ်ကောင်းသော",
+   "သာယာချမ်းမြေ့သော"
+  ],
+  "english": [
+   "cosy",
+   "comfortable",
+   "pleasant"
+  ],
+  "komparativ": "gemütlicher",
+  "superlativ": "am gemütlichsten",
+  "examples": [
+   {
+    "de": "Die Wohnung ist gemütlich.",
+    "mm": "တိုက်ခန်းက သက်တောင့်သက်သာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "höflich",
+  "german": "höflich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ယဉ်ကျေးပျူငှါသော",
+   "လေးစားသော"
+  ],
+  "english": [
+   "polite",
+   "Respectful"
+  ],
+  "komparativ": "höflicher",
+  "superlativ": "am höflichsten",
+  "examples": [
+   {
+    "de": "Er ist sehr höflich.",
+    "mm": "သူက သိပ် ယဉ်ကျေးတာ။"
+   }
+  ]
+ },
+ {
+  "id": "eifersüchtig",
+  "german": "eifersüchtig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မနာလိုသော",
+   "သဝန်တိုသော"
+  ],
+  "english": [
+   "jealous",
+   "envious"
+  ],
+  "komparativ": "eifersüchtiger",
+  "superlativ": "am eifersüchtigsten",
+  "examples": [
+   {
+    "de": "Er ist eifersüchtig auf seinen Bruder.",
+    "mm": "သူက သူ့အစ်ကိုအပေါ် မနာလိုဖြစ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "heiß",
+  "german": "heiß",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပူသော",
+   "ပူနွေးသော"
+  ],
+  "english": [
+   "hot"
+  ],
+  "komparativ": "heißer",
+  "superlativ": "am heißesten",
+  "examples": [
+   {
+    "de": "Das Wetter ist heiß.",
+    "mm": "ရာသီဥတုပူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kalt",
+  "german": "kalt",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အေးသော",
+   "ချမ်းသော"
+  ],
+  "english": [
+   "cold"
+  ],
+  "komparativ": "kälter",
+  "superlativ": "am kältesten",
+  "examples": [
+   {
+    "de": "Das Wasser ist kalt.",
+    "mm": "ရေ အေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "warm",
+  "german": "warm",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "နွေးသော",
+   "နွေးထွေးသော"
+  ],
+  "english": [
+   "warm"
+  ],
+  "komparativ": "wärmer",
+  "superlativ": "am wärmsten",
+  "examples": [
+   {
+    "de": "Das Essen ist noch warm.",
+    "mm": "ထမင်းက နွေးနေတုန်းပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "dick",
+  "german": "dick",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ထူသော",
+   "ဝသော"
+  ],
+  "english": [
+   "thick",
+   "fat"
+  ],
+  "komparativ": "dicker",
+  "superlativ": "am dicksten",
+  "examples": [
+   {
+    "de": "Das Buch ist dick.",
+    "mm": "ဒီစာအုပ်က ထူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dünn",
+  "german": "dünn",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပါးသော",
+   "ပိန်သော"
+  ],
+  "english": [
+   "thin",
+   "slim"
+  ],
+  "komparativ": "dünner",
+  "superlativ": "am dünnsten",
+  "examples": [
+   {
+    "de": "Die Wand ist dünn.",
+    "mm": "နံရံက ပါးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lang",
+  "german": "lang",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရှည်သော",
+   "ကြာသော"
+  ],
+  "english": [
+   "long",
+   "tall"
+  ],
+  "komparativ": "länger",
+  "superlativ": "am längsten",
+  "examples": [
+   {
+    "de": "Ihr Haar ist lang.",
+    "mm": "သူမ ဆံပင်က ရှည်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kurz",
+  "german": "kurz",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "တိုသော",
+   "နည်းသော",
+   "ခဏတာ"
+  ],
+  "english": [
+   "short",
+   "brief"
+  ],
+  "komparativ": "kürzer",
+  "superlativ": "am kürzesten",
+  "examples": [
+   {
+    "de": "Die Haare sind kurz.",
+    "mm": "ဆံပင်တိုတယ်။"
+   },
+   {
+    "de": "Ich habe nur kurz Zeit.",
+    "mm": "ကျွန်တော့်မှာ အချိန် ခဏပဲ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "breit",
+  "german": "breit",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကျယ်ဝန်းသော(အနံ၊ဗြက်)",
+   "ကျယ်ပြောသော"
+  ],
+  "english": [
+   "wide",
+   "broad"
+  ],
+  "komparativ": "breiter",
+  "superlativ": "am breitesten",
+  "examples": [
+   {
+    "de": "Die Straße ist sehr breit.",
+    "mm": "လမ်းက အရမ်းကျယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schmal",
+  "german": "schmal",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကျဉ်းသော",
+   "သေးသွယ်သော",
+   "သွယ်လျသော"
+  ],
+  "english": [
+   "narrow",
+   "slim"
+  ],
+  "komparativ": "schmaler",
+  "superlativ": "am schmalsten",
+  "examples": [
+   {
+    "de": "Der Weg ist sehr schmal.",
+    "mm": "လမ်းက အရမ်း ကျဉ်းတယ်။"
+   },
+   {
+    "de": "Sie hat ein schmales Gesicht.",
+    "mm": "သူမမှာ သွယ်လျတဲ့ မျက်နှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "rund",
+  "german": "rund",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဝိုင်းသော",
+   "လုံးသော"
+  ],
+  "english": [
+   "round",
+   "circular"
+  ],
+  "komparativ": "runder",
+  "superlativ": "am rundsten",
+  "examples": [
+   {
+    "de": "Der Tisch ist rund.",
+    "mm": "စားပွဲက ဝိုင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "eckig",
+  "german": "eckig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ထောင့်ရှိသော",
+   "လေးထောင့်ကျသော"
+  ],
+  "english": [
+   "angular",
+   "square"
+  ],
+  "komparativ": "eckiger",
+  "superlativ": "am eckigsten",
+  "examples": [
+   {
+    "de": "Die Box ist eckig.",
+    "mm": "သေတ္တာက လေးထောင့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sauber",
+  "german": "sauber",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "သန့်ရှင်းသော",
+   "သပ်ရပ်သော"
+  ],
+  "english": [
+   "clean",
+   "neat"
+  ],
+  "komparativ": "sauberer",
+  "superlativ": "am saubersten",
+  "examples": [
+   {
+    "de": "Das Zimmer ist sauber.",
+    "mm": "အခန်းက သပ်ရပ်သန့်ရှင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schmutzig",
+  "german": "schmutzig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ညစ်ပတ်သော",
+   "ပေရေသော",
+   "မရိုးသားသော"
+  ],
+  "english": [
+   "dirty",
+   "filthy"
+  ],
+  "komparativ": "schmutziger",
+  "superlativ": "am schmutzigsten",
+  "examples": [
+   {
+    "de": "Meine Schuhe sind schmutzig.",
+    "mm": "ကျွန်တော့်ဖိနပ်တွေ ညစ်ပတ်နေတယ်။"
+   },
+   {
+    "de": "Ein schmutziges Geschäft.",
+    "mm": "မရိုးသားမသန့်ရှင်းတဲ့ စီးပွါးရေး ရေးလုပ်ငန်း။"
+   }
+  ]
+ },
+ {
+  "id": "blau",
+  "german": "blau",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အပြာရောင်",
+   "မူးသော (ဗန်းစကား)"
+  ],
+  "english": [
+   "blue"
+  ],
+  "examples": [
+   {
+    "de": "Der Himmel ist blau.",
+    "mm": "မိုးကောင်းကင်က အပြာရောင်။"
+   },
+   {
+    "de": "Er war gestern total blau.",
+    "mm": "သူ မနေ့က တော်တော်လေး မူးနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gelb",
+  "german": "gelb",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အဝါရောင်"
+  ],
+  "english": [
+   "yellow"
+  ],
+  "examples": [
+   {
+    "de": "Die Banane ist gelb.",
+    "mm": "ငှက်ပျောသီးက အဝါရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "weiß",
+  "german": "weiß",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အဖြူရောင်"
+  ],
+  "english": [
+   "white"
+  ],
+  "examples": [
+   {
+    "de": "Der Schnee ist weiß.",
+    "mm": "နှင်းက အဖြူရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "orange",
+  "german": "orange",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လိမ္မော်ရောင်"
+  ],
+  "english": [
+   "orange"
+  ],
+  "examples": [
+   {
+    "de": "Die Orange ist orange.",
+    "mm": "လိမ္မော်သီးက လိမ္မော်ရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "lila",
+  "german": "lila",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ခရမ်းရောင်"
+  ],
+  "english": [
+   "purple",
+   "violet"
+  ],
+  "examples": [
+   {
+    "de": "Das T-Shirt ist lila.",
+    "mm": "တီရှပ်က ခရမ်းရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "rosa",
+  "german": "rosa",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပန်းရောင်"
+  ],
+  "english": [
+   "pink"
+  ],
+  "examples": [
+   {
+    "de": "Sie trägt ein rosa Kleid.",
+    "mm": "သူမ ပန်းရောင် ဝတ်စုံ ဝတ်ထားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "braun",
+  "german": "braun",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အညိုရောင်"
+  ],
+  "english": [
+   "brown"
+  ],
+  "examples": [
+   {
+    "de": "Der Hund ist braun.",
+    "mm": "ခွေးက အညိုရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "grau",
+  "german": "grau",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "မီးခိုးရောင်"
+  ],
+  "english": [
+   "grey",
+   "gray"
+  ],
+  "examples": [
+   {
+    "de": "Der Himmel ist heute grau.",
+    "mm": "ဒီနေ့ မိုးကောင်းကင်ကြီးက မီးခိုးရောင်။"
+   }
+  ]
+ },
+ {
+  "id": "froh",
+  "german": "froh",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ဝမ်းသာသော",
+   "ပျော်ရွှင်သော"
+  ],
+  "english": [
+   "glad",
+   "happy"
+  ],
+  "komparativ": "froher",
+  "superlativ": "am frohsten",
+  "examples": [
+   {
+    "de": "Ich bin froh, dich zu sehen.",
+    "mm": "မင်းနဲ့ တွေ့ရတဲ့အတွက် ဝမ်းသာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wütend",
+  "german": "wütend",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဒေါသထွက်သော",
+   "စိတ်ဆိုးသော"
+  ],
+  "english": [
+   "angry",
+   "furious"
+  ],
+  "komparativ": "wütender",
+  "superlativ": "am wütendsten",
+  "examples": [
+   {
+    "de": "Er ist sehr wütend.",
+    "mm": "သူ အရမ်း ဒေါသထွက်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ängstlich",
+  "german": "ängstlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကြောက်ရွံ့သော",
+   "စိုးရိမ်သော"
+  ],
+  "english": [
+   "anxious",
+   "fearful"
+  ],
+  "komparativ": "ängstlicher",
+  "superlativ": "am ängstlichsten",
+  "examples": [
+   {
+    "de": "Das Kind schaute ängstlich zur Tür.",
+    "mm": "ကလေးက တံခါးဆီကို ကြောက်ကြောက်လန့်လန့် ကြည့်လိုက်တယ်။"
+   },
+   {
+    "de": "Sei nicht so ängstlich!",
+    "mm": "အဲလောက်ကြီး မကြောက်ပါနဲ့ (စိုးရိမ်မနေပါနဲ့)။"
+   }
+  ]
+ },
+ {
+  "id": "ruhig",
+  "german": "ruhig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "တည်ငြိမ်သော",
+   "ငြိမ်သက်သော"
+  ],
+  "english": [
+   "calm",
+   "quiet"
+  ],
+  "komparativ": "ruhiger",
+  "superlativ": "am ruhigsten",
+  "examples": [
+   {
+    "de": "Es ist sehr ruhig hier im Wald.",
+    "mm": "ဒီတောထဲမှာ အရမ်း တိတ်ဆိတ်တယ်။"
+   },
+   {
+    "de": "Bleib bitte ruhig.",
+    "mm": "ကျေးဇူးပြုပြီး  တိတ်တိတ်ဆိတ်ဆိတ် တည်တည်ငြိမ်ငြိမ်လေး နေပေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "aufgeregt",
+  "german": "aufgeregt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "စိတ်လှုပ်ရှားသော",
+   "ဂဏာမငြိမ်ဖြစ်သော"
+  ],
+  "english": [
+   "excited",
+   "agitated"
+  ],
+  "komparativ": "aufgeregter",
+  "superlativ": "am aufgeregtsten",
+  "examples": [
+   {
+    "de": "Die Kinder sind aufgeregt.",
+    "mm": "ကလေးတွေက စိတ်လှုပ်ရှားနေကြတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stolz",
+  "german": "stolz",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မာနကြီးသော",
+   "ဂုဏ်ယူသော"
+  ],
+  "english": [
+   "proud"
+  ],
+  "komparativ": "stolzer",
+  "superlativ": "am stolzesten",
+  "examples": [
+   {
+    "de": "Ich bin stolz auf dich.",
+    "mm": "ငါမင်းကြောင့်ဂုဏ်ယူတယ်။"
+   },
+   {
+    "de": "Er ist zu stolz.",
+    "mm": "သူကအရမ်းမာနကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schüchtern",
+  "german": "schüchtern",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ရှက်တတ်သော",
+   "ကြောက်တတ်သော"
+  ],
+  "english": [
+   "shy",
+   "timid"
+  ],
+  "komparativ": "schüchterner",
+  "superlativ": "am schüchternsten",
+  "examples": [
+   {
+    "de": "Er ist sehr schüchtern.",
+    "mm": "သူက အရမ်းရှက်တတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "selbstbewusst",
+  "german": "selbstbewusst",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မိမိကိုယ်ကိုယုံကြည်မှုရှိသော",
+   "ကိုယ့်ကိုကိုယ်သိသော"
+  ],
+  "english": [
+   "confident",
+   "self-assured"
+  ],
+  "komparativ": "selbstbewusster",
+  "superlativ": "am selbstbewusstesten",
+  "examples": [
+   {
+    "de": "Sie ist sehr selbstbewusst.",
+    "mm": "သူမက မိမိကိုယ်ကို ယုံကြည်မှု အရမ်းရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lustig",
+  "german": "lustig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရယ်စရာကောင်းသော",
+   "ပျော်ပျော်နေတတ်သော"
+  ],
+  "english": [
+   "funny",
+   "amusing"
+  ],
+  "komparativ": "lustiger",
+  "superlativ": "am lustigsten",
+  "examples": [
+   {
+    "de": "Der Film war sehr lustig.",
+    "mm": "ရုပ်ရှင်က အရမ်း ရယ်ရတယ်။"
+   },
+   {
+    "de": "Eine lustige Person.",
+    "mm": "ပျော်ပျော်နေတတ်တဲ့သူ တစ်ယောက်။"
+   }
+  ]
+ },
+ {
+  "id": "ernst",
+  "german": "ernst",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "တည်ကြည်သော",
+   "အေးစက်သော",
+   "အလေးအနက်ထားသော"
+  ],
+  "english": [
+   "serious",
+   "earnest"
+  ],
+  "komparativ": "ernster",
+  "superlativ": "am ernstesten",
+  "examples": [
+   {
+    "de": "Mein Chef ist ein sehr ernster Mann.",
+    "mm": "ကျွန်တော့်အလုပ်ရှင်က အရမ်း တည်ကြည်တဲ့ လူတစ်ယောက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "neidisch",
+  "german": "neidisch",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မနာလိုသော",
+   "ငြူစူသော"
+  ],
+  "english": [
+   "envious",
+   "jealous"
+  ],
+  "komparativ": "neidischer",
+  "superlativ": "am neidischsten",
+  "examples": [
+   {
+    "de": "Sei nicht neidisch!",
+    "mm": "မနာလို မဖြစ်ပါနဲ့!"
+   }
+  ]
+ },
+ {
+  "id": "neu",
+  "german": "neu",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အသစ်သော",
+   "မကြာသေးမီကဖြစ်သော"
+  ],
+  "english": [
+   "new",
+   "recent"
+  ],
+  "komparativ": "neuer",
+  "superlativ": "am neuesten",
+  "examples": [
+   {
+    "de": "Ist das Auto neu?",
+    "mm": "ဒီကားက အသစ်လား?"
+   }
+  ]
+ },
+ {
+  "id": "alt-sache",
+  "german": "alt",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ဟောင်းသော",
+   "အဟောင်း"
+  ],
+  "english": [
+   "old (things)"
+  ],
+  "komparativ": "älter",
+  "superlativ": "am ältesten",
+  "examples": [
+   {
+    "de": "Das Auto ist alt.",
+    "mm": "ကားက အဟောင်းပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "modern",
+  "german": "modern",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ခေတ်မီသော",
+   "သစ်လွင်သော"
+  ],
+  "english": [
+   "modern",
+   "contemporary"
+  ],
+  "komparativ": "moderner",
+  "superlativ": "am modernsten",
+  "examples": [
+   {
+    "de": "Das Haus ist sehr modern.",
+    "mm": "အိမ်က သိပ် ခေတ်မီတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "traditionell",
+  "german": "traditionell",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ရိုးရာဓလေ့အရဖြစ်သော",
+   "ရှေးရိုးဆန်သော"
+  ],
+  "english": [
+   "traditional"
+  ],
+  "komparativ": "traditioneller",
+  "superlativ": "am traditionellsten",
+  "examples": [
+   {
+    "de": "Das ist ein traditionelles Essen.",
+    "mm": "ဒါက ရိုးရာစားသောက်ဖွယ်ရာ တစ်ခုပါ။"
+   },
+   {
+    "de": "Er hat eine traditionelle Weltanschauung.",
+    "mm": "သူ့မှာ ရှေးရိုးဆန်တဲ့ ကမ္ဘာ့အမြင် (အတွေးအခေါ်) ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kostenlos",
+  "german": "kostenlos",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အခမဲ့",
+   "အလကား"
+  ],
+  "english": [
+   "free",
+   "free of charge"
+  ],
+  "examples": [
+   {
+    "de": "Das WLAN ist kostenlos.",
+    "mm": "ဝိုင်ဖိုင်က အခမဲ့ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "wertvoll",
+  "german": "wertvoll",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "တန်ဖိုးရှိသော",
+   "အဖိုးတန်သော"
+  ],
+  "english": [
+   "valuable",
+   "precious"
+  ],
+  "komparativ": "wertvoller",
+  "superlativ": "am wertvollsten",
+  "examples": [
+   {
+    "de": "Das ist ein wertvolles Geschenk.",
+    "mm": "ဒါက တန်ဖိုးရှိတဲ့ လက်ဆောင်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "wertlos",
+  "german": "wertlos",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "တန်ဖိုးမဲ့သော",
+   "အသုံးမကျသော"
+  ],
+  "english": [
+   "worthless",
+   "useless"
+  ],
+  "komparativ": "wertloser",
+  "superlativ": "am wertlosesten",
+  "examples": [
+   {
+    "de": "Das alte Geld ist heute wertlos.",
+    "mm": "အဲဒီငွေဟောင်းတွေက ဒီနေ့မှာတော့ တန်ဖိုးမရှိတော့ဘူး။"
+   },
+   {
+    "de": "Deine Hilfe ist für mich wertlos.",
+    "mm": "မင်းရဲ့အကူအညီက ငါ့အတွက် အသုံးမဝင်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "nützlich",
+  "german": "nützlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အသုံးဝင်သော",
+   "အကျိုးရှိသော"
+  ],
+  "english": [
+   "useful",
+   "helpful"
+  ],
+  "komparativ": "nützlicher",
+  "superlativ": "am nützlichsten",
+  "examples": [
+   {
+    "de": "Das Wörterbuch ist nützlich.",
+    "mm": "ဒီအဘိဓာန်က အသုံးဝင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nutzlos",
+  "german": "nutzlos",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အသုံးမဝင်သော",
+   "အကျိုးမရှိသော"
+  ],
+  "english": [
+   "useless"
+  ],
+  "komparativ": "nutzloser",
+  "superlativ": "am nutzlosesten",
+  "examples": [
+   {
+    "de": "Ohne Batterien ist die Taschenlampe nutzlos.",
+    "mm": "ဘက်ထရီမပါရင် ဒီဓာတ်မီးက အသုံးမဝင်ဘူး။"
+   },
+   {
+    "de": "Es ist nutzlos, jetzt noch zu warten.",
+    "mm": "အခုထိ ဆက်စောင့်နေတာဟာ အကျိုးမရှိပါဘူး (အပိုပါပဲ)။"
+   }
+  ]
+ },
+ {
+  "id": "riesig",
+  "german": "riesig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကြီးမားသော",
+   "အလွန်ကြီးမားသော"
+  ],
+  "english": [
+   "huge",
+   "gigantic"
+  ],
+  "komparativ": "riesiger",
+  "superlativ": "am riesigsten",
+  "examples": [
+   {
+    "de": "Der Elefant ist im Vergleich zum Hund riesig.",
+    "mm": "ဆင်က ခွေးနဲ့နှိုင်းယှဉ်ရင် အလွန်ကြီးမားပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "winzig",
+  "german": "winzig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "သေးငယ်သော",
+   "အလွန်ငယ်သော"
+  ],
+  "english": [
+   "tiny",
+   "minuscule"
+  ],
+  "komparativ": "winziger",
+  "superlativ": "am winzigsten",
+  "examples": [
+   {
+    "de": "Die Ameise ist ein winziges Insekt.",
+    "mm": "ပုရွက်ဆိတ်ဟာ အလွန်သေးငယ်တဲ့ အင်းဆက်ပိုးမွှားလေး ဖြစ်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stark",
+  "german": "stark",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ခိုင်မာသော",
+   "အားကောင်းသော"
+  ],
+  "english": [
+   "strong",
+   "powerful"
+  ],
+  "komparativ": "stärker",
+  "superlativ": "am stärksten",
+  "examples": [
+   {
+    "de": "Er ist ein sehr starker Mann und kann schwere Kisten tragen.",
+    "mm": "သူက အရမ်းသန်မာတဲ့သူဖြစ်ပြီး လေးလံတဲ့ သေတ္တာတွေကို သယ်နိုင်ပါတယ်။"
+   },
+   {
+    "de": "Ich habe heute starke Kopfschmerzen.",
+    "mm": "ဒီနေ့ ကျွန်တော် ခေါင်းအရမ်းကို ကိုက်နေပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schwach",
+  "german": "schwach",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အားနည်းသော",
+   "မခိုင်ခံ့သော"
+  ],
+  "english": [
+   "weak"
+  ],
+  "komparativ": "schwächer",
+  "superlativ": "am schwächsten",
+  "examples": [
+   {
+    "de": "Nach der Krankheit fühlte er sich noch sehr schwach.",
+    "mm": "ဖျားပြီးတဲ့နောက် သူက တော်တော်လေး အားနည်းနေသေးတယ်။"
+   },
+   {
+    "de": "Das Licht der Taschenlampe wird langsam schwach.",
+    "mm": "ဓာတ်မီးရဲ့ အလင်းရောင်က တဖြည်းဖြည်း အားနည်းလာပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "voll",
+  "german": "voll",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပြည့်သော",
+   "အပြည့်ဖြစ်သော"
+  ],
+  "english": [
+   "full"
+  ],
+  "komparativ": "voller",
+  "superlativ": "am vollsten",
+  "examples": [
+   {
+    "de": "Das Glas ist voll.",
+    "mm": "ဖန်ခွက်က ပြည့်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "leer",
+  "german": "leer",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ဗလာဖြစ်သော",
+   "အလွတ်"
+  ],
+  "english": [
+   "empty"
+  ],
+  "komparativ": "leerer",
+  "superlativ": "am leersten",
+  "examples": [
+   {
+    "de": "Die Flasche ist leer.",
+    "mm": "ပုလင်းက အလွတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "laut",
+  "german": "laut",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ကျယ်လောင်သော",
+   "ဆူညံသော"
+  ],
+  "english": [
+   "loud",
+   "noisy"
+  ],
+  "komparativ": "lauter",
+  "superlativ": "am lautesten",
+  "examples": [
+   {
+    "de": "Die Musik ist zu laut.",
+    "mm": "သီချင်းက သိပ်ကျယ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "leise",
+  "german": "leise",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "တိတ်ဆိတ်သော",
+   "ငြိမ်သက်သော"
+  ],
+  "english": [
+   "quiet",
+   "soft"
+  ],
+  "komparativ": "leiser",
+  "superlativ": "am leisesten",
+  "examples": [
+   {
+    "de": "Bitte sei leise, das Baby schläft.",
+    "mm": "ကျေးဇူးပြုပြီး တိုးတိတ်ပေးပါ၊ ကလေးအိပ်နေတယ်။"
+   },
+   {
+    "de": "Sie hat eine sehr leise Stimme.",
+    "mm": "သူမမှာ အရမ်းတိုးတဲ့ အသံလေးရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kompliziert",
+  "german": "kompliziert",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ရှုပ်ထွေးသော",
+   "ခက်ခဲသော"
+  ],
+  "english": [
+   "complicated",
+   "complex"
+  ],
+  "komparativ": "komplizierter",
+  "superlativ": "am kompliziertesten",
+  "examples": [
+   {
+    "de": "Die Bedienungsanleitung für die Maschine ist sehr kompliziert.",
+    "mm": "စက်ရဲ့ အသုံးပြုပုံလမ်းညွှန်က အရမ်းကို ရှုပ်ထွေးပါတယ်။"
+   },
+   {
+    "de": "Es ist eine komplizierte Situation ohne einfache Lösung.",
+    "mm": "ဒါက လွယ်ကူတဲ့ အဖြေမရှိတဲ့ ရှုပ်ထွေးတဲ့ အခြေအနေတစ်ခုပါ။"
+   }
+  ]
+ },
+ {
+  "id": "unklar",
+  "german": "unklar",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မရှင်းမလင်းသော",
+   "မသဲကွဲသော"
+  ],
+  "english": [
+   "unclear",
+   "vague"
+  ],
+  "komparativ": "unklarer",
+  "superlativ": "am unklarsten",
+  "examples": [
+   {
+    "de": "Die Anweisung ist unklar.",
+    "mm": "ညွှန်ကြားချက်က မရှင်းဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "klar",
+  "german": "klar",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရှင်းလင်းသော",
+   "ထင်ရှားသော"
+  ],
+  "english": [
+   "clear",
+   "obvious"
+  ],
+  "komparativ": "klarer",
+  "superlativ": "am klarsten",
+  "examples": [
+   {
+    "de": "Das ist klar!",
+    "mm": "ဒါက ရှင်းပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "möglich",
+  "german": "möglich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဖြစ်နိုင်သော",
+   "တတ်နိုင်သော"
+  ],
+  "english": [
+   "possible"
+  ],
+  "komparativ": "möglicher",
+  "superlativ": "am möglichsten",
+  "examples": [
+   {
+    "de": "Ist das möglich?",
+    "mm": "ဒါ ဖြစ်နိုင်မလား?"
+   }
+  ]
+ },
+ {
+  "id": "unmöglich",
+  "german": "unmöglich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "မဖြစ်နိုင်သော"
+  ],
+  "english": [
+   "impossible"
+  ],
+  "komparativ": "unmöglicher",
+  "superlativ": "am unmöglichsten",
+  "examples": [
+   {
+    "de": "Das ist unmöglich.",
+    "mm": "ဒါ မဖြစ်နိုင်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "notwendig",
+  "german": "notwendig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မဖြစ်မနေလိုအပ်သော",
+   "အခြေခံ လိုအပ်သော"
+  ],
+  "english": [
+   "necessary",
+   "essential"
+  ],
+  "komparativ": "notwendiger",
+  "superlativ": "am notwendigsten",
+  "examples": [
+   {
+    "de": "Das ist notwendig.",
+    "mm": "ဒါကို မဖြစ်မနေ လိုအပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "beliebt",
+  "german": "beliebt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "လူကြိုက်များသော",
+   "ရေပန်းစားသော"
+  ],
+  "english": [
+   "popular",
+   "well-liked"
+  ],
+  "komparativ": "beliebter",
+  "superlativ": "am beliebtesten",
+  "examples": [
+   {
+    "de": "Fußball ist ein sehr beliebter Sport in Deutschland.",
+    "mm": "ဘောလုံးဟာ ဂျာမနီမှာ အရမ်းကို လူကြိုက်များတဲ့ အားကစားတစ်ခု ဖြစ်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unbeliebt",
+  "german": "unbeliebt",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "လူမကြိုက်သော",
+   "ရေပန်း မစား သော"
+  ],
+  "english": [
+   "unpopular",
+   "disliked"
+  ],
+  "komparativ": "unbeliebter",
+  "superlativ": "am unbeliebtesten",
+  "examples": [
+   {
+    "de": "Diese Entscheidung der Regierung ist bei den Bürgern sehr unbeliebt.",
+    "mm": "အစိုးရရဲ့ ဒီဆုံးဖြတ်ချက်က နိုင်ငံသားတွေကြားမှာ အရမ်းကို လူကြိုက်မများပါဘူး။"
+   },
+   {
+    "de": "Hausaufgaben sind bei den meisten Schülern unbeliebt.",
+    "mm": "အိမ်စာတွေက ကျောင်းသားအများစုကြားမှာ ရေပန်းမစားတဲ့ (မနှစ်သက်တဲ့) အရာတွေပါ။"
+   }
+  ]
+ },
+ {
+  "id": "großzügig",
+  "german": "großzügig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ရက်ရောသော",
+   "သဘောထားကြီးသော"
+  ],
+  "english": [
+   "generous"
+  ],
+  "komparativ": "großzügiger",
+  "superlativ": "am großzügigsten",
+  "examples": [
+   {
+    "de": "Sie ist sehr großzügig.",
+    "mm": "သူမက သိပ် ရက်ရောတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "geizig",
+  "german": "geizig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ကပ်စေးနှဲသော",
+   "တွန့်တိုသော"
+  ],
+  "english": [
+   "stingy",
+   "miserly"
+  ],
+  "komparativ": "geiziger",
+  "superlativ": "am geizigsten",
+  "examples": [
+   {
+    "de": "Obwohl er reich ist, ist er sehr geizig und gibt niemals Trinkgeld.",
+    "mm": "သူက ချမ်းသာပေမဲ့ အရမ်းကပ်စေးနှဲပြီး ဘယ်တော့မှ မုန့်ဖိုး (Tip) မပေးဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "hilfsbereit",
+  "german": "hilfsbereit",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကူညီဆောင်ရွက်တတ်သော",
+   "ဖေးမကူညီတတ်သော"
+  ],
+  "english": [
+   "helpful",
+   "cooperative"
+  ],
+  "komparativ": "hilfsbereiter",
+  "superlativ": "am hilfsbereitsten",
+  "examples": [
+   {
+    "de": "Mein Nachbar ist sehr hilfsbereit und trägt mir oft die Einkäufe.",
+    "mm": "ကျွန်တော့်အိမ်နီးချင်းက အရမ်းကူညီတတ်ပြီး ကျွန်တော့်ရဲ့ ဈေးဝယ်အိတ်တွေကို မကြာခဏ သယ်ပေးလေ့ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "arrogant",
+  "german": "arrogant",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မာနကြီးသော",
+   "ထောင်လွှားသော"
+  ],
+  "english": [
+   "arrogant"
+  ],
+  "komparativ": "arroganter",
+  "superlativ": "am arrogantesten",
+  "examples": [
+   {
+    "de": "Er ist so arrogant, dass er nie die Meinung anderer akzeptiert.",
+    "mm": "သူက ဘယ်တော့မှ သူတစ်ပါးရဲ့ အမြင်ကို လက်မခံတဲ့အထိ အရမ်းမာနကြီးပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bescheiden",
+  "german": "bescheiden",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မာနမကြီးသော",
+   "နှိမ့်ချတတ်သော"
+  ],
+  "english": [
+   "modest",
+   "humble"
+  ],
+  "komparativ": "bescheidener",
+  "superlativ": "am bescheidensten",
+  "examples": [
+   {
+    "de": "Sie ist trotz ihres Erfolgs bescheiden.",
+    "mm": "သူမက အောင်မြင်နေပေမဲ့ မာနမကြီးတတ်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "kaputt",
+  "german": "kaputt",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပျက်စီးနေသော",
+   "ကျိုးပဲ့နေသော"
+  ],
+  "english": [
+   "broken",
+   "out of order"
+  ],
+  "examples": [
+   {
+    "de": "Mein Handy ist kaputt.",
+    "mm": "ကျွန်တော့် ဖုန်း ပျက်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fertig",
+  "german": "fertig",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ပြီးသော",
+   "အဆင်သင့်ဖြစ်သော"
+  ],
+  "english": [
+   "ready",
+   "done",
+   "finished"
+  ],
+  "examples": [
+   {
+    "de": "Ich bin mit meinen Hausaufgaben endlich fertig.",
+    "mm": "ကျွန်တော် အိမ်စာတွေ နောက်ဆုံးတော့ ပြီးသွားပြီ။"
+   },
+   {
+    "de": "Bist du fertig? Wir müssen jetzt losgehen.",
+    "mm": "မင်း အဆင်သင့်ဖြစ်ပြီလား? ငါတို့ အခု သွားရတော့မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bereit",
+  "german": "bereit",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အဆင်သင့်ဖြစ်သော",
+   "အသင့်ပြင်ဆင်ပြီးသော"
+  ],
+  "english": [
+   "ready",
+   "Prepared"
+  ],
+  "komparativ": "bereiter",
+  "superlativ": "am bereitesten",
+  "examples": [
+   {
+    "de": "Bist du bereit?",
+    "mm": "မင်း အဆင်သင့်ဖြစ်ပြီလား?"
+   }
+  ]
+ },
+ {
+  "id": "nass",
+  "german": "nass",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ရွှဲနေသော",
+   "စိုနေသော"
+  ],
+  "english": [
+   "wet"
+  ],
+  "komparativ": "nasser",
+  "superlativ": "am nassesten",
+  "examples": [
+   {
+    "de": "Meine Haare sind nass.",
+    "mm": "ကျွန်တော့် ဆံပင်တွေ စိုရွှဲနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "trocken",
+  "german": "trocken",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ခြောက်သွေ့သော"
+  ],
+  "english": [
+   "dry"
+  ],
+  "komparativ": "trockener",
+  "superlativ": "am trockensten",
+  "examples": [
+   {
+    "de": "Die Wäsche ist nach einer Stunde in der Sonne schon trocken.",
+    "mm": "အဝတ်တွေက နေပူထဲမှာ တစ်နာရီကြာပြီးနောက် ခြောက်သွားပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "frisch",
+  "german": "frisch",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "လတ်ဆတ်သော",
+   "အေးမြသော"
+  ],
+  "english": [
+   "fresh",
+   "cool"
+  ],
+  "komparativ": "frischer",
+  "superlativ": "am frischesten",
+  "examples": [
+   {
+    "de": "Das Brot ist frisch.",
+    "mm": "ပေါင်မုန့်က လတ်ဆတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sicher",
+  "german": "sicher",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "လုံခြုံသော",
+   "ဘေးကင်းသော",
+   "သေချာသော"
+  ],
+  "english": [
+   "safe",
+   "certain",
+   "sure"
+  ],
+  "komparativ": "sicherer",
+  "superlativ": "am sichersten",
+  "examples": [
+   {
+    "de": "Bist du dir sicher, dass der Schlüssel hier liegt?",
+    "mm": "သော့က ဒီမှာရှိတယ်ဆိုတာ မင်းသေချာရဲ့လား။"
+   },
+   {
+    "de": "In diesem Viertel kann man nachts sicher spazieren gehen.",
+    "mm": "ဒီရပ်ကွက်ထဲမှာ ညဘက် လမ်းလျှောက်တာ ဘေးကင်းပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gefährlich",
+  "german": "gefährlich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အန္တရာယ်ရှိသော",
+   "ဘေးမကင်းသော"
+  ],
+  "english": [
+   "dangerous"
+  ],
+  "komparativ": "gefährlicher",
+  "superlativ": "am gefährlichsten",
+  "examples": [
+   {
+    "de": "Vorsicht! Dieser Hund sieht gefährlich aus.",
+    "mm": "သတိထား! ဒီခွေးက ကြည့်ရတာ အန္တရာယ်ရှိပုံရတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "windig",
+  "german": "windig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "လေပြင်းတိုက်သော",
+   "လေပြင်းထန်သော"
+  ],
+  "english": [
+   "windy"
+  ],
+  "komparativ": "windiger",
+  "superlativ": "am windigsten",
+  "examples": [
+   {
+    "de": "Heute ist es sehr windig.",
+    "mm": "ဒီနေ့ လေသိပ်ပြင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "regnerisch",
+  "german": "regnerisch",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "မိုးရွာသော"
+  ],
+  "english": [
+   "rainy"
+  ],
+  "komparativ": "regnerischer",
+  "superlativ": "am regnerischsten",
+  "examples": [
+   {
+    "de": "Es ist heute regnerisch.",
+    "mm": "ဒီနေ့ မိုးရွာနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "neblig",
+  "german": "neblig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မြူဆိုင်းသော",
+   "နှင်းမြူဖုံးနေသော"
+  ],
+  "english": [
+   "foggy",
+   "misty"
+  ],
+  "komparativ": "nebliger",
+  "superlativ": "am nebligsten",
+  "examples": [
+   {
+    "de": "Vorsicht beim Autofahren, es ist heute Morgen sehr neblig.",
+    "mm": "ဒီမနက်မှာ မြူတွေအရမ်းဆိုင်းနေလို့ ကားမောင်းတဲ့အခါ သတိထားပါ။"
+   },
+   {
+    "de": "Vom Berg aus sah man nur eine neblige Landschaft.",
+    "mm": "တောင်ပေါ်ကနေကြည့်ရင် မြူတွေဖုံးနေတဲ့ ရှုခင်းကိုပဲ မြင်ရတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "feucht",
+  "german": "feucht",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   " စိုစွတ်သော",
+   "ထိုင်းမှိုင်းသော"
+  ],
+  "english": [
+   "damp",
+   "humid"
+  ],
+  "komparativ": "feuchter",
+  "superlativ": "am feuchtesten",
+  "examples": [
+   {
+    "de": "Das Klima ist feucht.",
+    "mm": "ရာသီဥတု ထိုင်းမှိုင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "klug",
+  "german": "klug",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဉာဏ်ကောင်းသော",
+   "ထက်မြက်သော"
+  ],
+  "english": [
+   "clever",
+   "smart"
+  ],
+  "komparativ": "klüger",
+  "superlativ": "am klügsten",
+  "examples": [
+   {
+    "de": "Sie ist eine sehr kluge Frau und findet für jedes Problem eine Lösung.",
+    "mm": "သူမဟာ အရမ်းထက်မြက်တဲ့ အမျိုးသမီးတစ်ယောက်ဖြစ်ပြီး ပြဿနာတိုင်းအတွက် အဖြေရှာနိုင်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dumm",
+  "german": "dumm",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "မိုက်မဲသော",
+   "ဉာဏ်မထက်သော"
+  ],
+  "english": [
+   "stupid",
+   "dumb"
+  ],
+  "komparativ": "dümmer",
+  "superlativ": "am dümmsten",
+  "examples": [
+   {
+    "de": "Das war dumm von mir.",
+    "mm": "ဒါ ကျွန်တော် မိုက်မဲတာ။"
+   }
+  ]
+ },
+ {
+  "id": "kreativ",
+  "german": "kreativ",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဖန်တီးနိုင်သော",
+   "စိတ်ကူးကြွယ်ဝသော"
+  ],
+  "english": [
+   "creative"
+  ],
+  "komparativ": "kreativer",
+  "superlativ": "am kreativsten",
+  "examples": [
+   {
+    "de": "Sie ist sehr kreativ.",
+    "mm": "သူမက ဖန်တီးနိုင်မှု အရမ်းရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "talentiert",
+  "german": "talentiert",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ပါရမီရှိသော",
+   "ကျွမ်းကျင်သော"
+  ],
+  "english": [
+   "talented"
+  ],
+  "komparativ": "talentierter",
+  "superlativ": "am talentiertesten",
+  "examples": [
+   {
+    "de": "Er ist sehr talentiert.",
+    "mm": "သူက ပါရမီအရမ်းရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erfahren",
+  "german": "erfahren",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အတွေ့အကြုံရှိသော",
+   "ကျွမ်းကျင်သော"
+  ],
+  "english": [
+   "experienced",
+   "skilled"
+  ],
+  "komparativ": "erfahrener",
+  "superlativ": "am erfahrensten",
+  "examples": [
+   {
+    "de": "Sie ist eine erfahrene Ärztin.",
+    "mm": "သူမက အတွေ့အကြုံရှိတဲ့ ဆရာဝန်တစ်ယောက်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "lecker",
+  "german": "lecker",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "အရသာရှိသော",
+   "အနံ့အရသာနှင့်ပြည့်စုံသော"
+  ],
+  "english": [
+   "delicious",
+   "tasty"
+  ],
+  "komparativ": "leckerer",
+  "superlativ": "am leckersten",
+  "examples": [
+   {
+    "de": "Vielen Dank! Der Kuchen war wirklich lecker.",
+    "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! မုန့်က တကယ်ကို အရသာရှိပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "süß",
+  "german": "süß",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "ချိုသော",
+   "ချစ်စရာကောင်းသော"
+  ],
+  "english": [
+   "sweet",
+   "cute"
+  ],
+  "komparativ": "süßer",
+  "superlativ": "am süßesten",
+  "examples": [
+   {
+    "de": "Der Kuchen ist sehr süß.",
+    "mm": "ကိတ်မုန့်က သိပ်ချိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sauer",
+  "german": "sauer",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ချဉ်သော",
+   "စိတ်ဆိုးဒေါသထွက်သော"
+  ],
+  "english": [
+   "sour",
+   "angry (informal)"
+  ],
+  "komparativ": "saurer",
+  "superlativ": "am sauersten",
+  "examples": [
+   {
+    "de": "Die Zitrone ist viel zu sauer, um sie so zu essen.",
+    "mm": "ဒီသံပရာသီးက ဒီတိုင်းစားဖို့အတွက် အရမ်းချဉ်လွန်းတယ်။"
+   },
+   {
+    "de": "Bist du sauer auf mich, weil ich zu spät gekommen bin?",
+    "mm": "ငါနောက်ကျသွားလို့ မင်းငါ့ကို စိတ်ဆိုးနေတာလား။"
+   }
+  ]
+ },
+ {
+  "id": "bitter",
+  "german": "bitter",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ခါးသော",
+   "ခါးသီးသော"
+  ],
+  "english": [
+   "bitter"
+  ],
+  "komparativ": "bitterer",
+  "superlativ": "am bittersten",
+  "examples": [
+   {
+    "de": "Der Kaffee ist bitter.",
+    "mm": "ကော်ဖီက ခါးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "salzig",
+  "german": "salzig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ငန်သော"
+  ],
+  "english": [
+   "salty"
+  ],
+  "komparativ": "salziger",
+  "superlativ": "am salzigsten",
+  "examples": [
+   {
+    "de": "Das Essen ist zu salzig.",
+    "mm": "အစားသောက်က အရမ်းငန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "scharf",
+  "german": "scharf",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "စပ်သော",
+   "ထက်သော"
+  ],
+  "english": [
+   "spicy",
+   "sharp"
+  ],
+  "komparativ": "schärfer",
+  "superlativ": "am schärfsten",
+  "examples": [
+   {
+    "de": "Ich liebe thailändisches Essen, aber es ist oft sehr scharf.",
+    "mm": "ကျွန်တော် ထိုင်းစာကို ကြိုက်တယ်၊ ဒါပေမဲ့ ထိုင်းစာက တစ်ခါတလေအရမ်းစပ်တယ်။"
+   },
+   {
+    "de": "Vorsicht, das Messer ist sehr scharf, schneide dich nicht!",
+    "mm": "သတိထား၊ အဲဒီဓားက အရမ်းထက်တယ်၊ လက်မပြတ်စေနဲ့ဦး။"
+   }
+  ]
+ },
+ {
+  "id": "früh",
+  "german": "früh",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "စောသော"
+  ],
+  "english": [
+   "early"
+  ],
+  "komparativ": "früher",
+  "superlativ": "am frühesten",
+  "examples": [
+   {
+    "de": "Ich muss morgen sehr früh aufstehen, um den Zug zu erwischen.",
+    "mm": "ကျွန်တော် ရထားမီဖို့အတွက် မနက်ဖြန် အစောကြီး ထရမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "spät",
+  "german": "spät",
+  "type": "adjective",
+  "cefr": "A1",
+  "meanings": [
+   "နောက်ကျသော"
+  ],
+  "english": [
+   "late"
+  ],
+  "komparativ": "später",
+  "superlativ": "am spätesten",
+  "examples": [
+   {
+    "de": "Du bist zu spät.",
+    "mm": "မင်းနောက်ကျနေပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "regelmäßig",
+  "german": "regelmäßig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပုံမှန်ဖြစ်သော"
+  ],
+  "english": [
+   "regular",
+   "regular"
+  ],
+  "komparativ": "regelmäßiger",
+  "superlativ": "am regelmäßigsten",
+  "examples": [
+   {
+    "de": "Ich treibe regelmäßig Sport.",
+    "mm": "ကျွန်တော် ပုံမှန် အားကစားလုပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unregelmäßig",
+  "german": "unregelmäßig",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပုံမှန်မဟုတ်သော"
+  ],
+  "english": [
+   "irregular"
+  ],
+  "komparativ": "unregelmäßiger",
+  "superlativ": "am unregelmäßigsten",
+  "examples": [
+   {
+    "de": "Sein Puls ist momentan etwas unregelmäßig.",
+    "mm": "သူ့ရဲ့ နှလုံးခုန်နှုန်းက လောလောဆယ် အနည်းငယ် ပုံမှန်မဟုတ်ဘူး ဖြစ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dauernd",
+  "german": "dauernd",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အမြဲတမ်း",
+   "ခဏခဏ"
+  ],
+  "english": [
+   "constant",
+   "continous"
+  ],
+  "examples": [
+   {
+    "de": "Mein Handy klingelt dauernd, ich kann mich nicht konzentrieren.",
+    "mm": "ကျွန်တော့်ဖုန်းက ခဏခဏ (တောက်လျှောက်) မြည်နေလို့ အာရုံစိုက်လို့ မရဘူး။"
+   },
+   {
+    "de": "Es regnet hier im Juni fast dauernd.",
+    "mm": "ဒီမှာ ဇွန်လဆိုရင် မိုးက တောက်လျှောက်နီးပါး ရွာတာ။"
+   }
+  ]
+ },
+ {
+  "id": "seltsam",
+  "german": "seltsam",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ထူးဆန်းသော",
+   "တစ်မျိုးကြီးဖြစ်သော"
+  ],
+  "english": [
+   "strange",
+   "odd"
+  ],
+  "komparativ": "seltsamer",
+  "superlativ": "am seltsamsten",
+  "examples": [
+   {
+    "de": "Das ist aber seltsam – ich bin sicher, dass ich meinen Schlüssel auf den Tisch gelegt habe.",
+    "mm": "ဒါကတော့ ထူးဆန်းလိုက်တာ - ကျွန်တော့်သော့ကို စားပွဲပေါ်မှာ တင်ထားခဲ့တယ်ဆိုတာ သေချာပါတယ်။"
+   },
+   {
+    "de": "Er verhält sich heute sehr seltsam. Ist etwas passiert?",
+    "mm": "သူ ဒီနေ့ တစ်မျိုးကြီး ဖြစ်နေတယ် (ထူးထူးဆန်းဆန်း ဖြစ်နေတယ်)။ တစ်ခုခု ဖြစ်လို့လား။"
+   }
+  ]
+ },
+ {
+  "id": "normal",
+  "german": "normal",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ပုံမှန်",
+   "သာမန်"
+  ],
+  "english": [
+   "normal"
+  ],
+  "komparativ": "normaler",
+  "superlativ": "am normalsten",
+  "examples": [
+   {
+    "de": "Das ist ganz normal.",
+    "mm": "ဒါ လုံးဝ ပုံမှန်ပါပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "besondere",
+  "german": "besonder",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "အထူးသဖြင့်",
+   "သီးသန့်"
+  ],
+  "english": [
+   "special",
+   "particular"
+  ],
+  "komparativ": "besonderer",
+  "superlativ": "am besondersten",
+  "examples": [
+   {
+    "de": "Heute ist ein besonderer Tag.",
+    "mm": "ဒီနေ့ အထူးနေ့ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "typisch",
+  "german": "typisch",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ထုံးစံဖြစ်သော",
+   "ပုံမှန်ဖြစ်သော",
+   "သမာရိုးကျ"
+  ],
+  "english": [
+   "typical"
+  ],
+  "komparativ": "typischer",
+  "superlativ": "am typischsten",
+  "examples": [
+   {
+    "de": "Es ist typisch für ihn, dass er wieder zu spät kommt.",
+    "mm": "နောက်ကျမှ ရောက်လာတာကတော့ သူ့ရဲ့ ထုံးစံအတိုင်းပါပဲ။"
+   },
+   {
+    "de": "Was ist ein typisch deutsches Essen?",
+    "mm": "ဂျာမနီရဲ့ ထုံးစံအတိုင်း (ပုံမှန်) စားလေ့ရှိတဲ့ အစားအစာက ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "offiziell",
+  "german": "offiziell",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "တရားဝင်သော"
+  ],
+  "english": [
+   "official"
+  ],
+  "komparativ": "offizieller",
+  "superlativ": "am offiziellsten",
+  "examples": [
+   {
+    "de": "Das ist die offizielle Antwort.",
+    "mm": "ဒါ တရားဝင် ဖြေကြားချက်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "privat",
+  "german": "privat",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကိုယ်ရေးကိုယ်တာ",
+   "သီးသန့်"
+  ],
+  "english": [
+   "private"
+  ],
+  "komparativ": "privater",
+  "superlativ": "am privatsten",
+  "examples": [
+   {
+    "de": "Das ist privat.",
+    "mm": "ဒါ ကိုယ်ရေးကိုယ်တာပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "global",
+  "german": "global",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ကမ္ဘာ့တစ်ဝှမ်း",
+   "ကမ္ဘာလုံးဆိုင်ရာ"
+  ],
+  "english": [
+   "global"
+  ],
+  "komparativ": "globaler",
+  "superlativ": "am globalsten",
+  "examples": [
+   {
+    "de": "Das ist ein globales Problem.",
+    "mm": "ဒါ ကမ္ဘာ့ပြဿနာပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "lokal",
+  "german": "lokal",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ဒေသတွင်း"
+  ],
+  "english": [
+   "local"
+  ],
+  "komparativ": "lokaler",
+  "superlativ": "am lokalsten",
+  "examples": [
+   {
+    "de": "Ich kaufe lokale Produkte.",
+    "mm": "ကျွန်တော် ဒေသထွက်ကုန်တွေ ဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "flexibel",
+  "german": "flexibel",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ပြောင်းလွယ်ပြင်လွယ်ရှိသော"
+  ],
+  "english": [
+   "flexible"
+  ],
+  "komparativ": "flexibler",
+  "superlativ": "am flexibelsten",
+  "examples": [
+   {
+    "de": "In meinem Job muss ich zeitlich sehr flexibel sein.",
+    "mm": "ကျွန်တော့်အလုပ်မှာ အချိန်နဲ့ပတ်သက်ရင် အရမ်း ပြောင်းလွယ်ပြင်လွယ် ရှိရပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "starr",
+  "german": "starr",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "တောင့်တင်းသော",
+   "ပြောင်းမရသော"
+  ],
+  "english": [
+   "rigid",
+   "stiff"
+  ],
+  "komparativ": "starrer",
+  "superlativ": "am starrsten",
+  "examples": [
+   {
+    "de": "Die Regeln sind sehr starr.",
+    "mm": "စည်းမျဉ်းတွေက တောင့်တင်းလွန်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bequem",
+  "german": "bequem",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "သက်သောင့်သက်သာရှိသော",
+   "လွယ်ကူသော"
+  ],
+  "english": [
+   "comfortable",
+   "convenient"
+  ],
+  "komparativ": "bequemer",
+  "superlativ": "am bequemsten",
+  "examples": [
+   {
+    "de": "Diese Schuhe sind sehr bequem, ich kann darin den ganzen Tag laufen.",
+    "mm": "ဒီဖိနပ်တွေက အရမ်းသက်သောင့်သက်သာရှိတယ်၊ တစ်နေကုန် လမ်းလျှောက်လို့ရတယ်။"
+   },
+   {
+    "de": "Es ist sehr bequem, Lebensmittel online zu bestellen.",
+    "mm": "ကုန်စုံပစ္စည်းတွေကို အွန်လိုင်းကနေ မှာယူရတာ အရမ်းလွယ်ကူ (အဆင်ပြေ) ပါတယ် ။"
+   }
+  ]
+ },
+ {
+  "id": "unbequem",
+  "german": "unbequem",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "သက်သောင့်သက်သာမရှိသော",
+   "မလွယ်ကူသော"
+  ],
+  "english": [
+   "uncomfortable",
+   "inconvenient"
+  ],
+  "komparativ": "unbequemer",
+  "superlativ": "am unbequemsten",
+  "examples": [
+   {
+    "de": "Die Schuhe sind unbequem.",
+    "mm": "ဖိနပ်တွေကသက်သောင့်သက်သာမရှိဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "fair",
+  "german": "fair",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "တရားမျှတသော",
+   "မှန်ကန်သော"
+  ],
+  "english": [
+   "fair"
+  ],
+  "komparativ": "fairer",
+  "superlativ": "am fairsten",
+  "examples": [
+   {
+    "de": "Das ist nicht fair!",
+    "mm": "ဒါ တရားမမျှဘူး!"
+   }
+  ]
+ },
+ {
+  "id": "unfair",
+  "german": "unfair",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "မတရားသော",
+   "မမျှတသော"
+  ],
+  "english": [
+   "unfair"
+  ],
+  "komparativ": "unfairer",
+  "superlativ": "am unfairsten",
+  "examples": [
+   {
+    "de": "Das ist unfair.",
+    "mm": "ဒါ မတရားဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "verantwortungsvoll",
+  "german": "verantwortungsvoll",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "တာဝန်ယူမှု့ရှိသော",
+   "တာဝန်သိမှုရှိသော"
+  ],
+  "english": [
+   "responsible"
+  ],
+  "komparativ": "verantwortungsvoller",
+  "superlativ": "am verantwortungsvollsten",
+  "examples": [
+   {
+    "de": "Sie ist eine sehr verantwortungsvolle Mitarbeiterin.",
+    "mm": "သူမဟာ အရမ်းကို တာဝန်သိတတ်တဲ့ ဝန်ထမ်းတစ်ယောက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "respektvoll",
+  "german": "respektvoll",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ရိုသေလေးစားမှုရှိသော"
+  ],
+  "english": [
+   "respectful"
+  ],
+  "komparativ": "respektvoller",
+  "superlativ": "am respektvollsten",
+  "examples": [
+   {
+    "de": "Wir sollten immer respektvoll miteinander umgehen.",
+    "mm": "ကျွန်တော်တို့ တစ်ယောက်နဲ့တစ်ယောက် အမြဲတမ်း ရိုသေလေးစားစွာ ဆက်ဆံသင့်ပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unhöflich",
+  "german": "unhöflich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ယဉ်ကျေးမှုမရှိသော",
+   "ရိုင်းပျသော"
+  ],
+  "english": [
+   "impolite",
+   "rude"
+  ],
+  "komparativ": "unhöflicher",
+  "superlativ": "am unhöflichsten",
+  "examples": [
+   {
+    "de": "Es ist unhöflich, jemanden beim Sprechen zu unterbrechen.",
+    "mm": "တစ်ယောက်ယောက် စကားပြောနေတုန်း ကြားဖြတ်ပြောတာက မယဉ်ကျေးရာ ရောက်ပါတယ်။"
+   },
+   {
+    "de": "Der Kellner war heute leider sehr unhöflich zu uns.",
+    "mm": "ဒီနေ့ စားပွဲထိုးက ကျွန်တော်တို့အပေါ် တော်တော်လေး ရိုင်းပြခဲ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fit",
+  "german": "fit",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ကျန်းမာနေသော",
+   "အဆင်သင့်ဖြစ်သော"
+  ],
+  "english": [
+   "fit",
+   "in shape"
+  ],
+  "komparativ": "fitter",
+  "superlativ": "am fittesten",
+  "examples": [
+   {
+    "de": "Ich gehe dreimal pro Woche joggen, um fit zu bleiben.",
+    "mm": "ကျန်းမာသန်စွမ်းနေဖို့အတွက် ကျွန်တော် တစ်ပတ်ကို သုံးကြိမ် ပြေးပါတယ်။"
+   },
+   {
+    "de": "Bist du fit für die Prüfung am Montag?",
+    "mm": "မင်း တနင်္လာနေ့ စာမေးပွဲအတွက် အဆင်သင့်ဖြစ်ပြီလား (အခြေအနေကောင်းလား)။"
+   }
+  ]
+ },
+ {
+  "id": "übergewichtig",
+  "german": "übergewichtig",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အဝလွန်သော"
+  ],
+  "english": [
+   "overweight"
+  ],
+  "examples": [
+   {
+    "de": "Der Arzt sagt, ich bin übergewichtig.",
+    "mm": "ဆရာဝန်က ကျွန်တော် အဝလွန်တယ်လို့ပြောတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verletzt",
+  "german": "verletzt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဒဏ်ရာရသော",
+   "စိတ်နာစေသော"
+  ],
+  "english": [
+   "injured",
+   "hurt"
+  ],
+  "examples": [
+   {
+    "de": "Er hat sich beim Fußballspielen am Knie verletzt.",
+    "mm": "သူ ဘောလုံးကစားရင်း ဒူးမှာ ဒဏ်ရာရသွားတယ်။"
+   },
+   {
+    "de": "Ich wollte dich nicht mit meinen Worten verletzen.",
+    "mm": "ငါ့စကားတွေနဲ့ မင်းကို စိတ်မနာစေချင်ခဲ့ပါဘူး (စိတ်မထိခိုက်စေချင်ပါဘူး)။"
+   }
+  ]
+ },
+ {
+  "id": "erschöpft",
+  "german": "erschöpft",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ပင်ပန်းနွမ်းနယ်သော",
+   "လုံးဝ ပင်ပန်းသော"
+  ],
+  "english": [
+   "exhausted"
+  ],
+  "komparativ": "erschöpfter",
+  "superlativ": "am erschöpftesten",
+  "examples": [
+   {
+    "de": "Ich bin total erschöpft.",
+    "mm": "ကျွန်တော် လုံးဝ ပင်ပန်းနွမ်းနယ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "entspannt",
+  "german": "entspannt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "စိတ်အေးလက်အေးရှိသော",
+   "အနားရသော"
+  ],
+  "english": [
+   "relaxed"
+  ],
+  "komparativ": "entspannter",
+  "superlativ": "am entspanntesten",
+  "examples": [
+   {
+    "de": "Nach dem Urlaub fühle ich mich total entspannt.",
+    "mm": "အားလပ်ရက်ပြီးနောက်မှာ ကျွန်တော် တကယ့်ကို စိတ်အေးလက်အေး ဖြစ်နေပါတယ်။"
+   },
+   {
+    "de": "Die Atmosphäre auf der Party war sehr entspannt.",
+    "mm": "ပါတီရဲ့ အငွေ့အသက်က အရမ်းကို ပေါ့ပေါ့ပါးပါးနဲ့ အေးအေးဆေးဆေး ရှိလှပါတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "reich",
+  "german": "reich",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ချမ်းသာသော",
+   "ကြွယ်၀သော"
+  ],
+  "english": [
+   "rich",
+   "wealthy"
+  ],
+  "komparativ": "reicher",
+  "superlativ": "am reichsten",
+  "examples": [
+   {
+    "de": "Er ist sehr reich.",
+    "mm": "သူ သိပ်ချမ်းသာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "arm",
+  "german": "arm",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "ဆင်းရဲသော"
+  ],
+  "english": [
+   "poor"
+  ],
+  "komparativ": "ärmer",
+  "superlativ": "am ärmsten",
+  "examples": [
+   {
+    "de": "Die Familie ist arm.",
+    "mm": "မိသားစုက ဆင်းရဲတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erfolgreich",
+  "german": "erfolgreich",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "အောင်မြင်သော"
+  ],
+  "english": [
+   "successful"
+  ],
+  "komparativ": "erfolgreicher",
+  "superlativ": "am erfolgreichsten",
+  "examples": [
+   {
+    "de": "Sie ist sehr erfolgreich.",
+    "mm": "သူမက သိပ်အောင်မြင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "erfolglos",
+  "german": "erfolglos",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မအောင်မြင်သော"
+  ],
+  "english": [
+   "unsuccessful"
+  ],
+  "komparativ": "erfolgloser",
+  "superlativ": "am erfolglosesten",
+  "examples": [
+   {
+    "de": "Der Versuch war erfolglos.",
+    "mm": "ကြိုးပမ်းမှု မအောင်မြင်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "bekannt",
+  "german": "bekannt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "နာမည်ကြီးသော",
+   "ကျော်ကြားသော"
+  ],
+  "english": [
+   "known",
+   "famous"
+  ],
+  "komparativ": "bekannter",
+  "superlativ": "am bekanntesten",
+  "examples": [
+   {
+    "de": "Er ist sehr bekannt.",
+    "mm": "သူက နာမည်ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unbekannt",
+  "german": "unbekannt",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "လူမသိသော",
+   "နာမည်မကြီးသော"
+  ],
+  "english": [
+   "unknown"
+  ],
+  "komparativ": "unbekannter",
+  "superlativ": "am unbekanntesten",
+  "examples": [
+   {
+    "de": "Der Autor ist unbekannt.",
+    "mm": "စာရေးဆရာက မကျော်ကြားဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "wahr",
+  "german": "wahr",
+  "type": "adjective",
+  "cefr": "A2",
+  "meanings": [
+   "မှန်ကန်သော",
+   "စစ်မှန်သော"
+  ],
+  "english": [
+   "true",
+   "real"
+  ],
+  "komparativ": "wahrer",
+  "superlativ": "am wahrsten",
+  "examples": [
+   {
+    "de": "Das ist wahr.",
+    "mm": "ဒါ မှန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unwahr",
+  "german": "unwahr",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "မမှန်သော",
+   "မစစ်မှန်သော"
+  ],
+  "english": [
+   "untrue",
+   "false"
+  ],
+  "komparativ": "unwahrer",
+  "superlativ": "am unwahren",
+  "examples": [
+   {
+    "de": "Das ist unwahr.",
+    "mm": "ဒါ မမှန်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "aktuell",
+  "german": "aktuell",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "လက်ရှိ",
+   "အခုတစ်လော"
+  ],
+  "english": [
+   "current",
+   "up-to-date"
+  ],
+  "komparativ": "aktueller",
+  "superlativ": "am aktuellsten",
+  "examples": [
+   {
+    "de": "Wie ist die aktuelle Situation am Flughafen?",
+    "mm": "လေဆိပ်ရဲ့ လက်ရှိအခြေအနေက ဘယ်လိုလဲ။"
+   },
+   {
+    "de": "Das ist ein sehr aktuelles Thema in den Nachrichten.",
+    "mm": "ဒါက သတင်းတွေထဲမှာ အခုတလောအရမ်းကို ခေတ်စားနေတဲ့ အကြောင်းအရာတစ်ခုပါ။"
+   }
+  ]
+ },
+ {
+  "id": "veraltet",
+  "german": "veraltet",
+  "type": "adjective",
+  "cefr": "B1",
+  "meanings": [
+   "ခေတ်နောက်ကျသော",
+   "အဟောင်းဖြစ်သော"
+  ],
+  "english": [
+   "outdated",
+   "obsolete"
+  ],
+  "komparativ": "veralteter",
+  "superlativ": "am veraltesten",
+  "examples": [
+   {
+    "de": "Die Software auf diesem Computer ist leider völlig veraltet.",
+    "mm": "ဒီကွန်ပျူတာထဲက ဆော့ဖ်ဝဲလ်က လုံးဝ ခေတ်နောက်ကျနေပါပြီ။"
+   }
+  ]
+ }
+]

@@ -1,0 +1,3666 @@
+[
+ {
+  "id": "arbeit",
+  "german": "Arbeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Arbeiten",
+  "meanings": [
+   "အလုပ်",
+   "လုပ်ငန်း"
+  ],
+  "english": [
+   "work",
+   "job"
+  ],
+  "aliases": [
+   "Arbeiten"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe viel Arbeit.",
+    "mm": "ကျွန်တော်မှာ အလုပ်များတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "beruf",
+  "german": "Beruf",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Berufe",
+  "meanings": [
+   "အလုပ်အကိုင်",
+   "ပညာရှင်လုပ်ငန်း"
+  ],
+  "english": [
+   "profession",
+   "job",
+   "career"
+  ],
+  "aliases": [
+   "Berufe"
+  ],
+  "examples": [
+   {
+    "de": "Was ist dein Beruf?",
+    "mm": "မင်းရဲ့ အလုပ်အကိုင်က ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "chef",
+  "german": "Chef",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Chefs",
+  "meanings": [
+   "အကြီးအမှူး",
+   "မန်နေဂျာ"
+  ],
+  "english": [
+   "boss",
+   "manager"
+  ],
+  "aliases": [
+   "Chefs"
+  ],
+  "examples": [
+   {
+    "de": "Mein Chef ist nett.",
+    "mm": "ကျွန်တော့်အကြီးအမှူး သိပ်ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kollege",
+  "german": "Kollege",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Kollegen",
+  "meanings": [
+   "လုပ်ဖော်ကိုင်ဖက်"
+  ],
+  "english": [
+   "colleague",
+   "coworker"
+  ],
+  "aliases": [
+   "Kollegen",
+   "Kollegin"
+  ],
+  "examples": [
+   {
+    "de": "Meine Kollegen sind nett.",
+    "mm": "ကျွန်တော့် လုပ်ဖော်ကိုင်ဖက်တွေ ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "büro",
+  "german": "Büro",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Büros",
+  "meanings": [
+   "ရုံး",
+   "ရုံးခန်း"
+  ],
+  "english": [
+   "office"
+  ],
+  "aliases": [
+   "Büros"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe ins Büro.",
+    "mm": "ကျွန်တော် ရုံးကို သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hochzeit",
+  "german": "Hochzeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Hochzeiten",
+  "meanings": [
+   "မင်္ဂလာပွဲ"
+  ],
+  "english": [
+   "wedding"
+  ],
+  "aliases": [
+   "Hochzeiten"
+  ],
+  "examples": [
+   {
+    "de": "Die Hochzeit war schön.",
+    "mm": "မင်္ဂလာပွဲ လှပတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "geburt",
+  "german": "Geburt",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Geburten",
+  "meanings": [
+   "မွေးဖွားခြင်း"
+  ],
+  "english": [
+   "birth"
+  ],
+  "aliases": [
+   "Geburten"
+  ],
+  "examples": [
+   {
+    "de": "Die Geburt war einfach.",
+    "mm": "မွေးဖွားမှု ချောမွေ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "geschwister",
+  "german": "Geschwister",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "မောင်နှမများ"
+  ],
+  "english": [
+   "siblings"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe drei Geschwister.",
+    "mm": "ကျွန်တော်မှာ မောင်နှမ သုံးယောက် ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "enkel",
+  "german": "Enkel",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Enkel",
+  "meanings": [
+   "မြေး (ယောက်ျားလေး)"
+  ],
+  "english": [
+   "grandson",
+   "grandchild"
+  ],
+  "aliases": [
+   "Enkelin"
+  ],
+  "examples": [
+   {
+    "de": "Mein Enkel ist süß.",
+    "mm": "ကျွန်တော့်မြေး ချစ်စရာကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "scheidung",
+  "german": "Scheidung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Scheidungen",
+  "meanings": [
+   "ကွာရှင်းခြင်း"
+  ],
+  "english": [
+   "divorce"
+  ],
+  "aliases": [
+   "Scheidungen"
+  ],
+  "examples": [
+   {
+    "de": "Die Scheidung war schwer.",
+    "mm": "ကွာရှင်းတာ ခက်ခဲတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gesicht",
+  "german": "Gesicht",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Gesichter",
+  "meanings": [
+   "မျက်နှာ"
+  ],
+  "english": [
+   "face"
+  ],
+  "aliases": [
+   "Gesichter"
+  ],
+  "examples": [
+   {
+    "de": "Sie hat ein schönes Gesicht.",
+    "mm": "သူမ မျက်နှာ လှပတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bart",
+  "german": "Bart",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Bärte",
+  "meanings": [
+   "မုတ်ဆိတ်"
+  ],
+  "english": [
+   "beard"
+  ],
+  "aliases": [
+   "Bärte"
+  ],
+  "examples": [
+   {
+    "de": "Er hat einen langen Bart.",
+    "mm": "သူ မုတ်ဆိတ်ရှည်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "brille",
+  "german": "Brille",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Brillen",
+  "meanings": [
+   "မျက်မှန်"
+  ],
+  "english": [
+   "glasses",
+   "spectacles"
+  ],
+  "aliases": [
+   "Brillen"
+  ],
+  "examples": [
+   {
+    "de": "Ich brauche eine Brille.",
+    "mm": "ကျွန်တော် မျက်မှန်လိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "charakter",
+  "german": "Charakter",
+  "article": "der",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Charaktere",
+  "meanings": [
+   "စရိုက်",
+   "ကိုယ်ရည်ကိုယ်သွေး"
+  ],
+  "english": [
+   "character",
+   "personality"
+  ],
+  "aliases": [
+   "Charaktere"
+  ],
+  "examples": [
+   {
+    "de": "Er hat einen guten Charakter.",
+    "mm": "သူ စရိုက်ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "beziehung",
+  "german": "Beziehung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Beziehungen",
+  "meanings": [
+   "ဆက်ဆံရေး"
+  ],
+  "english": [
+   "relationship"
+  ],
+  "aliases": [
+   "Beziehungen"
+  ],
+  "examples": [
+   {
+    "de": "Wir haben eine gute Beziehung.",
+    "mm": "ကျွန်တော်တို့ ဆက်ဆံရေး ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gesundheit",
+  "german": "Gesundheit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "meanings": [
+   "ကျန်းမာရေး"
+  ],
+  "english": [
+   "health"
+  ],
+  "examples": [
+   {
+    "de": "Gesundheit ist wichtig.",
+    "mm": "ကျန်းမာရေး အရေးကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "krankheit",
+  "german": "Krankheit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Krankheiten",
+  "meanings": [
+   "ရောဂါ",
+   "နာမကျန်းဖြစ်ခြင်း"
+  ],
+  "english": [
+   "illness",
+   "disease"
+  ],
+  "aliases": [
+   "Krankheiten"
+  ],
+  "examples": [
+   {
+    "de": "Die Krankheit ist gefährlich.",
+    "mm": "ဒီရောဂါ အန္တရာယ်ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schmerz",
+  "german": "Schmerz",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Schmerzen",
+  "meanings": [
+   "နာကျင်မှု",
+   "ဝေဒနာ"
+  ],
+  "english": [
+   "pain"
+  ],
+  "aliases": [
+   "Schmerzen"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe Schmerzen.",
+    "mm": "ကျွန်တော် နာကျင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fieber",
+  "german": "Fieber",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A2",
+  "meanings": [
+   "အဖျားရောဂါ"
+  ],
+  "english": [
+   "fever"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe Fieber.",
+    "mm": "ကျွန်တော် အဖျားရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "medikament",
+  "german": "Medikament",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Medikamente",
+  "meanings": [
+   "ဆေး",
+   "ဆေးဝါး"
+  ],
+  "english": [
+   "medication",
+   "medicine"
+  ],
+  "aliases": [
+   "Medikamente"
+  ],
+  "examples": [
+   {
+    "de": "Nimm dein Medikament.",
+    "mm": "မင်းရဲ့ ဆေးသောက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "schüler",
+  "german": "Schüler",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Schüler",
+  "meanings": [
+   "ကျောင်းသား",
+   "တပည့်"
+  ],
+  "english": [
+   "pupil",
+   "student"
+  ],
+  "aliases": [
+   "Schüler",
+   "Schülerin"
+  ],
+  "examples": [
+   {
+    "de": "Der Schüler lernt fleißig.",
+    "mm": "ကျောင်းသား ကြိုးစားသင်ယူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lehrer",
+  "german": "Lehrer",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Lehrer",
+  "meanings": [
+   "ဆရာ",
+   "ဆရာမ"
+  ],
+  "english": [
+   "teacher"
+  ],
+  "aliases": [
+   "Lehrer",
+   "Lehrerin"
+  ],
+  "examples": [
+   {
+    "de": "Mein Lehrer ist streng.",
+    "mm": "ကျွန်တော့်ဆရာ တင်းကျပ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sprache",
+  "german": "Sprache",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Sprachen",
+  "meanings": [
+   "ဘာသာစကား"
+  ],
+  "english": [
+   "language"
+  ],
+  "aliases": [
+   "Sprachen"
+  ],
+  "examples": [
+   {
+    "de": "Ich lerne eine neue Sprache.",
+    "mm": "ကျွန်တော် ဘာသာစကားသစ် သင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fehler",
+  "german": "Fehler",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Fehler",
+  "meanings": [
+   "အမှား"
+  ],
+  "english": [
+   "mistake",
+   "error"
+  ],
+  "aliases": [
+   "Fehler"
+  ],
+  "examples": [
+   {
+    "de": "Ich mache Fehler.",
+    "mm": "ကျွန်တော် အမှားလုပ်မိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "frage",
+  "german": "Frage",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Fragen",
+  "meanings": [
+   "မေးခွန်း"
+  ],
+  "english": [
+   "question"
+  ],
+  "aliases": [
+   "Fragen"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe eine Frage.",
+    "mm": "ကျွန်တော် မေးစရာတစ်ခုရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "antwort",
+  "german": "Antwort",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Antworten",
+  "meanings": [
+   "အဖြေ"
+  ],
+  "english": [
+   "answer"
+  ],
+  "aliases": [
+   "Antworten"
+  ],
+  "examples": [
+   {
+    "de": "Was ist die Antwort?",
+    "mm": "အဖြေက ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "wort",
+  "german": "Wort",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Wörter",
+  "meanings": [
+   "စကားလုံး"
+  ],
+  "english": [
+   "word"
+  ],
+  "aliases": [
+   "Wörter"
+  ],
+  "examples": [
+   {
+    "de": "Lern neue Wörter.",
+    "mm": "စကားလုံးသစ်တွေ သင်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "satz",
+  "german": "Satz",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Sätze",
+  "meanings": [
+   "ဝါကျ"
+  ],
+  "english": [
+   "sentence"
+  ],
+  "aliases": [
+   "Sätze"
+  ],
+  "examples": [
+   {
+    "de": "Schreib einen Satz.",
+    "mm": "ဝါကျတစ်ကြောင်း ရေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "essen-noun",
+  "german": "Essen",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "အစားအစာ",
+   "ထမင်းစာ"
+  ],
+  "english": [
+   "food",
+   "meal"
+  ],
+  "examples": [
+   {
+    "de": "Das Essen ist gut.",
+    "mm": "အစားအစာ ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stift",
+  "german": "Stift",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Stifte",
+  "meanings": [
+   "ဘောပင်",
+   "ခဲတံ"
+  ],
+  "english": [
+   "pen",
+   "pencil"
+  ],
+  "aliases": [
+   "Stifte"
+  ],
+  "examples": [
+   {
+    "de": "Hast du einen Stift?",
+    "mm": "မင်းမှာ ဘောပင် ရှိလား။"
+   }
+  ]
+ },
+ {
+  "id": "pause",
+  "german": "Pause",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Pausen",
+  "meanings": [
+   "နားရပ်",
+   "အနားယူချိန်"
+  ],
+  "english": [
+   "break",
+   "pause"
+  ],
+  "aliases": [
+   "Pausen"
+  ],
+  "examples": [
+   {
+    "de": "Ich mache eine Pause.",
+    "mm": "ကျွန်တော် နားနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "pass",
+  "german": "Pass",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Pässe",
+  "meanings": [
+   "နိုင်ငံကူးလက်မှတ်",
+   "ပတ်စ်ပို့"
+  ],
+  "english": [
+   "passport"
+  ],
+  "aliases": [
+   "Pässe"
+  ],
+  "examples": [
+   {
+    "de": "Ich brauche meinen Pass.",
+    "mm": "ကျွန်တော် နိုင်ငံကူးလက်မှတ် လိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "visum",
+  "german": "Visum",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Visa",
+  "meanings": [
+   "ဗီဇာ"
+  ],
+  "english": [
+   "visa"
+  ],
+  "aliases": [
+   "Visa"
+  ],
+  "examples": [
+   {
+    "de": "Ich beantrage ein Visum.",
+    "mm": "ကျွန်တော် ဗီဇာလျှောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ausweis",
+  "german": "Ausweis",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Ausweise",
+  "meanings": [
+   "မှတ်ပုံတင်",
+   "အထောက်အထားကတ်"
+  ],
+  "english": [
+   "ID card",
+   "identity card"
+  ],
+  "aliases": [
+   "Ausweise"
+  ],
+  "examples": [
+   {
+    "de": "Zeig mir deinen Ausweis.",
+    "mm": "မင်းရဲ့ မှတ်ပုံတင် ပြပါ။"
+   }
+  ]
+ },
+ {
+  "id": "staatsangehörigkeit",
+  "german": "Staatsangehörigkeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "meanings": [
+   "နိုင်ငံသားဖြစ်မှု"
+  ],
+  "english": [
+   "nationality",
+   "citizenship"
+  ],
+  "examples": [
+   {
+    "de": "Was ist deine Staatsangehörigkeit?",
+    "mm": "မင်းရဲ့ နိုင်ငံသားဖြစ်မှုက ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "wohnort",
+  "german": "Wohnort",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Wohnorte",
+  "meanings": [
+   "နေထိုင်ရာနေရာ",
+   "နေရပ်"
+  ],
+  "english": [
+   "place of residence"
+  ],
+  "aliases": [
+   "Wohnorte"
+  ],
+  "examples": [
+   {
+    "de": "Was ist dein Wohnort?",
+    "mm": "မင်း နေထိုင်ရာနေရာ ဘယ်မှာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "verantwortung",
+  "german": "Verantwortung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "meanings": [
+   "တာဝန်",
+   "တာဝန်ယူမှု"
+  ],
+  "english": [
+   "responsibility",
+   "accountability"
+  ],
+  "examples": [
+   {
+    "de": "Das ist meine Verantwortung.",
+    "mm": "ဒါ ကျွန်တော့်တာဝန်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "gelegenheit",
+  "german": "Gelegenheit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Gelegenheiten",
+  "meanings": [
+   "အခွင့်အရေး",
+   "အခွင့်အလမ်း"
+  ],
+  "english": [
+   "opportunity",
+   "chance"
+  ],
+  "aliases": [
+   "Gelegenheiten"
+  ],
+  "examples": [
+   {
+    "de": "Das ist eine gute Gelegenheit.",
+    "mm": "ဒါ ကောင်းတဲ့ အခွင့်အရေးပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "herausforderung",
+  "german": "Herausforderung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Herausforderungen",
+  "meanings": [
+   "စိန်ခေါ်မှု"
+  ],
+  "english": [
+   "challenge"
+  ],
+  "aliases": [
+   "Herausforderungen"
+  ],
+  "examples": [
+   {
+    "de": "Das ist eine große Herausforderung.",
+    "mm": "ဒါ ကြီးမားတဲ့ စိန်ခေါ်မှုပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "figur",
+  "german": "Figur",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Figuren",
+  "meanings": [
+   "ကိုယ်အချိုးအစား",
+   "ပုံသဏ္ဍာန်"
+  ],
+  "english": [
+   "figure",
+   "physique"
+  ],
+  "aliases": [
+   "Figuren"
+  ],
+  "examples": [
+   {
+    "de": "Sie hat eine gute Figur.",
+    "mm": "သူမ ကိုယ်ချိုးကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zusammenhang",
+  "german": "Zusammenhang",
+  "article": "der",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Zusammenhänge",
+  "meanings": [
+   "ဆက်နွှယ်မှု",
+   "အကြောင်းအကျိုး"
+  ],
+  "english": [
+   "connection",
+   "context"
+  ],
+  "aliases": [
+   "Zusammenhänge"
+  ],
+  "examples": [
+   {
+    "de": "Ich verstehe den Zusammenhang.",
+    "mm": "ကျွန်တော် ဆက်နွှယ်မှုကို နားလည်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zeit",
+  "german": "Zeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Zeiten",
+  "meanings": [
+   "အချိန်"
+  ],
+  "english": [
+   "time"
+  ],
+  "aliases": [
+   "Zeiten"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe keine Zeit.",
+    "mm": "ကျွန်တော်မှာ အချိန်မရှိဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "geld",
+  "german": "Geld",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ငွေ"
+  ],
+  "english": [
+   "money"
+  ],
+  "examples": [
+   {
+    "de": "Ich brauche Geld.",
+    "mm": "ကျွန်တော် ငွေလိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schlüssel",
+  "german": "Schlüssel",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Schlüssel",
+  "meanings": [
+   "သော့"
+  ],
+  "english": [
+   "key"
+  ],
+  "aliases": [
+   "Schlüssel"
+  ],
+  "examples": [
+   {
+    "de": "Wo ist mein Schlüssel?",
+    "mm": "ကျွန်တော့်သော့ ဘယ်မှာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "handy",
+  "german": "Handy",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Handys",
+  "meanings": [
+   "မိုဘိုင်းဖုန်း"
+  ],
+  "english": [
+   "mobile phone",
+   "cell phone"
+  ],
+  "aliases": [
+   "Handys"
+  ],
+  "examples": [
+   {
+    "de": "Mein Handy klingelt.",
+    "mm": "ကျွန်တော့်ဖုန်း မြည်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nummer",
+  "german": "Nummer",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Nummern",
+  "meanings": [
+   "နံပါတ်",
+   "ဖုန်းနံပါတ်"
+  ],
+  "english": [
+   "number"
+  ],
+  "aliases": [
+   "Nummern"
+  ],
+  "examples": [
+   {
+    "de": "Was ist deine Nummer?",
+    "mm": "မင်းရဲ့ နံပါတ်က ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "adresse",
+  "german": "Adresse",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Adressen",
+  "meanings": [
+   "လိပ်စာ"
+  ],
+  "english": [
+   "address"
+  ],
+  "aliases": [
+   "Adressen"
+  ],
+  "examples": [
+   {
+    "de": "Was ist deine Adresse?",
+    "mm": "မင်းရဲ့ လိပ်စာက ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "brief",
+  "german": "Brief",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Briefe",
+  "meanings": [
+   "စာ",
+   "စာပေးပို့"
+  ],
+  "english": [
+   "letter"
+  ],
+  "aliases": [
+   "Briefe"
+  ],
+  "examples": [
+   {
+    "de": "Ich schreibe einen Brief.",
+    "mm": "ကျွန်တော် စာရေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "termin",
+  "german": "Termin",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Termine",
+  "meanings": [
+   "ချိန်းချက်ချိန်",
+   "ရက်ချိန်း"
+  ],
+  "english": [
+   "appointment",
+   "deadline"
+  ],
+  "aliases": [
+   "Termine"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe einen Termin.",
+    "mm": "ကျွန်တော် ချိန်းချက်ချိန် ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bahnhof",
+  "german": "Bahnhof",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Bahnhöfe",
+  "meanings": [
+   "ရထားဘူတာ"
+  ],
+  "english": [
+   "train station"
+  ],
+  "aliases": [
+   "Bahnhöfe"
+  ],
+  "examples": [
+   {
+    "de": "Ich bin am Bahnhof.",
+    "mm": "ကျွန်တော် ဘူတာမှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zug",
+  "german": "Zug",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Züge",
+  "meanings": [
+   "ရထား"
+  ],
+  "english": [
+   "train"
+  ],
+  "aliases": [
+   "Züge"
+  ],
+  "examples": [
+   {
+    "de": "Der Zug kommt pünktlich.",
+    "mm": "ရထား အချိန်မှန် ရောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bus",
+  "german": "Bus",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Busse",
+  "meanings": [
+   "ဘတ်စ်ကား"
+  ],
+  "english": [
+   "bus"
+  ],
+  "aliases": [
+   "Busse"
+  ],
+  "examples": [
+   {
+    "de": "Ich nehme den Bus.",
+    "mm": "ကျွန်တော် ဘတ်စ်ကားစီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "supermarkt",
+  "german": "Supermarkt",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Supermärkte",
+  "meanings": [
+   "စူပါမားကက်"
+  ],
+  "english": [
+   "supermarket"
+  ],
+  "aliases": [
+   "Supermärkte"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe in den Supermarkt.",
+    "mm": "ကျွန်တော် စူပါမားကက်ကို သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "küche",
+  "german": "Küche",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Küchen",
+  "meanings": [
+   "မီးဖိုချောင်"
+  ],
+  "english": [
+   "kitchen"
+  ],
+  "aliases": [
+   "Küchen"
+  ],
+  "examples": [
+   {
+    "de": "Die Küche ist groß.",
+    "mm": "မီးဖိုချောင် ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bett",
+  "german": "Bett",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Betten",
+  "meanings": [
+   "အိပ်ရာ"
+  ],
+  "english": [
+   "bed"
+  ],
+  "aliases": [
+   "Betten"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe ins Bett.",
+    "mm": "ကျွန်တော် အိပ်ရာဝင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "tisch",
+  "german": "Tisch",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Tische",
+  "meanings": [
+   "စားပွဲ",
+   "မေဇာ"
+  ],
+  "english": [
+   "table"
+  ],
+  "aliases": [
+   "Tische"
+  ],
+  "examples": [
+   {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "mm": "စာအုပ်က စားပွဲပေါ်မှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stuhl",
+  "german": "Stuhl",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Stühle",
+  "meanings": [
+   "ကုလားထိုင်"
+  ],
+  "english": [
+   "chair"
+  ],
+  "aliases": [
+   "Stühle"
+  ],
+  "examples": [
+   {
+    "de": "Sitz auf dem Stuhl.",
+    "mm": "ကုလားထိုင်မှာ ထိုင်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "tür",
+  "german": "Tür",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Türen",
+  "meanings": [
+   "တံခါး"
+  ],
+  "english": [
+   "door"
+  ],
+  "aliases": [
+   "Türen"
+  ],
+  "examples": [
+   {
+    "de": "Mach die Tür zu.",
+    "mm": "တံခါးပိတ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "fenster",
+  "german": "Fenster",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Fenster",
+  "meanings": [
+   "ပြတင်းပေါက်"
+  ],
+  "english": [
+   "window"
+  ],
+  "aliases": [
+   "Fenster"
+  ],
+  "examples": [
+   {
+    "de": "Öffne das Fenster.",
+    "mm": "ပြတင်းပေါက်ဖွင့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "wasser",
+  "german": "Wasser",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ရေ"
+  ],
+  "english": [
+   "water"
+  ],
+  "examples": [
+   {
+    "de": "Ich trinke Wasser.",
+    "mm": "ကျွန်တော် ရေသောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "brot",
+  "german": "Brot",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Brote",
+  "meanings": [
+   "မုန့်"
+  ],
+  "english": [
+   "bread"
+  ],
+  "aliases": [
+   "Brote"
+  ],
+  "examples": [
+   {
+    "de": "Ich esse Brot zum Frühstück.",
+    "mm": "ကျွန်တော် မနက်စာမှာ မုန့်စားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kaffee",
+  "german": "Kaffee",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ကော်ဖီ"
+  ],
+  "english": [
+   "coffee"
+  ],
+  "examples": [
+   {
+    "de": "Möchtest du einen Kaffee?",
+    "mm": "မင်း ကော်ဖီသောက်ချင်လား။"
+   }
+  ]
+ },
+ {
+  "id": "frühstück",
+  "german": "Frühstück",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "မနက်စာ"
+  ],
+  "english": [
+   "breakfast"
+  ],
+  "examples": [
+   {
+    "de": "Das Frühstück ist fertig.",
+    "mm": "မနက်စာ အသင့်ဖြစ်ပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "mittagessen",
+  "german": "Mittagessen",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "နေ့လည်စာ"
+  ],
+  "english": [
+   "lunch"
+  ],
+  "examples": [
+   {
+    "de": "Wir essen Mittagessen zusammen.",
+    "mm": "ကျွန်တော်တို့ နေ့လည်စာ အတူစားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "abendessen",
+  "german": "Abendessen",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ညစာ"
+  ],
+  "english": [
+   "dinner",
+   "supper"
+  ],
+  "examples": [
+   {
+    "de": "Was gibt es zum Abendessen?",
+    "mm": "ညစာ ဘာစားမလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "arzt",
+  "german": "Arzt",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Ärzte",
+  "meanings": [
+   "ဆရာဝန်"
+  ],
+  "english": [
+   "doctor",
+   "physician"
+  ],
+  "aliases": [
+   "Ärzte",
+   "Ärztin"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe zum Arzt.",
+    "mm": "ကျွန်တော် ဆရာဝန်ဆီ သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "krankenhaus",
+  "german": "Krankenhaus",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Krankenhäuser",
+  "meanings": [
+   "ဆေးရုံ"
+  ],
+  "english": [
+   "hospital"
+  ],
+  "aliases": [
+   "Krankenhäuser"
+  ],
+  "examples": [
+   {
+    "de": "Er ist im Krankenhaus.",
+    "mm": "သူ ဆေးရုံမှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "tablette",
+  "german": "Tablette",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Tabletten",
+  "meanings": [
+   "ဆေးပြား"
+  ],
+  "english": [
+   "tablet",
+   "pill"
+  ],
+  "aliases": [
+   "Tabletten"
+  ],
+  "examples": [
+   {
+    "de": "Nimm diese Tablette.",
+    "mm": "ဒီဆေးပြားသောက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "schule",
+  "german": "Schule",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Schulen",
+  "meanings": [
+   "ကျောင်း"
+  ],
+  "english": [
+   "school"
+  ],
+  "aliases": [
+   "Schulen"
+  ],
+  "examples": [
+   {
+    "de": "Die Kinder gehen zur Schule.",
+    "mm": "ကလေးတွေ ကျောင်းသွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "buch",
+  "german": "Buch",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Bücher",
+  "meanings": [
+   "စာအုပ်"
+  ],
+  "english": [
+   "book"
+  ],
+  "aliases": [
+   "Bücher"
+  ],
+  "examples": [
+   {
+    "de": "Ich lese ein Buch.",
+    "mm": "ကျွန်တော် စာအုပ်ဖတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wetter",
+  "german": "Wetter",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "မိုးလေဝသ",
+   "ရာသီဥတု"
+  ],
+  "english": [
+   "weather"
+  ],
+  "examples": [
+   {
+    "de": "Das Wetter ist schön.",
+    "mm": "မိုးလေဝသ သာယာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stadt",
+  "german": "Stadt",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Städte",
+  "meanings": [
+   "မြို့"
+  ],
+  "english": [
+   "city",
+   "town"
+  ],
+  "aliases": [
+   "Städte"
+  ],
+  "examples": [
+   {
+    "de": "Ich lebe in der Stadt.",
+    "mm": "ကျွန်တော် မြို့မှာ နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "straße",
+  "german": "Straße",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Straßen",
+  "meanings": [
+   "လမ်း",
+   "လမ်းမကြီး"
+  ],
+  "english": [
+   "street",
+   "road"
+  ],
+  "aliases": [
+   "Straßen"
+  ],
+  "examples": [
+   {
+    "de": "Die Straße ist laut.",
+    "mm": "လမ်းက ဆူညံတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "miete",
+  "german": "Miete",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Mieten",
+  "meanings": [
+   "အိမ်ငှားခ"
+  ],
+  "english": [
+   "rent"
+  ],
+  "aliases": [
+   "Mieten"
+  ],
+  "examples": [
+   {
+    "de": "Die Miete ist teuer.",
+    "mm": "အိမ်ငှားခ ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "rechnung",
+  "german": "Rechnung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Rechnungen",
+  "meanings": [
+   "ငွေတောင်းခံလွှာ",
+   "ဘေလ်"
+  ],
+  "english": [
+   "bill",
+   "invoice"
+  ],
+  "aliases": [
+   "Rechnungen"
+  ],
+  "examples": [
+   {
+    "de": "Ich bekomme eine Rechnung.",
+    "mm": "ကျွန်တော် ဘေလ်ရတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "uhr",
+  "german": "Uhr",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Uhren",
+  "meanings": [
+   "နာရီ",
+   "ရုပ်ပိုင်းဆိုင်ရာနာရီ"
+  ],
+  "english": [
+   "clock",
+   "watch",
+   "o’clock"
+  ],
+  "aliases": [
+   "Uhren"
+  ],
+  "examples": [
+   {
+    "de": "Wie viel Uhr ist es?",
+    "mm": "အချိန် ဘယ်လောက်ရပြီလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "tag",
+  "german": "Tag",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Tage",
+  "meanings": [
+   "နေ့",
+   "ရက်"
+  ],
+  "english": [
+   "day"
+  ],
+  "aliases": [
+   "Tage"
+  ],
+  "examples": [
+   {
+    "de": "Guten Tag!",
+    "mm": "မင်္ဂလာပါ!"
+   }
+  ]
+ },
+ {
+  "id": "woche",
+  "german": "Woche",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Wochen",
+  "meanings": [
+   "အပတ်",
+   "တစ်ပတ်"
+  ],
+  "english": [
+   "week"
+  ],
+  "aliases": [
+   "Wochen"
+  ],
+  "examples": [
+   {
+    "de": "Nächste Woche habe ich Zeit.",
+    "mm": "လာမယ့်အပတ် ကျွန်တော်မှာ အချိန်ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "monat",
+  "german": "Monat",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Monate",
+  "meanings": [
+   "လ"
+  ],
+  "english": [
+   "month"
+  ],
+  "aliases": [
+   "Monate"
+  ],
+  "examples": [
+   {
+    "de": "Nächsten Monat fahre ich nach Berlin.",
+    "mm": "လာမယ့်လ ကျွန်တော် ဘာလင်ကို သွားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "jahr",
+  "german": "Jahr",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Jahre",
+  "meanings": [
+   "နှစ်"
+  ],
+  "english": [
+   "year"
+  ],
+  "aliases": [
+   "Jahre"
+  ],
+  "examples": [
+   {
+    "de": "Dieses Jahr lerne ich Deutsch.",
+    "mm": "ဒီနှစ် ကျွန်တော် ဂျာမန်စာ သင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "großeltern",
+  "german": "Großeltern",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ဘိုးဘွားများ"
+  ],
+  "english": [
+   "grandparents"
+  ],
+  "examples": [
+   {
+    "de": "Meine Großeltern sind alt.",
+    "mm": "ကျွန်တော့် ဘိုးဘွားများ အသက်ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schwiegereltern",
+  "german": "Schwiegereltern",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "meanings": [
+   "ယောက်မ / ယောက္ခမ"
+  ],
+  "english": [
+   "parents-in-law"
+  ],
+  "examples": [
+   {
+    "de": "Meine Schwiegereltern sind nett.",
+    "mm": "ကျွန်တော့် ယောက်မ/ယောက္ခမ ကောင်းကြတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schwager",
+  "german": "Schwager",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Schwäger",
+  "meanings": [
+   "ကိုမ (ဇနီး သို့မဟုတ် ခင်ပွန်း၏ ညီ/ကို)"
+  ],
+  "english": [
+   "brother-in-law"
+  ],
+  "aliases": [
+   "Schwäger",
+   "Schwägerin"
+  ],
+  "examples": [
+   {
+    "de": "Mein Schwager ist Arzt.",
+    "mm": "ကျွန်တော့် ကိုမ ဆရာဝန်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "neffe",
+  "german": "Neffe",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Neffen",
+  "meanings": [
+   "တူ (ကျား)"
+  ],
+  "english": [
+   "nephew"
+  ],
+  "aliases": [
+   "Neffen"
+  ],
+  "examples": [
+   {
+    "de": "Mein Neffe ist 5 Jahre alt.",
+    "mm": "ကျွန်တော့် တူ အသက် ၅ နှစ်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "nichte",
+  "german": "Nichte",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Nichten",
+  "meanings": [
+   "တူ (မ)"
+  ],
+  "english": [
+   "niece"
+  ],
+  "aliases": [
+   "Nichten"
+  ],
+  "examples": [
+   {
+    "de": "Meine Nichte ist süß.",
+    "mm": "ကျွန်တော့် တူမ ချစ်စရာကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "cousin",
+  "german": "Cousin",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Cousins",
+  "meanings": [
+   "ဝမ်းကွဲ (ကျား)"
+  ],
+  "english": [
+   "male cousin"
+  ],
+  "aliases": [
+   "Cousins"
+  ],
+  "examples": [
+   {
+    "de": "Mein Cousin wohnt in Berlin.",
+    "mm": "ကျွန်တော့် ဝမ်းကွဲ ဘာလင်မှာ နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "cousine",
+  "german": "Cousine",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Cousinen",
+  "meanings": [
+   "ဝမ်းကွဲ (မ)"
+  ],
+  "english": [
+   "female cousin"
+  ],
+  "aliases": [
+   "Cousinen"
+  ],
+  "examples": [
+   {
+    "de": "Meine Cousine studiert Medizin.",
+    "mm": "ကျွန်တော့် ဝမ်းကွဲမ ဆေးပညာ သင်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ehemann",
+  "german": "Ehemann",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Ehemänner",
+  "meanings": [
+   "ခင်ပွန်း"
+  ],
+  "english": [
+   "husband"
+  ],
+  "aliases": [
+   "Ehemänner"
+  ],
+  "examples": [
+   {
+    "de": "Ihr Ehemann ist freundlich.",
+    "mm": "သူမရဲ့ ခင်ပွန်း ဖော်ရွေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ehefrau",
+  "german": "Ehefrau",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Ehefrauen",
+  "meanings": [
+   "ဇနီး"
+  ],
+  "english": [
+   "wife"
+  ],
+  "aliases": [
+   "Ehefrauen"
+  ],
+  "examples": [
+   {
+    "de": "Seine Ehefrau ist Lehrerin.",
+    "mm": "သူ့ ဇနီး ဆရာမပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "kuss",
+  "german": "Kuss",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Küsse",
+  "meanings": [
+   "နမ်းခြင်း"
+  ],
+  "english": [
+   "kiss"
+  ],
+  "aliases": [
+   "Küsse"
+  ],
+  "examples": [
+   {
+    "de": "Er gibt ihr einen Kuss.",
+    "mm": "သူ သူမကို နမ်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "braut",
+  "german": "Braut",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Bräute",
+  "meanings": [
+   "မင်္ဂလာဆောင်မိန်းမ",
+   "နှစ်ဦးသဘောတူနေသူ (မ)"
+  ],
+  "english": [
+   "bride"
+  ],
+  "aliases": [
+   "Bräute"
+  ],
+  "examples": [
+   {
+    "de": "Die Braut ist schön.",
+    "mm": "မင်္ဂလာဆောင်မိန်းမ လှပတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bräutigam",
+  "german": "Bräutigam",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Bräutigame",
+  "meanings": [
+   "မင်္ဂလာဆောင်ယောက်ျား",
+   "နှစ်ဦးသဘောတူနေသူ (ကျား)"
+  ],
+  "english": [
+   "groom"
+  ],
+  "aliases": [
+   "Bräutigame"
+  ],
+  "examples": [
+   {
+    "de": "Der Bräutigam wartet.",
+    "mm": "မင်္ဂလာဆောင်ယောက်ျား စောင့်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "laune",
+  "german": "Laune",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Launen",
+  "meanings": [
+   "စိတ်ထားပုံ",
+   "ခံစားချက်"
+  ],
+  "english": [
+   "mood",
+   "temper"
+  ],
+  "aliases": [
+   "Launen"
+  ],
+  "examples": [
+   {
+    "de": "Ich bin guter Laune.",
+    "mm": "ကျွန်တော် စိတ်ကောင်းနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schlafzimmer",
+  "german": "Schlafzimmer",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Schlafzimmer",
+  "meanings": [
+   "အိပ်ခန်း"
+  ],
+  "english": [
+   "bedroom"
+  ],
+  "aliases": [
+   "Schlafzimmer"
+  ],
+  "examples": [
+   {
+    "de": "Das Schlafzimmer ist groß.",
+    "mm": "အိပ်ခန်း ကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wohnzimmer",
+  "german": "Wohnzimmer",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Wohnzimmer",
+  "meanings": [
+   "မျက်နှာကျက်ခန်း",
+   "ဧည့်ခန်း"
+  ],
+  "english": [
+   "living room"
+  ],
+  "aliases": [
+   "Wohnzimmer"
+  ],
+  "examples": [
+   {
+    "de": "Wir sitzen im Wohnzimmer.",
+    "mm": "ကျွန်တော်တို့ မျက်နှာကျက်ခန်းမှာ ထိုင်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "badezimmer",
+  "german": "Badezimmer",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Badezimmer",
+  "meanings": [
+   "ရေချိုးခန်း"
+  ],
+  "english": [
+   "bathroom"
+  ],
+  "aliases": [
+   "Badezimmer"
+  ],
+  "examples": [
+   {
+    "de": "Das Badezimmer ist rechts.",
+    "mm": "ရေချိုးခန်း ညာဘက်မှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kühlschrank",
+  "german": "Kühlschrank",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Kühlschränke",
+  "meanings": [
+   "ရေခဲသေတ္တာ"
+  ],
+  "english": [
+   "fridge",
+   "refrigerator"
+  ],
+  "aliases": [
+   "Kühlschränke"
+  ],
+  "examples": [
+   {
+    "de": "Das Bier ist im Kühlschrank.",
+    "mm": "ဘီယာ ရေခဲသေတ္တာထဲ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "waschmaschine",
+  "german": "Waschmaschine",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Waschmaschinen",
+  "meanings": [
+   "အဝတ်လျှော်စက်"
+  ],
+  "english": [
+   "washing machine"
+  ],
+  "aliases": [
+   "Waschmaschinen"
+  ],
+  "examples": [
+   {
+    "de": "Die Waschmaschine ist kaputt.",
+    "mm": "အဝတ်လျှော်စက် ပျက်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "heizung",
+  "german": "Heizung",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Heizungen",
+  "meanings": [
+   "အပူပေးစနစ်"
+  ],
+  "english": [
+   "heating",
+   "radiator"
+  ],
+  "aliases": [
+   "Heizungen"
+  ],
+  "examples": [
+   {
+    "de": "Die Heizung ist an.",
+    "mm": "အပူပေးစနစ် ဖွင့်ထားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fernseher",
+  "german": "Fernseher",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Fernseher",
+  "meanings": [
+   "တီဗွီ",
+   "ရုပ်မြင်သံကြားစက်"
+  ],
+  "english": [
+   "television",
+   "TV"
+  ],
+  "aliases": [
+   "Fernseher"
+  ],
+  "examples": [
+   {
+    "de": "Der Fernseher ist neu.",
+    "mm": "တီဗွီ အသစ်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "spiegel",
+  "german": "Spiegel",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Spiegel",
+  "meanings": [
+   "မှန်"
+  ],
+  "english": [
+   "mirror"
+  ],
+  "aliases": [
+   "Spiegel"
+  ],
+  "examples": [
+   {
+    "de": "Sie schaut in den Spiegel.",
+    "mm": "သူမ မှန်ထဲ ကြည့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "teppich",
+  "german": "Teppich",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Teppiche",
+  "meanings": [
+   "ကော်ဇော"
+  ],
+  "english": [
+   "carpet",
+   "rug"
+  ],
+  "aliases": [
+   "Teppiche"
+  ],
+  "examples": [
+   {
+    "de": "Der Teppich ist weich.",
+    "mm": "ကော်ဇော ပျော့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "müll",
+  "german": "Müll",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "meanings": [
+   "အမှိုက်"
+  ],
+  "english": [
+   "rubbish",
+   "garbage",
+   "trash"
+  ],
+  "examples": [
+   {
+    "de": "Wirf den Müll weg.",
+    "mm": "အမှိုက်ကို ပစ်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "dusche",
+  "german": "Dusche",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Duschen",
+  "meanings": [
+   "ရေချိုးပိုက်",
+   "ရေပန်းသောက်ချိုး"
+  ],
+  "english": [
+   "shower"
+  ],
+  "aliases": [
+   "Duschen"
+  ],
+  "examples": [
+   {
+    "de": "Ich nehme eine Dusche.",
+    "mm": "ကျွန်တော် ရေချိုးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "möbel",
+  "german": "Möbel",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "meanings": [
+   "ပရိဘောဂ"
+  ],
+  "english": [
+   "furniture"
+  ],
+  "examples": [
+   {
+    "de": "Die Möbel sind teuer.",
+    "mm": "ပရိဘောဂ ဈေးကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "führerschein",
+  "german": "Führerschein",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Führerscheine",
+  "meanings": [
+   "ယာဉ်မောင်းလိုင်စင်"
+  ],
+  "english": [
+   "driving licence",
+   "driver’s license"
+  ],
+  "aliases": [
+   "Führerscheine"
+  ],
+  "examples": [
+   {
+    "de": "Ich habe meinen Führerschein.",
+    "mm": "ကျွန်တော်မှာ ယာဉ်မောင်းလိုင်စင် ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "tankstelle",
+  "german": "Tankstelle",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Tankstellen",
+  "meanings": [
+   "လောင်စာဆီဆိုင်",
+   "ဆီဆိုင်"
+  ],
+  "english": [
+   "petrol station",
+   "gas station"
+  ],
+  "aliases": [
+   "Tankstellen"
+  ],
+  "examples": [
+   {
+    "de": "Die Tankstelle ist um die Ecke.",
+    "mm": "ဆီဆိုင် ထောင့်ကွေ့မှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "autobahn",
+  "german": "Autobahn",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Autobahnen",
+  "meanings": [
+   "အမြန်လမ်း",
+   "မောင်တားလမ်းမ"
+  ],
+  "english": [
+   "motorway",
+   "highway",
+   "freeway"
+  ],
+  "aliases": [
+   "Autobahnen"
+  ],
+  "examples": [
+   {
+    "de": "Er fährt auf der Autobahn.",
+    "mm": "သူ အမြန်လမ်းမှာ မောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ampel",
+  "german": "Ampel",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Ampeln",
+  "meanings": [
+   "မီးပွိုင့်"
+  ],
+  "english": [
+   "traffic light"
+  ],
+  "aliases": [
+   "Ampeln"
+  ],
+  "examples": [
+   {
+    "de": "Die Ampel ist rot.",
+    "mm": "မီးပွိုင့် အနီမီးပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "stau",
+  "german": "Stau",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Staus",
+  "meanings": [
+   "ယာဉ်ကြောပိတ်ဆို့မှု"
+  ],
+  "english": [
+   "traffic jam"
+  ],
+  "aliases": [
+   "Staus"
+  ],
+  "examples": [
+   {
+    "de": "Es gibt einen Stau.",
+    "mm": "ယာဉ်ကြောပိတ်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unfall",
+  "german": "Unfall",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Unfälle",
+  "meanings": [
+   "မတော်တဆမှု",
+   "အသေအဆုံး"
+  ],
+  "english": [
+   "accident"
+  ],
+  "aliases": [
+   "Unfälle"
+  ],
+  "examples": [
+   {
+    "de": "Es gab einen Unfall.",
+    "mm": "မတော်တဆမှု ဖြစ်ခဲ့တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fahrkarte",
+  "german": "Fahrkarte",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Fahrkarten",
+  "meanings": [
+   "လက်မှတ်",
+   "ခရီးလက်မှတ်"
+  ],
+  "english": [
+   "ticket",
+   "travel ticket"
+  ],
+  "aliases": [
+   "Fahrkarten"
+  ],
+  "examples": [
+   {
+    "de": "Ich kaufe eine Fahrkarte.",
+    "mm": "ကျွန်တော် လက်မှတ် ဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "u-bahn",
+  "german": "U-Bahn",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "U-Bahnen",
+  "meanings": [
+   "မြေအောက်ရထား"
+  ],
+  "english": [
+   "underground",
+   "metro",
+   "subway"
+  ],
+  "aliases": [
+   "U-Bahnen"
+  ],
+  "examples": [
+   {
+    "de": "Ich fahre mit der U-Bahn.",
+    "mm": "ကျွန်တော် မြေအောက်ရထားနဲ့ သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "straßenbahn",
+  "german": "Straßenbahn",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Straßenbahnen",
+  "meanings": [
+   "ထရမ်းကား",
+   "လမ်းမပေါ်ရထားငယ်"
+  ],
+  "english": [
+   "tram",
+   "streetcar"
+  ],
+  "aliases": [
+   "Straßenbahnen"
+  ],
+  "examples": [
+   {
+    "de": "Die Straßenbahn kommt.",
+    "mm": "ထရမ်းကား လာနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sehenswürdigkeit",
+  "german": "Sehenswürdigkeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Sehenswürdigkeiten",
+  "meanings": [
+   "ကြည့်ရှုစရာနေရာ",
+   "နာမည်ကျော်နေရာ"
+  ],
+  "english": [
+   "sight",
+   "attraction",
+   "landmark"
+  ],
+  "aliases": [
+   "Sehenswürdigkeiten"
+  ],
+  "examples": [
+   {
+    "de": "Berlin hat viele Sehenswürdigkeiten.",
+    "mm": "ဘာလင်မှာ ကြည့်ရှုစရာ အများကြီး ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unterkunft",
+  "german": "Unterkunft",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Unterkünfte",
+  "meanings": [
+   "တည်းခိုခန်း",
+   "နေစရာ"
+  ],
+  "english": [
+   "accommodation",
+   "lodging"
+  ],
+  "aliases": [
+   "Unterkünfte"
+  ],
+  "examples": [
+   {
+    "de": "Ich suche eine Unterkunft.",
+    "mm": "ကျွန်တော် တည်းခိုခန်း ရှာနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lebensmittel",
+  "german": "Lebensmittel",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "meanings": [
+   "စားသောက်ကုန်"
+  ],
+  "english": [
+   "groceries",
+   "food",
+   "provisions"
+  ],
+  "examples": [
+   {
+    "de": "Ich kaufe Lebensmittel.",
+    "mm": "ကျွန်တော် စားသောက်ကုန် ဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wolke",
+  "german": "Wolke",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Wolken",
+  "meanings": [
+   "တိမ်"
+  ],
+  "english": [
+   "cloud"
+  ],
+  "aliases": [
+   "Wolken"
+  ],
+  "examples": [
+   {
+    "de": "Die Wolken sind dunkel.",
+    "mm": "တိမ်တွေ မဲနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "jahreszeit",
+  "german": "Jahreszeit",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Jahreszeiten",
+  "meanings": [
+   "ရာသီ"
+  ],
+  "english": [
+   "season"
+  ],
+  "aliases": [
+   "Jahreszeiten"
+  ],
+  "examples": [
+   {
+    "de": "Was ist deine Lieblingszeit?",
+    "mm": "မင်းနှစ်သက်တဲ့ ရာသီ ဘာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "stern",
+  "german": "Stern",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Sterne",
+  "meanings": [
+   "ကြယ်"
+  ],
+  "english": [
+   "star"
+  ],
+  "aliases": [
+   "Sterne"
+  ],
+  "examples": [
+   {
+    "de": "Die Sterne sind schön.",
+    "mm": "ကြယ်တွေ လှပတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "klima",
+  "german": "Klima",
+  "article": "das",
+  "type": "noun",
+  "cefr": "B1",
+  "meanings": [
+   "ရာသီဥတု",
+   "မိုးလေဝသ"
+  ],
+  "english": [
+   "climate"
+  ],
+  "examples": [
+   {
+    "de": "Das Klima ändert sich.",
+    "mm": "ရာသီဥတု ပြောင်းလဲနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "apotheke",
+  "german": "Apotheke",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Apotheken",
+  "meanings": [
+   "ဆေးဆိုင်"
+  ],
+  "english": [
+   "pharmacy",
+   "chemist"
+  ],
+  "aliases": [
+   "Apotheken"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe zur Apotheke.",
+    "mm": "ကျွန်တော် ဆေးဆိုင်ကို သွားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "rezept",
+  "german": "Rezept",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Rezepte",
+  "meanings": [
+   "ဆရာဝန်စာကြောင်း",
+   "ချက်ပြုတ်နည်း"
+  ],
+  "english": [
+   "prescription",
+   "recipe"
+  ],
+  "aliases": [
+   "Rezepte"
+  ],
+  "examples": [
+   {
+    "de": "Ich brauche ein Rezept.",
+    "mm": "ကျွန်တော် ဆရာဝန်စာကြောင်း လိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "notfall",
+  "german": "Notfall",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Notfälle",
+  "meanings": [
+   "အရေးပေါ်အခြေအနေ"
+  ],
+  "english": [
+   "emergency"
+  ],
+  "aliases": [
+   "Notfälle"
+  ],
+  "examples": [
+   {
+    "de": "Ruf im Notfall an.",
+    "mm": "အရေးပေါ်မှာ ဖုန်းဆက်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "kopf",
+  "german": "Kopf",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Köpfe",
+  "meanings": [
+   "ခေါင်း"
+  ],
+  "english": [
+   "head"
+  ],
+  "aliases": [
+   "Köpfe"
+  ],
+  "examples": [
+   {
+    "de": "Mein Kopf tut weh.",
+    "mm": "ကျွန်တော် ခေါင်းကိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zahn",
+  "german": "Zahn",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Zähne",
+  "meanings": [
+   "သွား"
+  ],
+  "english": [
+   "tooth"
+  ],
+  "aliases": [
+   "Zähne"
+  ],
+  "examples": [
+   {
+    "de": "Putz deine Zähne!",
+    "mm": "သွားတိုက်ပါ!"
+   }
+  ]
+ },
+ {
+  "id": "hand",
+  "german": "Hand",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Hände",
+  "meanings": [
+   "လက်"
+  ],
+  "english": [
+   "hand"
+  ],
+  "aliases": [
+   "Hände"
+  ],
+  "examples": [
+   {
+    "de": "Wasch deine Hände.",
+    "mm": "လက် ဆေးပါ။"
+   }
+  ]
+ },
+ {
+  "id": "auge",
+  "german": "Auge",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Augen",
+  "meanings": [
+   "မျက်လုံး"
+  ],
+  "english": [
+   "eye"
+  ],
+  "aliases": [
+   "Augen"
+  ],
+  "examples": [
+   {
+    "de": "Sie hat blaue Augen.",
+    "mm": "သူမရဲ့ မျက်လုံးက အပြာရောင်ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "ohr",
+  "german": "Ohr",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Ohren",
+  "meanings": [
+   "နား"
+  ],
+  "english": [
+   "ear"
+  ],
+  "aliases": [
+   "Ohren"
+  ],
+  "examples": [
+   {
+    "de": "Mein Ohr tut weh.",
+    "mm": "ကျွန်တော့် နား နာနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nase",
+  "german": "Nase",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Nasen",
+  "meanings": [
+   "နှာခေါင်း"
+  ],
+  "english": [
+   "nose"
+  ],
+  "aliases": [
+   "Nasen"
+  ],
+  "examples": [
+   {
+    "de": "Meine Nase läuft.",
+    "mm": "ကျွန်တော့် နှာရည် ယိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mund",
+  "german": "Mund",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Münder",
+  "meanings": [
+   "ပါးစပ်"
+  ],
+  "english": [
+   "mouth"
+  ],
+  "aliases": [
+   "Münder"
+  ],
+  "examples": [
+   {
+    "de": "Öffne den Mund.",
+    "mm": "ပါးစပ် ဖွင့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "fuss",
+  "german": "Fuß",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Füße",
+  "meanings": [
+   "ခြေထောက်"
+  ],
+  "english": [
+   "foot"
+  ],
+  "aliases": [
+   "Füße"
+  ],
+  "examples": [
+   {
+    "de": "Mein Fuß tut weh.",
+    "mm": "ကျွန်တော့် ခြေထောက် နာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bauch",
+  "german": "Bauch",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Bäuche",
+  "meanings": [
+   "ဗိုက်",
+   "ဝမ်း"
+  ],
+  "english": [
+   "stomach",
+   "belly"
+  ],
+  "aliases": [
+   "Bäuche"
+  ],
+  "examples": [
+   {
+    "de": "Mein Bauch tut weh.",
+    "mm": "ကျွန်တော့် ဗိုက် နာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ruecken",
+  "german": "Rücken",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Rücken",
+  "meanings": [
+   "ကျောပိုင်း"
+  ],
+  "english": [
+   "back"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Mein Rücken schmerzt.",
+    "mm": "ကျွန်တော့် ကျောနာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "finger",
+  "german": "Finger",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Finger",
+  "meanings": [
+   "လက်ချောင်း"
+  ],
+  "english": [
+   "finger"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich habe zehn Finger.",
+    "mm": "ကျွန်တော် လက်ချောင်း ဆယ်ချောင်း ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "reis",
+  "german": "Reis",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ထမင်း",
+   "ဆန်"
+  ],
+  "english": [
+   "rice"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich esse gern Reis.",
+    "mm": "ကျွန်တော် ထမင်း ကြိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "fleisch",
+  "german": "Fleisch",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "အသား"
+  ],
+  "english": [
+   "meat"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Er isst kein Fleisch.",
+    "mm": "သူ အသား မစားဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "fisch",
+  "german": "Fisch",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Fische",
+  "meanings": [
+   "ငါး"
+  ],
+  "english": [
+   "fish"
+  ],
+  "aliases": [
+   "Fische"
+  ],
+  "examples": [
+   {
+    "de": "Ich esse gern Fisch.",
+    "mm": "ကျွန်တော် ငါး ကြိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gemuese",
+  "german": "Gemüse",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "ဟင်းသီးဟင်းရွက်"
+  ],
+  "english": [
+   "vegetables"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Iss mehr Gemüse!",
+    "mm": "ဟင်းသီးဟင်းရွက် ပိုစားပါ!"
+   }
+  ]
+ },
+ {
+  "id": "obst",
+  "german": "Obst",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "သစ်သီးဝလံ"
+  ],
+  "english": [
+   "fruit"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Obst ist gesund.",
+    "mm": "သစ်သီးဝလံ ကျန်းမာရေးကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "suppe",
+  "german": "Suppe",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Suppen",
+  "meanings": [
+   "ဟင်းချို",
+   "ဟင်း"
+  ],
+  "english": [
+   "soup"
+  ],
+  "aliases": [
+   "Suppen"
+  ],
+  "examples": [
+   {
+    "de": "Die Suppe ist heiß.",
+    "mm": "ဟင်းချို ပူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kuchen",
+  "german": "Kuchen",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Kuchen",
+  "meanings": [
+   "ကိတ်မုန့်"
+  ],
+  "english": [
+   "cake"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich backe einen Kuchen.",
+    "mm": "ကျွန်တော် ကိတ်မုန့် ဖုတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "tee",
+  "german": "Tee",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "လက်ဖက်ရည်"
+  ],
+  "english": [
+   "tea"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich trinke Tee.",
+    "mm": "ကျွန်တော် လက်ဖက်ရည် သောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "milch",
+  "german": "Milch",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "meanings": [
+   "နို့"
+  ],
+  "english": [
+   "milk"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich trinke Milch.",
+    "mm": "ကျွန်တော် နို့ သောက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hemd",
+  "german": "Hemd",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Hemden",
+  "meanings": [
+   "ရှပ်အင်္ကျီ"
+  ],
+  "english": [
+   "shirt"
+  ],
+  "aliases": [
+   "Hemden"
+  ],
+  "examples": [
+   {
+    "de": "Er trägt ein weißes Hemd.",
+    "mm": "သူ အဖြူရောင် ရှပ်အင်္ကျီ ဝတ်ထားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hose",
+  "german": "Hose",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Hosen",
+  "meanings": [
+   "ဘောင်းဘီ"
+  ],
+  "english": [
+   "trousers",
+   "pants"
+  ],
+  "aliases": [
+   "Hosen"
+  ],
+  "examples": [
+   {
+    "de": "Ich kaufe eine neue Hose.",
+    "mm": "ကျွန်တော် ဘောင်းဘီသစ် ဝယ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "rock",
+  "german": "Rock",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Röcke",
+  "meanings": [
+   "စကပ်"
+  ],
+  "english": [
+   "skirt"
+  ],
+  "aliases": [
+   "Röcke"
+  ],
+  "examples": [
+   {
+    "de": "Sie trägt einen roten Rock.",
+    "mm": "သူမ အနီရောင် စကပ် ဝတ်ထားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "jacke",
+  "german": "Jacke",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Jacken",
+  "meanings": [
+   "ဂျာကင်",
+   "အင်္ကျီပြင်"
+  ],
+  "english": [
+   "jacket"
+  ],
+  "aliases": [
+   "Jacken"
+  ],
+  "examples": [
+   {
+    "de": "Zieh die Jacke an!",
+    "mm": "ဂျာကင် ဝတ်ပါ!"
+   }
+  ]
+ },
+ {
+  "id": "schuhe",
+  "german": "Schuhe",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Schuhe",
+  "meanings": [
+   "ဖိနပ်"
+  ],
+  "english": [
+   "shoes"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Meine Schuhe sind neu.",
+    "mm": "ကျွန်တော့် ဖိနပ် သစ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "socken",
+  "german": "Socken",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Socken",
+  "meanings": [
+   "အောက်ခံဂျာဗီ",
+   "ခြေအိတ်"
+  ],
+  "english": [
+   "socks"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich trage weiße Socken.",
+    "mm": "ကျွန်တော် အဖြူရောင် ခြေအိတ် ဝတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "mantel",
+  "german": "Mantel",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Mäntel",
+  "meanings": [
+   "အပြင်ကုတ်",
+   "ကုတ်အင်္ကျီ"
+  ],
+  "english": [
+   "coat",
+   "overcoat"
+  ],
+  "aliases": [
+   "Mäntel"
+  ],
+  "examples": [
+   {
+    "de": "Im Winter trage ich einen Mantel.",
+    "mm": "ဆောင်းတွင်း ကုတ်အင်္ကျီ ဝတ်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kleid",
+  "german": "Kleid",
+  "article": "das",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Kleider",
+  "meanings": [
+   "ဝတ်စုံ",
+   "ဝတ်ရုံ"
+  ],
+  "english": [
+   "dress"
+  ],
+  "aliases": [
+   "Kleider"
+  ],
+  "examples": [
+   {
+    "de": "Sie trägt ein schönes Kleid.",
+    "mm": "သူမ လှသော ဝတ်စုံ ဝတ်ထားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "stunde",
+  "german": "Stunde",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Stunden",
+  "meanings": [
+   "နာရီ (အချိန်)"
+  ],
+  "english": [
+   "hour"
+  ],
+  "aliases": [
+   "Stunden"
+  ],
+  "examples": [
+   {
+    "de": "Ich warte eine Stunde.",
+    "mm": "ကျွန်တော် တစ်နာရီ စောင့်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "minute",
+  "german": "Minute",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Minuten",
+  "meanings": [
+   "မိနစ်"
+  ],
+  "english": [
+   "minute"
+  ],
+  "aliases": [
+   "Minuten"
+  ],
+  "examples": [
+   {
+    "de": "Warte fünf Minuten.",
+    "mm": "မိနစ် ငါးမိနစ် စောင့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "sekunde",
+  "german": "Sekunde",
+  "article": "die",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Sekunden",
+  "meanings": [
+   "စက္ကန့်"
+  ],
+  "english": [
+   "second"
+  ],
+  "aliases": [
+   "Sekunden"
+  ],
+  "examples": [
+   {
+    "de": "Einen Moment – nur eine Sekunde!",
+    "mm": "ခဏလေး - တစ်စက္ကန့်ပဲ!"
+   }
+  ]
+ },
+ {
+  "id": "jahrhundert",
+  "german": "Jahrhundert",
+  "article": "das",
+  "type": "noun",
+  "cefr": "B1",
+  "plural": "Jahrhunderte",
+  "meanings": [
+   "ရာစုနှစ်"
+  ],
+  "english": [
+   "century"
+  ],
+  "aliases": [
+   "Jahrhunderte"
+  ],
+  "examples": [
+   {
+    "de": "Im 21. Jahrhundert leben wir.",
+    "mm": "ကျွန်တော်တို့ ၂၁ ရာစုနှစ်မှာ နေထိုင်ကြတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "euro",
+  "german": "Euro",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Euro",
+  "meanings": [
+   "ယူရို (ငွေကြေး)"
+  ],
+  "english": [
+   "euro"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das kostet fünf Euro.",
+    "mm": "ဒါ ယူရို ငါးဆယ် တန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "cent",
+  "german": "Cent",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A1",
+  "plural": "Cent",
+  "meanings": [
+   "ဆင့် (ငွေကြေး)"
+  ],
+  "english": [
+   "cent"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das kostet 50 Cent.",
+    "mm": "ဒါ ၅၀ ဆင့် တန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "preis",
+  "german": "Preis",
+  "article": "der",
+  "type": "noun",
+  "cefr": "A2",
+  "plural": "Preise",
+  "meanings": [
+   "ဈေးနှုန်း",
+   "ဆု"
+  ],
+  "english": [
+   "price",
+   "prize"
+  ],
+  "aliases": [
+   "Preise"
+  ],
+  "examples": [
+   {
+    "de": "Was ist der Preis?",
+    "mm": "ဈေးနှုန်း ဘယ်လောက်လဲ?"
+   }
+  ]
+ }
+]

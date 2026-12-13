@@ -1,0 +1,1101 @@
+[
+ {
+  "id": "lange-haare",
+  "german": "lange Haare",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ဆံပင်ရှည်"
+  ],
+  "english": [
+   "long hair"
+  ],
+  "examples": [
+   {
+    "de": "Sie hat lange Haare.",
+    "mm": "သူမ ဆံပင်ရှည်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "kurze-haare",
+  "german": "kurze Haare",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ဆံပင်တို"
+  ],
+  "english": [
+   "short hair"
+  ],
+  "examples": [
+   {
+    "de": "Er hat kurze Haare.",
+    "mm": "သူ ဆံပင်တိုတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "verheiratet-sein",
+  "german": "verheiratet sein",
+  "type": "phrase",
+  "cefr": "A2",
+  "meanings": [
+   "အိမ်ထောင်ရှိခြင်း"
+  ],
+  "english": [
+   "to be married"
+  ],
+  "examples": [
+   {
+    "de": "Sie sind verheiratet.",
+    "mm": "သူတို့ အိမ်ထောင်ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sich-scheiden-lassen",
+  "german": "sich scheiden lassen",
+  "type": "phrase",
+  "cefr": "B1",
+  "meanings": [
+   "ကွာရှင်းသည်"
+  ],
+  "english": [
+   "to get divorced"
+  ],
+  "examples": [
+   {
+    "de": "Sie lassen sich scheiden.",
+    "mm": "သူတို့ ကွာရှင်းကြတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gesundheit-phrase",
+  "german": "Gesundheit!",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ကျန်းမာပါစေ!"
+  ],
+  "english": [
+   "Bless you!",
+   "Cheers!"
+  ],
+  "examples": [
+   {
+    "de": "Gesundheit!",
+    "mm": "ကျန်းမာပါစေ!"
+   }
+  ]
+ },
+ {
+  "id": "guten-morgen",
+  "german": "Guten Morgen",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "မင်္ဂလာနံနက်ခင်းပါ"
+  ],
+  "english": [
+   "Good morning"
+  ],
+  "examples": [
+   {
+    "de": "Guten Morgen!",
+    "mm": "မင်္ဂလာနံနက်ခင်းပါ!"
+   }
+  ]
+ },
+ {
+  "id": "guten-tag",
+  "german": "Guten Tag",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "မင်္ဂလာနေ့လည်ပါ"
+  ],
+  "english": [
+   "Good day",
+   "Hello"
+  ],
+  "examples": [
+   {
+    "de": "Guten Tag!",
+    "mm": "မင်္ဂလာပါ!"
+   }
+  ]
+ },
+ {
+  "id": "guten-abend",
+  "german": "Guten Abend",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "မင်္ဂလာညနေပါ"
+  ],
+  "english": [
+   "Good evening"
+  ],
+  "examples": [
+   {
+    "de": "Guten Abend!",
+    "mm": "မင်္ဂလာညနေပါ!"
+   }
+  ]
+ },
+ {
+  "id": "auf-wiedersehen",
+  "german": "Auf Wiedersehen",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ဂုဒ်ဘိုင်း",
+   "သွားတော့မယ်"
+  ],
+  "english": [
+   "Goodbye"
+  ],
+  "examples": [
+   {
+    "de": "Auf Wiedersehen!",
+    "mm": "ဂုဒ်ဘိုင်း!"
+   }
+  ]
+ },
+ {
+  "id": "bitte",
+  "german": "Bitte",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ကျေးဇူးပြု၍",
+   "ကျေးဇူးပြုပြီးတော့"
+  ],
+  "english": [
+   "please",
+   "you’re welcome"
+  ],
+  "examples": [
+   {
+    "de": "Bitte schön!",
+    "mm": "ကြိုဆိုပါတယ်!"
+   }
+  ]
+ },
+ {
+  "id": "danke",
+  "german": "Danke",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "ကျေးဇူးတင်ပါတယ်"
+  ],
+  "english": [
+   "Thank you",
+   "Thanks"
+  ],
+  "examples": [
+   {
+    "de": "Danke sehr!",
+    "mm": "အများကြီး ကျေးဇူးတင်ပါတယ်!"
+   }
+  ]
+ },
+ {
+  "id": "entschuldigung",
+  "german": "Entschuldigung",
+  "type": "phrase",
+  "cefr": "A1",
+  "meanings": [
+   "တောင်းပန်ပါတယ်",
+   "ဆောရီး"
+  ],
+  "english": [
+   "Excuse me",
+   "Sorry"
+  ],
+  "examples": [
+   {
+    "de": "Entschuldigung, wo ist der Bahnhof?",
+    "mm": "ခွင့်လွှတ်ပါ၊ ဘူတာ ဘယ်မှာလဲ။"
+   }
+  ]
+ },
+ {
+  "id": "jetzt",
+  "german": "jetzt",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ယခု",
+   "အခု"
+  ],
+  "english": [
+   "now"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich komme jetzt.",
+    "mm": "ကျွန်တော် အခု လာပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "heute",
+  "german": "heute",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ဒီနေ့"
+  ],
+  "english": [
+   "today"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Heute ist Montag.",
+    "mm": "ဒီနေ့ တနင်္လာနေ့ပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "morgen",
+  "german": "morgen",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "မနက်ဖြန်"
+  ],
+  "english": [
+   "tomorrow"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich komme morgen.",
+    "mm": "ကျွန်တော် မနက်ဖြန် လာမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gestern",
+  "german": "gestern",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "မနေ့က"
+  ],
+  "english": [
+   "yesterday"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Gestern war es heiß.",
+    "mm": "မနေ့က ပူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "immer",
+  "german": "immer",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "အမြဲ",
+   "အမြဲတမ်း"
+  ],
+  "english": [
+   "always"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Er ist immer pünktlich.",
+    "mm": "သူ အမြဲ အချိန်မှန်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nie",
+  "german": "nie",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "တစ်ခါမှ မ-",
+   "ဘယ်တော့မှ မ-"
+  ],
+  "english": [
+   "never"
+  ],
+  "aliases": [
+   "niemals"
+  ],
+  "examples": [
+   {
+    "de": "Ich gehe nie dorthin.",
+    "mm": "ကျွန်တော် ဒီနေရာကို တစ်ခါမှ မသွားဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "manchmal",
+  "german": "manchmal",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "တစ်ခါတစ်ရံ",
+   "တစ်ခါတလေ"
+  ],
+  "english": [
+   "sometimes"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Manchmal esse ich Pizza.",
+    "mm": "တစ်ခါတလေ ပီဇာစားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "oft",
+  "german": "oft",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "မကြာခဏ",
+   "အများကြီး"
+  ],
+  "english": [
+   "often",
+   "frequently"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich rufe oft an.",
+    "mm": "ကျွန်တော် မကြာခဏ ဖုန်းဆက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "selten",
+  "german": "selten",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ရှားရှားပါးပါး",
+   "နည်းနည်းပဲ"
+  ],
+  "english": [
+   "rarely",
+   "seldom"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Er kommt selten.",
+    "mm": "သူ ရှားရှားပါးပါးသာ လာတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "bald",
+  "german": "bald",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "မကြာမီ",
+   "အလျင်အမြန်"
+  ],
+  "english": [
+   "soon"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich komme bald.",
+    "mm": "ကျွန်တော် မကြာမီ လာမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "schon",
+  "german": "schon",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ရပြီ",
+   "ဘယ်တော့ကတည်းက"
+  ],
+  "english": [
+   "already",
+   "yet"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich habe schon gegessen.",
+    "mm": "ကျွန်တော် ထမင်းစားပြီးပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "noch",
+  "german": "noch",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "သေးဆဲ",
+   "ဆဲဆဲ"
+  ],
+  "english": [
+   "still",
+   "yet"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Er schläft noch.",
+    "mm": "သူ အိပ်နေဆဲပဲ။"
+   }
+  ]
+ },
+ {
+  "id": "erst",
+  "german": "erst",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ပထမဦးဆုံး",
+   "ကြာမှ"
+  ],
+  "english": [
+   "first",
+   "only then",
+   "not until"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich esse erst, dann gehe ich.",
+    "mm": "ကျွန်တော် ထမင်းစားဦးမယ်၊ ပြီးမှ သွားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dann",
+  "german": "dann",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ထို့နောက်",
+   "ဒါဆိုရင်"
+  ],
+  "english": [
+   "then",
+   "after that"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich lerne, dann schlafe ich.",
+    "mm": "ကျွန်တော် လေ့လာမယ်၊ ထို့နောက် အိပ်မယ်။"
+   }
+  ]
+ },
+ {
+  "id": "danach",
+  "german": "danach",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ထို့နောက်",
+   "အဲ့ဒီနောက်"
+  ],
+  "english": [
+   "after that",
+   "afterwards"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Wir essen, danach gehen wir.",
+    "mm": "ကျွန်တော်တို့ ထမင်းစားပြီး ထို့နောက် သွားမယ်။"
+   }
+  ]
+ },
+ {
+  "id": "hier",
+  "german": "hier",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ဒီမှာ",
+   "ဤနေရာတွင်"
+  ],
+  "english": [
+   "here"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich bin hier.",
+    "mm": "ကျွန်တော် ဒီမှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "dort",
+  "german": "dort",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "အဲ့ဒီမှာ",
+   "ထိုနေရာတွင်"
+  ],
+  "english": [
+   "there"
+  ],
+  "aliases": [
+   "da"
+  ],
+  "examples": [
+   {
+    "de": "Er wartet dort.",
+    "mm": "သူ အဲ့ဒီမှာ စောင့်နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "oben",
+  "german": "oben",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "အထက်မှာ",
+   "အပေါ်မှာ"
+  ],
+  "english": [
+   "above",
+   "upstairs",
+   "up"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das Buch liegt oben.",
+    "mm": "စာအုပ် အပေါ်မှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "unten",
+  "german": "unten",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "အောက်မှာ",
+   "အပေါ်မဟုတ်"
+  ],
+  "english": [
+   "below",
+   "downstairs",
+   "down"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Warte unten.",
+    "mm": "အောက်မှာ စောင့်ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "links",
+  "german": "links",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ဘယ်ဘက်မှာ"
+  ],
+  "english": [
+   "on the left",
+   "to the left"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Biegen Sie links ab.",
+    "mm": "ဘယ်ဘက်သို့ ကွေ့ပါ။"
+   }
+  ]
+ },
+ {
+  "id": "rechts",
+  "german": "rechts",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ညာဘက်မှာ"
+  ],
+  "english": [
+   "on the right",
+   "to the right"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das Café ist rechts.",
+    "mm": "ကဖေးဆိုင် ညာဘက်မှာ ရှိတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "überall",
+  "german": "überall",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "နေရာတိုင်းမှာ",
+   "ဘယ်နေရာမှာမဆို"
+  ],
+  "english": [
+   "everywhere"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Sie ist überall bekannt.",
+    "mm": "သူမ နေရာတိုင်းမှာ လူသိများတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "nirgendwo",
+  "german": "nirgendwo",
+  "type": "adverb",
+  "cefr": "B1",
+  "meanings": [
+   "ဘယ်နေရာမှာမှ မ-"
+  ],
+  "english": [
+   "nowhere"
+  ],
+  "aliases": [
+   "nirgends"
+  ],
+  "examples": [
+   {
+    "de": "Ich finde es nirgendwo.",
+    "mm": "ကျွန်တော် ဘယ်နေရာမှာမှ မတွေ့ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "draußen",
+  "german": "draußen",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ပြင်ပမှာ",
+   "အပြင်မှာ"
+  ],
+  "english": [
+   "outside"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Die Kinder spielen draußen.",
+    "mm": "ကလေးတွေ အပြင်မှာ ကစားနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "drinnen",
+  "german": "drinnen",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "အတွင်းမှာ",
+   "အိမ်ထဲမှာ"
+  ],
+  "english": [
+   "inside",
+   "indoors"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Es ist warm drinnen.",
+    "mm": "အတွင်းမှာ နွေးနေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "sehr",
+  "german": "sehr",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "အရမ်း",
+   "သိပ်"
+  ],
+  "english": [
+   "very",
+   "very much"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich bin sehr müde.",
+    "mm": "ကျွန်တော် အရမ်း ပင်ပန်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zu",
+  "german": "zu",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "လွန်ကဲသော",
+   "အလွန်အကျွံ"
+  ],
+  "english": [
+   "too",
+   "too much"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das ist zu teuer.",
+    "mm": "ဒါ အလွန်ကြီး ဈေးကြီးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "ziemlich",
+  "german": "ziemlich",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "တော်တော်",
+   "အတော်အသင့်"
+  ],
+  "english": [
+   "quite",
+   "fairly",
+   "rather"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Es ist ziemlich kalt.",
+    "mm": "တော်တော် အေးတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "genug",
+  "german": "genug",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "လောက်သည်",
+   "လုံလောက်သည်"
+  ],
+  "english": [
+   "enough"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das ist genug.",
+    "mm": "ဒါ လုံလောက်ပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "kaum",
+  "german": "kaum",
+  "type": "adverb",
+  "cefr": "B1",
+  "meanings": [
+   "မဆိုသလောက်",
+   "ခက်ခဲစွာ"
+  ],
+  "english": [
+   "hardly",
+   "barely",
+   "scarcely"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich kann kaum schlafen.",
+    "mm": "ကျွန်တော် မဆိုသလောက် အိပ်မပျော်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "fast",
+  "german": "fast",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "နီးပါး",
+   "မနည်းမနည်း"
+  ],
+  "english": [
+   "almost",
+   "nearly"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich bin fast fertig.",
+    "mm": "ကျွန်တော် နီးပါး ပြီးပြီ။"
+   }
+  ]
+ },
+ {
+  "id": "ganz",
+  "german": "ganz",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "လုံးဝ",
+   "ဆုံးဝဲ"
+  ],
+  "english": [
+   "completely",
+   "quite",
+   "entirely"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das ist ganz einfach.",
+    "mm": "ဒါ လုံးဝ လွယ်ကူတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gar-nicht",
+  "german": "gar nicht",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "လုံးဝ မ-",
+   "တစ်ခါမှ မ-"
+  ],
+  "english": [
+   "not at all"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das gefällt mir gar nicht.",
+    "mm": "ဒါ ကျွန်တော် လုံးဝ မကြိုက်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "besonders",
+  "german": "besonders",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "အထူးသဖြင့်",
+   "တောင်မက"
+  ],
+  "english": [
+   "especially",
+   "particularly"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich mag besonders Schokolade.",
+    "mm": "ကျွန်တော် ချောကလတ်ကို အထူးသဖြင့် ကြိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "wirklich",
+  "german": "wirklich",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "တကယ်ပဲ",
+   "အမှန်ပင်"
+  ],
+  "english": [
+   "really",
+   "truly"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das ist wirklich gut.",
+    "mm": "ဒါ တကယ်ပဲ ကောင်းတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "gern",
+  "german": "gern",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ဝမ်းမြောက်စွာ",
+   "စိတ်ကြိုက်"
+  ],
+  "english": [
+   "gladly",
+   "with pleasure",
+   "like to"
+  ],
+  "aliases": [
+   "gerne"
+  ],
+  "examples": [
+   {
+    "de": "Ich helfe gern.",
+    "mm": "ကျွန်တော် ဝမ်းမြောက်စွာ ကူညီတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "lieber",
+  "german": "lieber",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "ပိုကြိုက်သည်",
+   "ဦးစားပေးသည်"
+  ],
+  "english": [
+   "rather",
+   "preferably"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich trinke lieber Tee.",
+    "mm": "ကျွန်တော် လက်ဖက်ရည်ကို ပိုကြိုက်တယ်။"
+   }
+  ]
+ },
+ {
+  "id": "am-liebsten",
+  "german": "am liebsten",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "အကြိုက်ဆုံး"
+  ],
+  "english": [
+   "most of all",
+   "best of all"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Am liebsten esse ich Pizza.",
+    "mm": "ကျွန်တော် ပီဇာကို အကြိုက်ဆုံး စားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "zusammen",
+  "german": "zusammen",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "အတူတကွ",
+   "ပူးပေါင်းပြီး"
+  ],
+  "english": [
+   "together"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Wir essen zusammen.",
+    "mm": "ကျွန်တော်တို့ အတူတကွ ထမင်းစားတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "allein",
+  "german": "allein",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "တစ်ယောက်တည်း",
+   "ကိုယ်တိုင်"
+  ],
+  "english": [
+   "alone",
+   "by oneself"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Ich wohne allein.",
+    "mm": "ကျွန်တော် တစ်ယောက်တည်း နေတယ်။"
+   }
+  ]
+ },
+ {
+  "id": "leider",
+  "german": "leider",
+  "type": "adverb",
+  "cefr": "A1",
+  "meanings": [
+   "ဝမ်းနည်းစွာ",
+   "မကံကောင်းစွာ"
+  ],
+  "english": [
+   "unfortunately",
+   "sadly"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Leider kann ich nicht kommen.",
+    "mm": "ဝမ်းနည်းစွာ ကျွန်တော် မလာနိုင်ဘူး။"
+   }
+  ]
+ },
+ {
+  "id": "leicht",
+  "german": "leicht",
+  "type": "adverb",
+  "cefr": "A2",
+  "meanings": [
+   "လွယ်လွယ်ကူကူ",
+   "အနည်းငယ်"
+  ],
+  "english": [
+   "easily",
+   "lightly",
+   "slightly"
+  ],
+  "aliases": [],
+  "examples": [
+   {
+    "de": "Das geht leicht.",
+    "mm": "ဒါ လွယ်လွယ်ကူကူ ရတယ်။"
+   }
+  ]
+ }
+]
